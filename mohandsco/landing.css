@@ -1,3 +1,8 @@
 .mohandsco-credits{text-align:center;padding:12px 16px;color:#b4cce8;background:#02091b;font-size:12px;line-height:1.8}.mohandsco-credits a{color:#73e3ff;text-decoration:underline}.mohandsco-credits a:focus{outline:2px solid #bafaff}.console-mode .launch:disabled{cursor:default}
 .compat{font-size:clamp(11px,.9vw,14px);line-height:1.6;color:#e8f4ff;margin:6px 0 18px;text-align:center;background:rgba(2,20,64,.55);border:1px solid #2b6ac8;border-radius:12px;padding:10px 12px}
 body[data-state="unsupported"] .compat{border-color:#8a2be2;color:#f3e8ff}
+/* Quran intro toggle (ayah 33:56) — identity colours, fixed corner, never moves existing layout */
+.quran-intro-toggle{position:fixed;left:12px;bottom:12px;z-index:9999;width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(115,227,255,.55);border-radius:50%;background:linear-gradient(135deg,#006ff6,#8a20f6);color:#fff;font-family:"Cairo",sans-serif;cursor:pointer;box-shadow:0 0 14px rgba(0,111,246,.55),0 0 22px rgba(138,32,246,.35);opacity:.95}
+.quran-intro-toggle:hover,.quran-intro-toggle:focus-visible{opacity:1;outline:2px solid #bafaff;outline-offset:2px}
+.quran-intro-toggle.is-muted{background:rgba(2,20,64,.85);color:#b4cce8}
+.quran-intro-toggle svg{display:block;width:22px;height:22px}

@@ -1,0 +1,83 @@
+{
+  "pages": {
+    "html_url": "https://mohmedgoda.github.io/MOHANDSCO/",
+    "status": "built",
+    "source": {
+      "branch": "gh-pages-mohandsco-preview",
+      "path": "/"
+    },
+    "build_type": "legacy",
+    "cname": null,
+    "https_enforced": true
+  },
+  "build": {
+    "status": "built",
+    "commit": "0812dccd611b385829d8149f398d812d41f6f6f1",
+    "error": {
+      "message": null
+    },
+    "created_at": "2026-11-28T09:24:40Z",
+    "updated_at": "2026-11-28T09:25:10Z",
+    "duration": 30962
+  },
+  "checked_utc": "2026-11-28T09:29:44.487807+00:00",
+  "scope": "Hosting observation only; isolated UI artifact cannot perform original operation",
+  "resources": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "final_url": "https://mohmedgoda.github.io/MOHANDSCO/",
+      "content_type": "text/html; charset=utf-8",
+      "cache_control": "max-age=600",
+      "bytes": 7007,
+      "sha256": "27eb4ed693e2156bb71450cda187ab14fe19cd0b42d94c881b4c1de78ab9c745",
+      "matches_local": true
+    },
+    {
+      "path": "mohandsco/device.js",
+      "status": 200,
+      "final_url": "https://mohmedgoda.github.io/MOHANDSCO/mohandsco/device.js",
+      "content_type": "application/javascript; charset=utf-8",
+      "cache_control": "max-age=600",
+      "bytes": 1685,
+      "sha256": "8145a6794aada0bb38fc7b0af33cb670812ebc790e9e5808b732f32f264439b7",
+      "matches_local": true
+    },
+    {
+      "path": "mohandsco/assets/brand.png",
+      "status": 200,
+      "final_url": "https://mohmedgoda.github.io/MOHANDSCO/mohandsco/assets/brand.png",
+      "content_type": "image/png",
+      "cache_control": "max-age=600",
+      "bytes": 374505,
+      "sha256": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6",
+      "matches_local": true
+    },
+    {
+      "path": "diagnostics/host-probe.manifest",
+      "status": 200,
+      "final_url": "https://mohmedgoda.github.io/MOHANDSCO/diagnostics/host-probe.manifest",
+      "content_type": "text/cache-manifest",
+      "cache_control": "max-age=600",
+      "bytes": 167,
+      "sha256": "aeae8487d9cd32b6b147202d24a21abe452461966177d21a38bf1c2c9971238b",
+      "matches_local": true
+    },
+    {
+      "path": "diagnostics/host-probe.appcache",
+      "status": 200,
+      "final_url": "https://mohmedgoda.github.io/MOHANDSCO/diagnostics/host-probe.appcache",
+      "content_type": "text/cache-manifest",
+      "cache_control": "max-age=600",
+      "bytes": 167,
+      "sha256": "aeae8487d9cd32b6b147202d24a21abe452461966177d21a38bf1c2c9971238b",
+      "matches_local": true
+    }
+  ],
+  "cloudflare_production": {
+    "canonical_deployment": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+    "production_branch": "main",
+    "unchanged": true
+  },
+  "source_head": "391f33bbe88142b17000ef072f8e141ef34ca8b4"
+}

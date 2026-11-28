@@ -1,0 +1,33 @@
+{
+  "checked_utc": "2026-11-28T09:20:29.937077+00:00",
+  "source_commit": "391f33bbe88142b17000ef072f8e141ef34ca8b4",
+  "source_branch": "work/mohandsco-v9-design-lock",
+  "local_checkpoint_tag": "mohandsco-v9-before-github-pages-2026-11-28",
+  "pages_publishing_branch": "gh-pages-mohandsco-preview",
+  "pages_site_before": "not enabled; authenticated GET returned404 and repository has_pages:false",
+  "cloudflare_preview_policy_before": {
+    "preview_deployment_setting": "custom",
+    "preview_branch_includes": [
+      "*"
+    ],
+    "preview_branch_excludes": [
+      "work/mohandsco-v9-design-lock"
+    ]
+  },
+  "cloudflare_preview_policy_after": {
+    "preview_deployment_setting": "custom",
+    "preview_branch_includes": [
+      "*"
+    ],
+    "preview_branch_excludes": [
+      "gh-pages-mohandsco-preview",
+      "work/mohandsco-v9-design-lock"
+    ]
+  },
+  "reason_for_rule_change": "Prevent a push of the GitHub Pages output branch from creating an unintended Cloudflare preview",
+  "cloudflare_production_before": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+  "cloudflare_production_after": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+  "cloudflare_production_unchanged": true,
+  "github_main_expected": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "production_publish_performed": false
+}

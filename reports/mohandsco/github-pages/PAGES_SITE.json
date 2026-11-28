@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-11-28T09:24:46.512074+00:00",
+  "api_html_url": "https://mohmedgoda.github.io/MOHANDSCO/",
+  "api_status": "building",
+  "source": {
+    "branch": "gh-pages-mohandsco-preview",
+    "path": "/"
+  },
+  "build_type": "legacy",
+  "cname": null,
+  "https_enforced": true,
+  "publication_commit": "0812dccd611b385829d8149f398d812d41f6f6f1",
+  "source_commit": "391f33bbe88142b17000ef072f8e141ef34ca8b4",
+  "build_http_status": 200,
+  "latest_build": {
+    "status": "building",
+    "commit": "0812dccd611b385829d8149f398d812d41f6f6f1",
+    "error": {
+      "message": null
+    },
+    "created_at": "2026-11-28T09:24:40Z",
+    "updated_at": "2026-11-28T09:24:40Z",
+    "duration": 0
+  },
+  "ui_only": true,
+  "physical_ps4_verified": false,
+  "cloudflare_production_changed": false
+}

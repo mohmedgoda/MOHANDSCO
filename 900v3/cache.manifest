@@ -64,14 +64,14 @@ webrte.bin
 NETWORK: 
 * 
 
-# MOHANDSCO presentation 166bf20653424ed4; original entries unchanged
+# MOHANDSCO presentation a3f1d1c33cd49d5e; original entries unchanged
 CACHE:
-/mohandsco/theme.css
-/mohandsco/device.js
-/mohandsco/identity.js
-/mohandsco/assets/atmosphere.jpg
-/mohandsco/assets/brand.png
-/mohandsco/assets/console.png
-/mohandsco/assets/gamer.png
-/mohandsco/assets/Cairo-400.woff
-/mohandsco/assets/Cairo-700.woff
+/MOHANDSCO/mohandsco/theme.css
+/MOHANDSCO/mohandsco/device.js
+/MOHANDSCO/mohandsco/identity.js
+/MOHANDSCO/mohandsco/assets/atmosphere.jpg
+/MOHANDSCO/mohandsco/assets/brand.png
+/MOHANDSCO/mohandsco/assets/console.png
+/MOHANDSCO/mohandsco/assets/gamer.png
+/MOHANDSCO/mohandsco/assets/Cairo-400.woff
+/MOHANDSCO/mohandsco/assets/Cairo-700.woff

@@ -1,0 +1,199 @@
+{
+  "recorded_utc": "2026-11-28T09:32:52.216623+00:00",
+  "checkpoint": "391f33bbe88142b17000ef072f8e141ef34ca8b4",
+  "public_base_path": "/MOHANDSCO/",
+  "ui_version": "a3f1d1c33cd49d5e",
+  "source_not_quarantined": true,
+  "original_scripts_handlers_and_controls_preserved": true,
+  "published": false,
+  "physical_ps4_verified": false,
+  "full_release_ready": false,
+  "changes": [
+    {
+      "file": "source-menu.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "973a3b37705250ee75b7c7c95e8454ca3ff0bb5ed7430ef0c83b45c2092e89f9",
+      "after_sha256": "b210125010f629ecde732353c69d0f6982aa75ced1b2437296fdfe3004168c6b"
+    },
+    {
+      "file": "505/cache.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "after_sha256": "a0b0987f614781f671530027bbdac5612bced92a1d860b89f65d4a59edb17fd4"
+    },
+    {
+      "file": "505/index.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "after_sha256": "a41c15e2b1fcb39f2e3c4a9729ef6c8dc927fa366f6390c9132e75d0cf1d3e0c"
+    },
+    {
+      "file": "672/index.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "after_sha256": "f03ad821571711bd47d028c232ee9911a705c56becfd5bac5b4c43d2bd5e75a5"
+    },
+    {
+      "file": "672goldhen/index.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "after_sha256": "50e49717c664e472940142894c96f5f5f316a4f79a47724dc10e55f7777f2f7d"
+    },
+    {
+      "file": "900goldhen/cache.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "after_sha256": "616cb0715ecd33ca98cf867eda928fc76ba970ee59c77cb9b1348533b623d923"
+    },
+    {
+      "file": "900goldhen/index.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "after_sha256": "725bf05f84c5dc93bc778f88075f0cf5251932d7dc864b73171498278e4f1172"
+    },
+    {
+      "file": "900v3/cache.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "after_sha256": "30b16908a10457056a7e35c24946fd8c4c2f36a8d4bbf05de1a29900d65d84c6"
+    },
+    {
+      "file": "900v3/index.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "after_sha256": "67ef2c698c209df9b5c63c29cbcf80477e8017838e925d6cb725e676def9f603"
+    },
+    {
+      "file": "g2all/cache505.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "after_sha256": "80b3d5117aec8469746642f9e36a97f7c492673206339e1a2f2085ebc5eb2a87"
+    },
+    {
+      "file": "g2all/cache700.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "after_sha256": "3a1ebe4da41d330e18df39a57a1573fc3c4adc061632230e49fa52e443aafc39"
+    },
+    {
+      "file": "g2all/cache900.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "after_sha256": "d358cc1465ea566fb5827711d90b1c82806f7973d248f705c6458b1d6c86855f"
+    },
+    {
+      "file": "g2all/cachecss.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "after_sha256": "371b047ecf4a95317c2bcd92284fddf6b3533db4c3719cb0b9576a1f90542179"
+    },
+    {
+      "file": "g2all/cacheslopkit.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "after_sha256": "611fef08cadfde2672476f5fe70c2377109fa8e34149b0ecee74562a3e8ced7f"
+    },
+    {
+      "file": "g2all/index.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "after_sha256": "5e6979fb4aabdf0086f5b7f7dd87448afa8a238aaf124003a9eff56164a2881c"
+    },
+    {
+      "file": "restore/index.html",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "after_sha256": "f70217d7a022e17951f2e1e809f78e1c8098b91f092ade837540b6e1fbf8b640"
+    },
+    {
+      "file": "mohandsco/theme.css",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "after_sha256": "4e4920aecadc1a1652d6ccb44588da4e7aff1a05817508c01a1b14a690d39d45"
+    },
+    {
+      "file": "mohandsco/identity.js",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "after_sha256": "61f57f8e83cc39b147c65eacc66ad162a1c9fe844c20fdec6f1305d9fb34f4ad"
+    },
+    {
+      "file": "mohandsco/device.js",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "after_sha256": "8145a6794aada0bb38fc7b0af33cb670812ebc790e9e5808b732f32f264439b7"
+    },
+    {
+      "file": "tools/prepare-mohandsco.py",
+      "reverse_matches_checkpoint": true,
+      "before_sha256": "75de23fe1f8aed76e6adedc300969e3f926aa12246190cff6b64c74d205a7934",
+      "after_sha256": "9708e94298380ae6f25345d8e515fe5b8b563c0247ca7f02d2fcc1f1db92d86c"
+    },
+    {
+      "file": "g2all/505.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "69643618798d4da61b03a649f919fc3f4b0d1a8a287168fa6e99a1130d1d9c06"
+    },
+    {
+      "file": "g2all/700.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "ce1c7354468d6eb7322d3cd06ef0588bb651a922a50e937df8465698c89287ce"
+    },
+    {
+      "file": "g2all/900.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "3dfa03f815dda180c1b8a303cafc4b73f1b6c4c139d5f26a6589682d224bb79f"
+    },
+    {
+      "file": "g2all/css.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "3f502c43b98e4ae0ebf60efa3a79afa77003bdd06fe6ca290dfb8e9fb549a856"
+    },
+    {
+      "file": "g2all/slopkit.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "a2998fe95b5c8267d2c326a8c9c76e979d706583f05d8576c6c3b628c3ea3c09"
+    },
+    {
+      "file": "505/cache.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "f76a5543c99cdd4e51a59749f4b98f450e50897e45488715f94da5e33740c98a"
+    },
+    {
+      "file": "672/cache.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "a4aa9dd4d687eb521ea4d6657d77dd9443348a6855c05dceec6f6f93d9998a43"
+    },
+    {
+      "file": "672goldhen/cache.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "14b6bb797d7a4d5a3b41d2c30a7eda4c22868361c26c71ade451f6e5f90318d8"
+    },
+    {
+      "file": "900goldhen/cache.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "b8fa2a42169e693e7c8ca5f3a39beea7e74f3050ffc59923b70a9977c9ff6bef"
+    },
+    {
+      "file": "900v3/cache.manifest",
+      "original_prefix_unchanged": true,
+      "sha256": "6443043a211333138b7fe5270bb83ae5de5287548f5f27a57e8889392c8cb846"
+    }
+  ],
+  "protected_assets_verified": {
+    "atmosphere.jpg": "0e5f30d37f433b168fc9f717716673275a7a564d5e2643fc1187ac8933564417",
+    "brand.png": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6",
+    "Cairo-400.woff": "0bf81cc23bdb20a9f5f0eece622f6c3c4eb26490d4c0a705733e02a240b2d0a6",
+    "Cairo-700.woff": "bc652d25fd0432efd2b88bb4078653ea58d41228b698ad77eac7fe6ecf4b09c1",
+    "console.png": "deb94e9ab411a31f9f4ef995dae5a58821dad5bad8089efc6333507940b80068",
+    "gamer.png": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32",
+    "OFL.txt": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9"
+  },
+  "untouched": [
+    "mohandsco/style.css",
+    "style.css",
+    "mohandsco/landing.js"
+  ],
+  "backup": "C:\\Users\\10\\Desktop\\ps4jilibreak\\mohandsco-fork\\release\\mohandsco\\source-before-github-pages.zip",
+  "prepare_output": "{\"ui_version\": \"a3f1d1c33cd49d5e\", \"public_skin_pages\": 15, \"cache_manifests\": 10, \"engine_binaries_in_patch\": 0}"
+}

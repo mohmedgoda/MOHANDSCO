@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-28T09:34:25.034Z",
+  "url": "https://mohmedgoda.github.io/MOHANDSCO/",
+  "scope": "New GitHub Pages HTTPS/path smoke only; published diagnostic artifact has NO original engine",
+  "checks": [
+    {
+      "name": "ps4-ua-interface-only:https",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "ps4-ua-interface-only:published-bytes",
+      "pass": true
+    },
+    {
+      "name": "ps4-ua-interface-only:explicit-diagnostic-label",
+      "pass": true
+    },
+    {
+      "name": "ps4-ua-interface-only:contact:01202306712",
+      "pass": true
+    },
+    {
+      "name": "ps4-ua-interface-only:contact:01202752735",
+      "pass": true
+    },
+    {
+      "name": "ps4-ua-interface-only:contact:035250179",
+      "pass": true
+    },
+    {
+      "name": "ps4-ua-interface-only:fonts",
+      "pass": true
+    },
+    {
+      "name": "ps4:firmware11",
+      "pass": true
+    },
+    {
+      "name": "ps4:prefix-route",
+      "pass": true,
+      "detail": "https://mohmedgoda.github.io/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "name": "ps4:identity-home-prefix",
+      "pass": true
+    },
+    {
+      "name": "ps4:core-remains-unavailable",
+      "pass": true
+    },
+    {
+      "name": "ps4:reopen-redetect",
+      "pass": true
+    },
+    {
+      "name": "mobile-interface-only:https",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "mobile-interface-only:published-bytes",
+      "pass": true
+    },
+    {
+      "name": "mobile-interface-only:explicit-diagnostic-label",
+      "pass": true
+    },
+    {
+      "name": "mobile-interface-only:contact:01202306712",
+      "pass": true
+    },
+    {
+      "name": "mobile-interface-only:contact:01202752735",
+      "pass": true
+    },
+    {
+      "name": "mobile-interface-only:contact:035250179",
+      "pass": true
+    },
+    {
+      "name": "mobile-interface-only:fonts",
+      "pass": true
+    },
+    {
+      "name": "mobile:no-launch",
+      "pass": true
+    },
+    {
+      "name": "no-runtime-errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "no-disallowed-network",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "blocked": [],
+  "errors": [],
+  "physical_ps4_verified": false,
+  "core_operation_available": false,
+  "browser": "158.0.4370.45",
+  "completed": true,
+  "summary": {
+    "passed": 22,
+    "failed": 0
+  }
+}

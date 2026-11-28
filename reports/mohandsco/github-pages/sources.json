@@ -1,0 +1,196 @@
+{
+  "reviewed_at": "2026-11-28T09:20:40.597617+00:00",
+  "source_commit": "391f33bbe88142b17000ef072f8e141ef34ca8b4",
+  "source_branch": "work/mohandsco-v9-design-lock",
+  "publication_target": "Dedicated output branch only; branch name chosen by root, not invented here.",
+  "production_constraints": {
+    "main_original_reference": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+    "change_default_branch": false,
+    "change_custom_domain": false,
+    "touch_cloudflare_production": false
+  },
+  "compatibility_research_restarted": false,
+  "api_writes": 0,
+  "git_pushes": 0,
+  "deployments": 0,
+  "sources": [
+    {
+      "id": "P1",
+      "title": "GitHub Pages site types and project URL",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+      "checked_at": "2026-11-28T09:20:27.728631+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+      "bytes_read": 94171,
+      "sha256": "711497f47539344282d6ad3a5135cc6ad87e6312929e9f35f2b5381ffeee7bcb",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P2",
+      "title": "Create Pages via REST and source branch/path",
+      "url": "https://docs.github.com/en/rest/pages/pages?apiVersion=2022-11-28",
+      "checked_at": "2026-11-28T09:20:28.542725+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/rest/pages/pages?apiVersion=2022-11-28",
+      "bytes_read": 458808,
+      "sha256": "f201af93b351638b57a873b57309c5e23050470b1935a2525d0f4be2bc9c636a",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P3",
+      "title": "Create static site, nojekyll and MIME control",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+      "checked_at": "2026-11-28T09:20:29.524541+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+      "bytes_read": 151291,
+      "sha256": "d54485a2c84f2b89c9b3a387e0a848f31cdcd8ad7bff5de97325fee447c021a4",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P4",
+      "title": "GitHub Pages usage limits",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "checked_at": "2026-11-28T09:20:31.918288+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "bytes_read": 88690,
+      "sha256": "737df5b2df2de99b193b6777dc9a0ddf2a55b652328c250fe2a6cd010447d5f7",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P5",
+      "title": "GitHub user content terms",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "checked_at": "2026-11-28T09:20:33.408718+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "bytes_read": 367615,
+      "sha256": "fdd258fdc29006dd2e75b671beca24bb32168f8331b5eb06bc874daa4471cf7f",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P6",
+      "title": "GitHub licensing guide",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "checked_at": "2026-11-28T09:20:34.510615+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "bytes_read": 226213,
+      "sha256": "098cb0e8c5dc538ce064e2ab5df428f5434be47ccf4be27b9b01bff47071fba3",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P7",
+      "title": "CSP3 meta policy delivery",
+      "url": "https://www.w3.org/TR/CSP3/",
+      "checked_at": "2026-11-28T09:20:36.045981+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://www.w3.org/TR/CSP3/",
+      "bytes_read": 1011256,
+      "sha256": "be8f2468b963df915511832113794407420090f9b4d87d58b603daf01de3144e",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P8",
+      "title": "Chrome developer AppCache retirement guidance",
+      "url": "https://web.dev/articles/appcache-removal",
+      "checked_at": "2026-11-28T09:20:36.827725+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://web.dev/articles/appcache-removal",
+      "bytes_read": 98819,
+      "sha256": "eb5bd1aa336a86180d9a6734606d95f162bbbfcd1d22d877fce8869561c34588",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    },
+    {
+      "id": "P9",
+      "title": "GitHub Pages publishing-source configuration",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+      "checked_at": "2026-11-28T09:20:37.967163+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+      "bytes_read": 154093,
+      "sha256": "20fc484fb31d7cdb0515605be8518cd73f2b90b6c79f0accb0d1e66fe61597b8",
+      "retention": "HTTP receipt/digest and summarized findings only; complete page text not retained."
+    }
+  ],
+  "original_host_header_observations": [
+    {
+      "url": "https://gamerhack.github.io/g2all/css.manifest",
+      "checked_at": "2026-11-28T09:20:38.829280+00:00",
+      "method": "HEAD",
+      "scope": "Original GamerHack Pages site only, not an unpublished MOHANDSCO Pages candidate. No body or subresource fetched.",
+      "http_status": 200,
+      "final_url": "https://gamerhack.github.io/g2all/css.manifest",
+      "headers": {
+        "Server": "GitHub.com",
+        "Content-Type": "text/cache-manifest",
+        "Access-Control-Allow-Origin": "*",
+        "ETag": "\"6afe5402-14a\"",
+        "Cache-Control": "max-age=600"
+      }
+    },
+    {
+      "url": "https://gamerhack.github.io/style.css",
+      "checked_at": "2026-11-28T09:20:39.430277+00:00",
+      "method": "HEAD",
+      "scope": "Original GamerHack Pages site only, not an unpublished MOHANDSCO Pages candidate. No body or subresource fetched.",
+      "http_status": 200,
+      "final_url": "https://gamerhack.github.io/style.css",
+      "headers": {
+        "Server": "GitHub.com",
+        "Content-Type": "text/css; charset=utf-8",
+        "Access-Control-Allow-Origin": "*",
+        "ETag": "\"6afe5402-505\"",
+        "Cache-Control": "max-age=600"
+      }
+    },
+    {
+      "url": "https://gamerhack.github.io/g2all/index.html",
+      "checked_at": "2026-11-28T09:20:40.016209+00:00",
+      "method": "HEAD",
+      "scope": "Original GamerHack Pages site only, not an unpublished MOHANDSCO Pages candidate. No body or subresource fetched.",
+      "http_status": 200,
+      "final_url": "https://gamerhack.github.io/g2all/index.html",
+      "headers": {
+        "Server": "GitHub.com",
+        "Content-Type": "text/html; charset=utf-8",
+        "Access-Control-Allow-Origin": "*",
+        "ETag": "\"6afe5402-ee6\"",
+        "Cache-Control": "max-age=600"
+      }
+    }
+  ],
+  "local_static_findings": [
+    {
+      "path": "mohandsco/device.js",
+      "finding": "Source routes use root-absolute /g2all and special destinations; project-site output must be adapted."
+    },
+    {
+      "path": "mohandsco/identity.js",
+      "finding": "Home href=/ and root-absolute /mohandsco assets need project-site basepath adaptation in generated output."
+    },
+    {
+      "path": "tools/build-ui-preview.py",
+      "finding": "Current builder removes original scripts/handlers/manifests/embeds, disables source controls, excludes binaries/engine workers. Its Cloudflare _headers policies cannot be assumed active on GitHub Pages."
+    }
+  ],
+  "assessment": {
+    "isolated_ui_pages_feasible_with_adapter": true,
+    "unmodified_output_ready_for_project_basepath": false,
+    "pages_deployment_verified": false,
+    "ps4_execution_verified": false,
+    "github_fork_permission_clears_all_pages_distribution": false,
+    "blanket_block_on_all_independent_ui_publication": false,
+    "requires_supported_response_header_interface_for_meta_unsupported_directives": "No user-configurable Pages response-header API was found in the reviewed official configuration/REST documentation. Do not advertise Cloudflare header equivalence."
+  }
+}

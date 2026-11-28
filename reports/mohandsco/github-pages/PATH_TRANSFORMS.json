@@ -1,0 +1,928 @@
+{
+  "base_path": "/MOHANDSCO/",
+  "source_preview_manifest_sha256": "aaca97761eb50fa8059a8cf7af5deae28e5b24f4c88a29598d604bfe0fc4d4ca",
+  "transformations": [
+    {
+      "path": "404.html",
+      "source_sha256": "97964cc36c9190d06293ff351de42d5acae472efc60a6341880678bcee45ea5b",
+      "output_sha256": "51ae3cda2cdb111941a7d03228b4666f94f5bb2f1ac484f9e45b33e3281fb18f",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/",
+          "new": "/MOHANDSCO/"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "505/cache.html",
+      "source_sha256": "c26487640469c3212f549e83af856f27281c25b69889900eaf8408e02af5ec55",
+      "output_sha256": "002e306462ca2359402e3c9061ab05b646f7107d0bd391cbb21fb117a9d21d32",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "505/index.html",
+      "source_sha256": "eb796aaaa5e830c6fd8f2a3af1a3e54d371cfea870834e53ec2f64ba5cf506dc",
+      "output_sha256": "e5138e21ca5837475aef3029e045ac4fae9368ab200ebe02863058881b4c12cc",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "672/index.html",
+      "source_sha256": "ddd9f7fc825d90f1f8bfb19153ebc165aa518002ef9cf5be94a77e2d74ee860b",
+      "output_sha256": "988809afe239e3b83beb499e71c57632dc0a078b83b0d3edb6dfee4d08e9c523",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "672goldhen/index.html",
+      "source_sha256": "2ef6cbbbdee09e19e5ac6b4979b439c4fc9a495fb5eb25b54ddce7c31a9c0cb0",
+      "output_sha256": "ab090e16e007ab2174af11b2c276151933be578c955903b5dd9c738925b8b0ea",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "900goldhen/cache.html",
+      "source_sha256": "ed5f67050cafb5ab6aa57353408770368db115d0f58d5bef568634b5153be6e2",
+      "output_sha256": "55d87653e9168d46e638bfdff4b070fbcf55e11c0f67e187eab4dc3128b35c46",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "900goldhen/index.html",
+      "source_sha256": "90d5c622d08407cebcef095012b96b77199e6798e77344ee5eb8d06165dcb9ce",
+      "output_sha256": "b05c853cc3e9624729c9c6ba642c4217865b4abc862ea8d2a2cb54f44d352a24",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "900v3/cache.html",
+      "source_sha256": "56487ba15de56ddf8ab11b0a56d01942598b3dcc34f997c1af072f66e97a8aab",
+      "output_sha256": "170d8fe68636aab592f27d67faae4d813667b6b6d12e3476dd1eb311c5878bad",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "900v3/index.html",
+      "source_sha256": "0608d6df603be59084a0dc6ca06b2f6040a95472f786cfd50c2970f566b5bceb",
+      "output_sha256": "3e2bfb728136d042513312214ef076222f34c5be5ca99bde8696a4a8c645190d",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "g2all/cache505.html",
+      "source_sha256": "5c92099760185e5d42731232306dc4000836b96738560c0266eb324cd19876f5",
+      "output_sha256": "e6b10d0f439bf325d308fb6b10d02aa38406a208fef3e9c2eb7cbf5e0ccb6852",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "g2all/cache700.html",
+      "source_sha256": "5c92099760185e5d42731232306dc4000836b96738560c0266eb324cd19876f5",
+      "output_sha256": "e6b10d0f439bf325d308fb6b10d02aa38406a208fef3e9c2eb7cbf5e0ccb6852",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "g2all/cache900.html",
+      "source_sha256": "5c92099760185e5d42731232306dc4000836b96738560c0266eb324cd19876f5",
+      "output_sha256": "e6b10d0f439bf325d308fb6b10d02aa38406a208fef3e9c2eb7cbf5e0ccb6852",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "g2all/cachecss.html",
+      "source_sha256": "5c92099760185e5d42731232306dc4000836b96738560c0266eb324cd19876f5",
+      "output_sha256": "e6b10d0f439bf325d308fb6b10d02aa38406a208fef3e9c2eb7cbf5e0ccb6852",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "g2all/cacheslopkit.html",
+      "source_sha256": "5c92099760185e5d42731232306dc4000836b96738560c0266eb324cd19876f5",
+      "output_sha256": "e6b10d0f439bf325d308fb6b10d02aa38406a208fef3e9c2eb7cbf5e0ccb6852",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "g2all/index.html",
+      "source_sha256": "8e5862fa3cd65d098591a0117ae9d7865ad23b605d36caa568d0f45051f710fb",
+      "output_sha256": "6bffc5b3f3a3c43f7d6863df36be1a9c47b0fd2c2cd7d1b81cf2a8a4428cf1ea",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "index.html",
+      "source_sha256": "a6dba0aebb362d498d736fc30e6442e832705cb99eae08e14f2d3383407a37fd",
+      "output_sha256": "27eb4ed693e2156bb71450cda187ab14fe19cd0b42d94c881b4c1de78ab9c745",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/landing.js",
+          "new": "/MOHANDSCO/mohandsco/landing.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/assets/Cairo-400.woff",
+      "source_sha256": "0bf81cc23bdb20a9f5f0eece622f6c3c4eb26490d4c0a705733e02a240b2d0a6",
+      "output_sha256": "0bf81cc23bdb20a9f5f0eece622f6c3c4eb26490d4c0a705733e02a240b2d0a6",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/assets/Cairo-700.woff",
+      "source_sha256": "bc652d25fd0432efd2b88bb4078653ea58d41228b698ad77eac7fe6ecf4b09c1",
+      "output_sha256": "bc652d25fd0432efd2b88bb4078653ea58d41228b698ad77eac7fe6ecf4b09c1",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/assets/OFL.txt",
+      "source_sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9",
+      "output_sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/assets/atmosphere.jpg",
+      "source_sha256": "0e5f30d37f433b168fc9f717716673275a7a564d5e2643fc1187ac8933564417",
+      "output_sha256": "0e5f30d37f433b168fc9f717716673275a7a564d5e2643fc1187ac8933564417",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/assets/brand.png",
+      "source_sha256": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6",
+      "output_sha256": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/assets/console.png",
+      "source_sha256": "deb94e9ab411a31f9f4ef995dae5a58821dad5bad8089efc6333507940b80068",
+      "output_sha256": "deb94e9ab411a31f9f4ef995dae5a58821dad5bad8089efc6333507940b80068",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/assets/gamer.png",
+      "source_sha256": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32",
+      "output_sha256": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/device.js",
+      "source_sha256": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "output_sha256": "8145a6794aada0bb38fc7b0af33cb670812ebc790e9e5808b732f32f264439b7",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "Exact owned-JS URL literal only",
+          "old": "'/505/index.html'",
+          "new": "'/MOHANDSCO/505/index.html'",
+          "occurrences": 1
+        },
+        {
+          "kind": "Exact owned-JS URL literal only",
+          "old": "'/672goldhen/index.html'",
+          "new": "'/MOHANDSCO/672goldhen/index.html'",
+          "occurrences": 1
+        },
+        {
+          "kind": "Exact owned-JS URL literal only",
+          "old": "'/900goldhen/index.html'",
+          "new": "'/MOHANDSCO/900goldhen/index.html'",
+          "occurrences": 1
+        },
+        {
+          "kind": "Exact owned-JS URL literal only",
+          "old": "'/g2all/index.html'",
+          "new": "'/MOHANDSCO/g2all/index.html'",
+          "occurrences": 1
+        }
+      ],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/identity.js",
+      "source_sha256": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "output_sha256": "61f57f8e83cc39b147c65eacc66ad162a1c9fe844c20fdec6f1305d9fb34f4ad",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "Exact owned-JS URL literal only",
+          "old": "href=\"/\"",
+          "new": "href=\"/MOHANDSCO/\"",
+          "occurrences": 2
+        },
+        {
+          "kind": "Exact owned-JS URL literal only",
+          "old": "src=\"/mohandsco/assets/brand.png\"",
+          "new": "src=\"/MOHANDSCO/mohandsco/assets/brand.png\"",
+          "occurrences": 1
+        }
+      ],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/landing.css",
+      "source_sha256": "b70166e677283f79599a3fc82d46bc42eb2278af71748eec8c30e828b85afcc8",
+      "output_sha256": "b70166e677283f79599a3fc82d46bc42eb2278af71748eec8c30e828b85afcc8",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/landing.js",
+      "source_sha256": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "output_sha256": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/preview-only.css",
+      "source_sha256": "14341a7bb4db68622e20262dc58b51cf5e64b0bfe65839a37de0036e6636073e",
+      "output_sha256": "14341a7bb4db68622e20262dc58b51cf5e64b0bfe65839a37de0036e6636073e",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/style.css",
+      "source_sha256": "310e08b71d268c18cf5137bd172739dd14348c9cb9e5ff988474dcdc6f404dda",
+      "output_sha256": "310e08b71d268c18cf5137bd172739dd14348c9cb9e5ff988474dcdc6f404dda",
+      "changed": false,
+      "url_changes": [],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "mohandsco/theme.css",
+      "source_sha256": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "output_sha256": "4e4920aecadc1a1652d6ccb44588da4e7aff1a05817508c01a1b14a690d39d45",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "CSS root-absolute url literal",
+          "old": "/mohandsco/assets/Cairo-400.woff",
+          "new": "/MOHANDSCO/mohandsco/assets/Cairo-400.woff"
+        },
+        {
+          "kind": "CSS root-absolute url literal",
+          "old": "/mohandsco/assets/Cairo-700.woff",
+          "new": "/MOHANDSCO/mohandsco/assets/Cairo-700.woff"
+        },
+        {
+          "kind": "CSS root-absolute url literal",
+          "old": "/mohandsco/assets/atmosphere.jpg",
+          "new": "/MOHANDSCO/mohandsco/assets/atmosphere.jpg"
+        },
+        {
+          "kind": "CSS root-absolute url literal",
+          "old": "/mohandsco/assets/gamer.png",
+          "new": "/MOHANDSCO/mohandsco/assets/gamer.png"
+        },
+        {
+          "kind": "CSS root-absolute url literal",
+          "old": "/mohandsco/assets/console.png",
+          "new": "/MOHANDSCO/mohandsco/assets/console.png"
+        }
+      ],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "restore/index.html",
+      "source_sha256": "f85e470a0a546987ec6bee211391e10330e0d4c80bf994b2652d3eac92b98bd2",
+      "output_sha256": "1fb43313e91a721b9398a82192825d1a4c11f0ecea0f8f795489fcf04d530c56",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "source-menu.html",
+      "source_sha256": "bf2f00c9acb64f8295c15ae618cf167d748af494c4021fa7d29d810dfdc0f664",
+      "output_sha256": "f5bd6b557fd56838365297bd36e7bd99526df49f66e08f5cdd919977b00b2ed7",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/theme.css",
+          "new": "/MOHANDSCO/mohandsco/theme.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/preview-only.css",
+          "new": "/MOHANDSCO/mohandsco/preview-only.css"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/device.js",
+          "new": "/MOHANDSCO/mohandsco/device.js"
+        },
+        {
+          "kind": "HTML root-absolute attribute",
+          "old": "/mohandsco/identity.js",
+          "new": "/MOHANDSCO/mohandsco/identity.js"
+        }
+      ],
+      "meta_csp_inserted": true,
+      "reverse_equals_source_bytes": true
+    },
+    {
+      "path": "style.css",
+      "source_sha256": "360724ac29a91790d4f7336cd470550375c39eaa512081e9eef3e851e4643130",
+      "output_sha256": "a202cebc3fe6c7cec732644b578dc379d91a9d1e37cbb73ca62847e79d35f3cb",
+      "changed": true,
+      "url_changes": [
+        {
+          "kind": "CSS root-absolute url literal",
+          "old": "/mohandsco/assets/atmosphere.jpg",
+          "new": "/MOHANDSCO/mohandsco/assets/atmosphere.jpg"
+        }
+      ],
+      "meta_csp_inserted": false,
+      "reverse_equals_source_bytes": true
+    }
+  ],
+  "firmware_routes": [
+    {
+      "firmware": "5.05",
+      "source_preview_route": "/505/index.html",
+      "github_pages_route": "/MOHANDSCO/505/index.html"
+    },
+    {
+      "firmware": "5.07",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "6.72",
+      "source_preview_route": "/672goldhen/index.html",
+      "github_pages_route": "/MOHANDSCO/672goldhen/index.html"
+    },
+    {
+      "firmware": "7.00",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "7.01",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "7.02",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "7.50",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "7.51",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "7.55",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "8.00",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "8.01",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "8.03",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "8.50",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "8.52",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "9.00",
+      "source_preview_route": "/900goldhen/index.html",
+      "github_pages_route": "/MOHANDSCO/900goldhen/index.html"
+    },
+    {
+      "firmware": "9.03",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "9.04",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "9.50",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "9.51",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "9.60",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "10.00",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "10.50",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "11.00",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "11.02",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "11.50",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "11.52",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "12.00",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "12.02",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "12.50",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "12.52",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "13.00",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "13.02",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "13.04",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "13.50",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "13.52",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "14.00",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    },
+    {
+      "firmware": "14.02",
+      "source_preview_route": "/g2all/index.html",
+      "github_pages_route": "/MOHANDSCO/g2all/index.html"
+    }
+  ]
+}

@@ -10,7 +10,7 @@ def prepare():
  own=[p for p in (ROOT/'mohandsco').rglob('*') if p.is_file()]
  inputs=own+[ROOT/p for p in record['modified_ui_pages']]+[ROOT/'index.html',ROOT/'source-menu.html']
  version=hashlib.sha256(json.dumps({p.relative_to(ROOT).as_posix():sha(p) for p in sorted(inputs)},sort_keys=True).encode()).hexdigest()[:16]
- files=['/mohandsco/theme.css','/mohandsco/device.js','/mohandsco/identity.js']+['/mohandsco/assets/'+x for x in ['atmosphere.jpg','brand.png','console.png','gamer.png','Cairo-400.woff','Cairo-700.woff']]
+ files=['/MOHANDSCO/mohandsco/theme.css','/MOHANDSCO/mohandsco/device.js','/MOHANDSCO/mohandsco/identity.js']+['/MOHANDSCO/mohandsco/assets/'+x for x in ['atmosphere.jpg','brand.png','console.png','gamer.png','Cairo-400.woff','Cairo-700.woff']]
  for name in record['cache_manifests_extended']:
   original=subprocess.check_output(['git','-C',str(ROOT),'show',BASE+':'+name]).decode('utf-8')
   nl='\r\n' if '\r\n' in original else '\n'

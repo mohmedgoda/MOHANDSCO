@@ -1,5 +1,9 @@
 # Active fork checkpoint — 28 November 2026
 
+## Current controlling checkpoint: GitHub Pages source preparation
+
+Read FINAL_RELEASE_STATUS_AR.md and reports/mohandsco/final-release/ before historical entries below. Source continues from391f33b on the same development branch. Own URL rebasing only changed shipping UI version to a3f1d1c33cd49d5e; original engine logic/controls and protected design assets remain preserved. New focused path QA165/165 completed. GitHub Pages is built at https://mohmedgoda.github.io/MOHANDSCO/ from0812dcc, but that artifact deliberately lacks the engine:22/22 hosting smoke tests do not make it a final operational release. Do not publish another isolated UI preview or call the task complete. No full-host deployment ZIP is certified. Licensing/dependency closure and physical PS4 acceptance remain open. GitHub403 is resolved; do not repeat login or old successful suites. New commits/artifact hashes are recorded by the final-release package receipt after this checkpoint is committed.
+
 Active source: this GitHub fork checkout, not the archived standalone V9 project.
 Origin: https://github.com/mohmedgoda/MOHANDSCO . Development branch: work/mohandsco-v9-design-lock.
 Original baseline/tag:52edf4c347a407c58880304b9c17d0c4cc6aace0 / mohandsco-original-2026-11-28.

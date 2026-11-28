@@ -1,5 +1,7 @@
 # نقطة الاستكمال التالية
 
+**الحالة الحاكمة الأحدث:** راجع FINAL_RELEASE_STATUS_AR.md أولًا. GitHub Pages هو الهدف، وUI الشحن a3f1d1c33cd49d5e بعد إصلاح عناويننا فقط؛165/165 فحص مسار جديد ناجح و22/22 فحص استضافة GitHub. لا تعِد login أو447/254/200، ولا تنتج معاينة بصرية جديدة بدل host. الرابط الحالي diagnostic UI-only ولا يحوي المحرك.403 حُلّ؛ العوائق الفعلية هي closure مرخصة مكتملة واختبار المحرك/PS4. حزمة FORK_UPDATE الجديدة overlay وليست standalone. الفقرات التالية تاريخ سابق محفوظ.
+
 التاريخ: 28 نوفمبر 2026. المصدر الوحيد النشط: `mohandsco-fork/`. Remote: https://github.com/mohmedgoda/MOHANDSCO. الفرع `work/mohandsco-v9-design-lock`، الأصل `52edf4c347a407c58880304b9c17d0c4cc6aace0` والعلامة `mohandsco-original-2026-11-28`. معرف commit التسليم الفعلي في `release/mohandsco/RELEASE_RECEIPT.json`.
 
 UI مجمد ومختبر عند `166bf20653424ed4`. لا تعدل الملفات البصرية أو المحرك أو تعيد البحث من البداية. مجلد `../mohandsco/` تاريخي فقط؛ baseline V8 للأصول موجود فيه ولم يُحذف. النسخة الاحتياطية قبل الاستعادة في `../recovery-backups/fork-recovery-20261128T081516Z/`.

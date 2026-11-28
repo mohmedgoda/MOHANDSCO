@@ -43,16 +43,20 @@
     "gamer.png": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32",
     "OFL.txt": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9"
   },
-  "ui_version": "166bf20653424ed4",
+  "ui_version": "a3f1d1c33cd49d5e",
   "cache_resources": [
-    "/mohandsco/theme.css",
-    "/mohandsco/device.js",
-    "/mohandsco/identity.js",
-    "/mohandsco/assets/atmosphere.jpg",
-    "/mohandsco/assets/brand.png",
-    "/mohandsco/assets/console.png",
-    "/mohandsco/assets/gamer.png",
-    "/mohandsco/assets/Cairo-400.woff",
-    "/mohandsco/assets/Cairo-700.woff"
-  ]
+    "/MOHANDSCO/mohandsco/theme.css",
+    "/MOHANDSCO/mohandsco/device.js",
+    "/MOHANDSCO/mohandsco/identity.js",
+    "/MOHANDSCO/mohandsco/assets/atmosphere.jpg",
+    "/MOHANDSCO/mohandsco/assets/brand.png",
+    "/MOHANDSCO/mohandsco/assets/console.png",
+    "/MOHANDSCO/mohandsco/assets/gamer.png",
+    "/MOHANDSCO/mohandsco/assets/Cairo-400.woff",
+    "/MOHANDSCO/mohandsco/assets/Cairo-700.woff"
+  ],
+  "hosting_target": "GitHub Pages",
+  "public_base_path": "/MOHANDSCO/",
+  "previous_ui_version": "166bf20653424ed4",
+  "latest_change_scope": "Owned URL rebasing only; original execution files and handlers retained"
 }

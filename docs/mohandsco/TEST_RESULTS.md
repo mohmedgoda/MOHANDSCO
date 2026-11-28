@@ -1,5 +1,7 @@
 # نتائج الاختبار — واجهة الـFork المستعادة
 
+> أحدث مرحلة: GitHub Pages source UI a3f1d1c33cd49d5e.165/165 فحص مسار وحفظ مركز ناجح، و22/22 فحص HTTPS لأثر GitHub التشخيصي0812dcc. الأدلة SHIPPING_PATH_TESTS.json وGITHUB_HOSTING_SMOKE.json في reports/mohandsco/final-release. هذه النتائج لا تنفذ محرك المصدر ولا تعيد اعتماد الاختبارات القديمة. لا يوجد اختبار PS4 مادي لهذا الفرع؛ قرار الإصدار في FINAL_RELEASE_STATUS_AR.md.
+
 التاريخ: 28 نوفمبر 2026. نسخة UI: `166bf20653424ed4`. المرجع الأصلي: `52edf4c347a407c58880304b9c17d0c4cc6aace0`.
 
 ## النتيجة المقبولة

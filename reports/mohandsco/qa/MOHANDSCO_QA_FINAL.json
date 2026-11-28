@@ -1,0 +1,4618 @@
+{
+  "generated_at": "2026-11-28T08:19:44.406Z",
+  "scope": "Segmented local desktop Edge interface QA; original engine response quarantined",
+  "ui_version": "166bf20653424ed4",
+  "baseline_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "browser": "158.0.4370.33",
+  "browser_availability": {
+    "chromium": false,
+    "webkit": false,
+    "edge": "Installed channel requested"
+  },
+  "physical_ps4_tests": 0,
+  "engine_or_payload_execution": false,
+  "staging_tested": false,
+  "completion_gates": [
+    {
+      "name": "All seven core interface cases completed before the harness navigation stop",
+      "pass": true
+    },
+    {
+      "name": "Core interface assertions all passed",
+      "pass": true,
+      "detail": {
+        "completed": false,
+        "passed": 268,
+        "total": 268,
+        "failed": 0
+      }
+    },
+    {
+      "name": "The partial core receipt stopped only at the independently corrected navigation case",
+      "pass": true,
+      "detail": {
+        "reason": "The saved 268-check run predates extraction of its navigation block into navigationTest; its historical stack location was recoveryTests line 307."
+      }
+    },
+    {
+      "name": "Navigation stage completed",
+      "pass": true,
+      "detail": {
+        "completed": true,
+        "passed": 182,
+        "total": 182,
+        "failed": 0
+      }
+    },
+    {
+      "name": "Actual native no-commit navigation and real watchdog were observed",
+      "pass": true,
+      "detail": {
+        "before": {
+          "state": "navigating",
+          "disabled": false
+        },
+        "inspection": "Test-only HTTP 204 response prevents a new document from replacing the UI. Native own-origin navigation is attempted and no original workflow response is delivered.",
+        "elapsed_ms": 8724,
+        "final_state": "navigation-timeout",
+        "navigation_attempted": true
+      }
+    },
+    {
+      "name": "All 15 materialized original pages completed as isolated visual fixtures",
+      "pass": true,
+      "detail": {
+        "completed": true,
+        "passed": 297,
+        "total": 297,
+        "failed": 0
+      }
+    },
+    {
+      "name": "Supplementary routes, 20-second notice, source messages, return and source-menu completed",
+      "pass": true,
+      "detail": {
+        "completed": true,
+        "passed": 211,
+        "total": 211,
+        "failed": 0
+      }
+    },
+    {
+      "name": "Real 20-second notice check exists and passed",
+      "pass": true
+    },
+    {
+      "name": "Original source message immutability check exists and passed",
+      "pass": true
+    },
+    {
+      "name": "core report describes original-engine isolation and no physical certification",
+      "pass": true
+    },
+    {
+      "name": "navigation report describes original-engine isolation and no physical certification",
+      "pass": true
+    },
+    {
+      "name": "pages report describes original-engine isolation and no physical certification",
+      "pass": true
+    },
+    {
+      "name": "supplement report describes original-engine isolation and no physical certification",
+      "pass": true
+    },
+    {
+      "name": "Every staged report still refers to the unchanged current UI files",
+      "pass": true
+    },
+    {
+      "name": "All unique observed assertions passed",
+      "pass": true
+    },
+    {
+      "name": "Candidate UI stays at the agreed freeze",
+      "pass": true,
+      "detail": "166bf20653424ed4"
+    },
+    {
+      "name": "Safe historical V8 before screenshots retained with provenance",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "completed": true,
+    "unique_assertions_passed": 447,
+    "unique_assertions_total": 447,
+    "unique_assertions_failed": 0,
+    "completion_gates_passed": 17,
+    "completion_gates_total": 17
+  },
+  "stage_receipts": {
+    "core": {
+      "file": "mohandsco-local-qa.json",
+      "summary": {
+        "completed": false,
+        "passed": 268,
+        "total": 268,
+        "failed": 0
+      },
+      "raw_receipt_partial": true,
+      "explanation": "268 core assertions completed; raw receipt intentionally remains incomplete because its later harness navigation case stopped. The separately corrected navigation receipt completes that stage."
+    },
+    "navigation": {
+      "file": "mohandsco-local-navigation-qa.json",
+      "summary": {
+        "completed": true,
+        "passed": 182,
+        "total": 182,
+        "failed": 0
+      },
+      "raw_receipt_partial": false,
+      "explanation": "Completed independent stage."
+    },
+    "pages": {
+      "file": "mohandsco-local-engines-qa.json",
+      "summary": {
+        "completed": true,
+        "passed": 297,
+        "total": 297,
+        "failed": 0
+      },
+      "raw_receipt_partial": false,
+      "explanation": "Completed independent stage."
+    },
+    "supplement": {
+      "file": "mohandsco-local-supplement-qa.json",
+      "summary": {
+        "completed": true,
+        "passed": 211,
+        "total": 211,
+        "failed": 0
+      },
+      "raw_receipt_partial": false,
+      "explanation": "Completed independent stage."
+    }
+  },
+  "checks": [
+    {
+      "name": "Fixture has no upstream script: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no upstream script: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture has no inline event or manifest: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Fixture preserves upstream message element: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original script blocks stay byte-identical: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Quarantine denies script /g2all/css/main.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Quarantine denies script /505/exploit.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Quarantine denies fetch /g2all/goldhen.bin",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Quarantine denies worker /worker.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Quarantine denies other /g2all/cachecss.manifest",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Quarantine permits only owned identity script",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Own route inventory matches 37 exact reviewed records",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 5.05",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 5.07",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 6.72",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.01",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.02",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.50",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.51",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.55",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.01",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.03",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.50",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.52",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.03",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.04",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.50",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.51",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.60",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 10.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 10.50",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.02",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.50",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.52",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.02",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.50",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.52",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.02",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.04",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.50",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.52",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 14.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 14.02",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 7.99",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 8.88",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 9.99",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 10.99",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 11.99",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 12.99",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 13.99",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 14.03",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 99.99",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked ",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 11.0",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 11.00.1",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4)",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4 11.000) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4 11.00.1) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 5 11.00)",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (Android 14; PlayStation 4 11.00)",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4 11.00) AppleWebKit/605.1.15 (KHTML, like Gecko) PlayStation 4 9.00",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned main has no iframe",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned main has no firmware selection UI",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned main has no external GamerHack redirect",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "V8 contact retained 01202306712",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "V8 contact retained 01202752735",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "V8 contact retained 035250179",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/Cairo-400.woff",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/Cairo-700.woff",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/atmosphere.jpg",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/brand.png",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/console.png",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/gamer.png",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "V8 primary stylesheet byte identity",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Upstream root stylesheet byte identity",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned UI has no source engine import/network/payload logic: mohandsco/device.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned UI does not persist activation: mohandsco/device.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned UI has no source engine import/network/payload logic: mohandsco/landing.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned UI does not persist activation: mohandsco/landing.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned UI has no source engine import/network/payload logic: mohandsco/identity.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Owned UI does not persist activation: mohandsco/identity.js",
+      "pass": true,
+      "observed_in": [
+        "core",
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "ps4-720 landing correct terminal state",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 launch is fail closed when not ready",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 root document quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 no frame or manual firmware input",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 no horizontal overflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 no uncaught UI exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 no automatic original workflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 no network request blocked during normal UI rendering",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 V8 geometry .content",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 V8 geometry .brand",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 V8 geometry .panel",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 V8 geometry .services",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 V8 geometry .contacts",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 V8 geometry .gamer",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 V8 geometry .console",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 exact visible firmware",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 primary action receives keyboard focus",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 primary action uses native same-origin document",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 destination engine stays quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 original message remains visible",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-720 identity does not infer activation",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 landing correct terminal state",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 launch is fail closed when not ready",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 root document quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 no frame or manual firmware input",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 no horizontal overflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 no uncaught UI exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 no automatic original workflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 no network request blocked during normal UI rendering",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 V8 geometry .content",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 V8 geometry .brand",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 V8 geometry .panel",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 V8 geometry .services",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 V8 geometry .contacts",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 V8 geometry .gamer",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 V8 geometry .console",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 exact visible firmware",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 primary action receives keyboard focus",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 primary action uses native same-origin document",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 destination engine stays quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 original message remains visible",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "ps4-1080 identity does not infer activation",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop landing correct terminal state",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop launch is fail closed when not ready",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop root document quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop no frame or manual firmware input",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop no horizontal overflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop no uncaught UI exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop no automatic original workflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop no network request blocked during normal UI rendering",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop V8 geometry .content",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop V8 geometry .brand",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop V8 geometry .panel",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop V8 geometry .services",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop V8 geometry .contacts",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop V8 geometry .gamer",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "desktop V8 geometry .console",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android landing correct terminal state",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android launch is fail closed when not ready",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android root document quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android no frame or manual firmware input",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android no horizontal overflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android no uncaught UI exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android no automatic original workflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android no network request blocked during normal UI rendering",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android V8 geometry .content",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android V8 geometry .brand",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android V8 geometry .panel",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android V8 geometry .services",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android V8 geometry .contacts",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android V8 geometry .gamer",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "android V8 geometry .console",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone landing correct terminal state",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone launch is fail closed when not ready",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone root document quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone no frame or manual firmware input",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone no horizontal overflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone no uncaught UI exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone no automatic original workflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "iphone no network request blocked during normal UI rendering",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown landing correct terminal state",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown launch is fail closed when not ready",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown root document quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown no frame or manual firmware input",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown no horizontal overflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown no uncaught UI exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown no automatic original workflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unknown no network request blocked during normal UI rendering",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported landing correct terminal state",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported launch is fail closed when not ready",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported root document quarantined",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported no frame or manual firmware input",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported no horizontal overflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported no uncaught UI exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported no automatic original workflow",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "unsupported no network request blocked during normal UI rendering",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Offline landing blocks source start",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Online event performs fresh detection",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Offline recovery has no source execution",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Denied storage does not block fresh detection",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Denied storage causes no uncaught exception",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "URL firmware query cannot override detected 11.00",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "No external handoff from root query",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Primary action revalidates changed firmware",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Changed firmware cannot start source",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Missing detection script fails closed",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Runtime script failure stops launch",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Runtime error never announces activation",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "bfcache reopen performs fresh unconfirmed detection",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Fresh reopen has no saved activation",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Reopen does not start source automatically",
+      "pass": true,
+      "observed_in": [
+        "core"
+      ]
+    },
+    {
+      "name": "Native action enters navigating synchronously",
+      "pass": true,
+      "observed_in": [
+        "navigation"
+      ]
+    },
+    {
+      "name": "Nonpersisted pageshow does not reset pending navigation",
+      "pass": true,
+      "observed_in": [
+        "navigation"
+      ]
+    },
+    {
+      "name": "Watchdog case made a real 204 navigation attempt",
+      "pass": true,
+      "observed_in": [
+        "navigation"
+      ]
+    },
+    {
+      "name": "Real 10-second navigation watchdog leaves loading",
+      "pass": true,
+      "observed_in": [
+        "navigation"
+      ]
+    },
+    {
+      "name": "Source workflow was never delivered or executed in 204 fault case",
+      "pass": true,
+      "observed_in": [
+        "navigation"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: index.html",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/theme.css",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/device.js",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/identity.js",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/landing.js",
+      "pass": true,
+      "observed_in": [
+        "navigation",
+        "pages",
+        "supplement"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 505/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 505/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 672/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 672goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900goldhen/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900goldhen/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900v3/cache.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900v3/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cache505.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cache700.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cache900.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cachecss.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cacheslopkit.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture renders identity: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture is isolated: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original message remains visible: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Original developer credits remain visible: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: restore/index.html",
+      "pass": true,
+      "observed_in": [
+        "pages"
+      ]
+    },
+    {
+      "name": "Source menu preserves all original script blocks",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Source menu preserves all original inline handlers",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Primary button fits initial 720p viewport 5.05",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Native quarantined route 5.05",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Destination badge reflects current firmware 5.05",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Route has zero original engine or binary requests 5.05",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Primary button fits initial 720p viewport 6.72",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Native quarantined route 6.72",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Destination badge reflects current firmware 6.72",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Route has zero original engine or binary requests 6.72",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Primary button fits initial 720p viewport 9.00",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Native quarantined route 9.00",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Destination badge reflects current firmware 9.00",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Route has zero original engine or binary requests 9.00",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Modern desktop browser limitation is truthful",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Real 20-second notice keeps operation unconfirmed",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Own watchdog never rewrites original source message",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Long-wait source message stays visible",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Engine bfcache badge detects current firmware",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Engine bfcache does not present prior message as current proof",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Engine bfcache retains original message verbatim",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Own source error notice remains unconfirmed",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Own source error notice preserves original message",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "Supplementary source test has zero original engine or binary requests",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-phone never invents firmware",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-phone has one visible identity header",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-phone original menu credits remain in content",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-phone only owned scripts execute",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-phone no original network or uncaught UI errors",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-unknown never invents firmware",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-unknown has one visible identity header",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-unknown original menu credits remain in content",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-unknown only owned scripts execute",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    },
+    {
+      "name": "source-menu-unknown no original network or uncaught UI errors",
+      "pass": true,
+      "observed_in": [
+        "supplement"
+      ]
+    }
+  ],
+  "source_guards": [
+    {
+      "stage": "core",
+      "file": "505/cache.html",
+      "expected": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "actual": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "505/index.html",
+      "expected": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "actual": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "672/index.html",
+      "expected": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "actual": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "672goldhen/index.html",
+      "expected": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "actual": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "900goldhen/cache.html",
+      "expected": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "actual": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "900goldhen/index.html",
+      "expected": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "actual": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "900v3/cache.html",
+      "expected": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "actual": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "900v3/index.html",
+      "expected": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "actual": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "g2all/cache505.html",
+      "expected": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "actual": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "g2all/cache700.html",
+      "expected": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "actual": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "g2all/cache900.html",
+      "expected": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "actual": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "g2all/cachecss.html",
+      "expected": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "actual": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "g2all/cacheslopkit.html",
+      "expected": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "actual": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "g2all/index.html",
+      "expected": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "actual": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "restore/index.html",
+      "expected": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "actual": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "index.html",
+      "expected": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "actual": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "mohandsco/theme.css",
+      "expected": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "actual": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "mohandsco/device.js",
+      "expected": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "actual": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "mohandsco/identity.js",
+      "expected": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "actual": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "match": true
+    },
+    {
+      "stage": "core",
+      "file": "mohandsco/landing.js",
+      "expected": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "actual": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "505/cache.html",
+      "expected": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "actual": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "505/index.html",
+      "expected": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "actual": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "672/index.html",
+      "expected": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "actual": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "672goldhen/index.html",
+      "expected": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "actual": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "900goldhen/cache.html",
+      "expected": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "actual": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "900goldhen/index.html",
+      "expected": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "actual": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "900v3/cache.html",
+      "expected": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "actual": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "900v3/index.html",
+      "expected": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "actual": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "g2all/cache505.html",
+      "expected": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "actual": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "g2all/cache700.html",
+      "expected": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "actual": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "g2all/cache900.html",
+      "expected": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "actual": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "g2all/cachecss.html",
+      "expected": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "actual": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "g2all/cacheslopkit.html",
+      "expected": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "actual": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "g2all/index.html",
+      "expected": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "actual": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "restore/index.html",
+      "expected": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "actual": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "index.html",
+      "expected": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "actual": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "mohandsco/theme.css",
+      "expected": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "actual": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "mohandsco/device.js",
+      "expected": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "actual": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "mohandsco/identity.js",
+      "expected": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "actual": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "match": true
+    },
+    {
+      "stage": "navigation",
+      "file": "mohandsco/landing.js",
+      "expected": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "actual": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "505/cache.html",
+      "expected": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "actual": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "505/index.html",
+      "expected": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "actual": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "672/index.html",
+      "expected": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "actual": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "672goldhen/index.html",
+      "expected": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "actual": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "900goldhen/cache.html",
+      "expected": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "actual": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "900goldhen/index.html",
+      "expected": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "actual": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "900v3/cache.html",
+      "expected": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "actual": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "900v3/index.html",
+      "expected": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "actual": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "g2all/cache505.html",
+      "expected": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "actual": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "g2all/cache700.html",
+      "expected": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "actual": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "g2all/cache900.html",
+      "expected": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "actual": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "g2all/cachecss.html",
+      "expected": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "actual": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "g2all/cacheslopkit.html",
+      "expected": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "actual": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "g2all/index.html",
+      "expected": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "actual": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "restore/index.html",
+      "expected": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "actual": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "index.html",
+      "expected": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "actual": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "mohandsco/theme.css",
+      "expected": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "actual": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "mohandsco/device.js",
+      "expected": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "actual": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "mohandsco/identity.js",
+      "expected": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "actual": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "match": true
+    },
+    {
+      "stage": "pages",
+      "file": "mohandsco/landing.js",
+      "expected": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "actual": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "505/cache.html",
+      "expected": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "actual": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "505/index.html",
+      "expected": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "actual": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "672/index.html",
+      "expected": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "actual": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "672goldhen/index.html",
+      "expected": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "actual": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "900goldhen/cache.html",
+      "expected": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "actual": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "900goldhen/index.html",
+      "expected": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "actual": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "900v3/cache.html",
+      "expected": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "actual": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "900v3/index.html",
+      "expected": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "actual": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "g2all/cache505.html",
+      "expected": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "actual": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "g2all/cache700.html",
+      "expected": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "actual": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "g2all/cache900.html",
+      "expected": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "actual": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "g2all/cachecss.html",
+      "expected": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "actual": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "g2all/cacheslopkit.html",
+      "expected": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "actual": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "g2all/index.html",
+      "expected": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "actual": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "restore/index.html",
+      "expected": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "actual": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "index.html",
+      "expected": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "actual": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "mohandsco/theme.css",
+      "expected": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "actual": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "mohandsco/device.js",
+      "expected": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "actual": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "mohandsco/identity.js",
+      "expected": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "actual": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+      "match": true
+    },
+    {
+      "stage": "supplement",
+      "file": "mohandsco/landing.js",
+      "expected": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "actual": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f",
+      "match": true
+    }
+  ],
+  "before_screenshot_provenance": [
+    {
+      "file": "before-v8-ps4-720-home.png",
+      "original": "C:\\Users\\10\\Desktop\\ps4jilibreak\\mohandsco\\reports\\v9\\qa\\v8-ps4-720-home.png",
+      "historical_v8_baseline": true,
+      "sha256": "b50ab81e5ea2c00489a4c74ecf6c9c527800308dc4ab54ef4a7610c6ba538f14"
+    },
+    {
+      "file": "before-v8-ps4-1080-home.png",
+      "original": "C:\\Users\\10\\Desktop\\ps4jilibreak\\mohandsco\\reports\\v9\\qa\\v8-ps4-1080-home.png",
+      "historical_v8_baseline": true,
+      "sha256": "2ffaf9308a4477e014a23153aa85faae603ab20f671e5f5b725cd7fe00cd87df"
+    },
+    {
+      "file": "before-v8-android-home.png",
+      "original": "C:\\Users\\10\\Desktop\\ps4jilibreak\\mohandsco\\reports\\v9\\qa\\v8-android-home.png",
+      "historical_v8_baseline": true,
+      "sha256": "e4bada03ba86b79ae2191cc6fd91c242b41a6b17384d0cb5d9b7151e310c7f73"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "before-v8-android-home.png",
+      "sha256": "e4bada03ba86b79ae2191cc6fd91c242b41a6b17384d0cb5d9b7151e310c7f73",
+      "bytes": 381192
+    },
+    {
+      "file": "before-v8-ps4-1080-home.png",
+      "sha256": "2ffaf9308a4477e014a23153aa85faae603ab20f671e5f5b725cd7fe00cd87df",
+      "bytes": 1737895
+    },
+    {
+      "file": "before-v8-ps4-720-home.png",
+      "sha256": "b50ab81e5ea2c00489a4c74ecf6c9c527800308dc4ab54ef4a7610c6ba538f14",
+      "bytes": 889459
+    },
+    {
+      "file": "mohandsco-local-android-home.png",
+      "sha256": "974f991dc9fc4d3e7aa2c4eebbdc37b900bd7b369a8396f74c02dc93ad1eee85",
+      "bytes": 390349
+    },
+    {
+      "file": "mohandsco-local-desktop-home.png",
+      "sha256": "92c7f85c4b55e7a96cd9a40e394e2198c0c7d910a6ea16caa94e96722e66bf8f",
+      "bytes": 1125345
+    },
+    {
+      "file": "mohandsco-local-engine-505-cache.png",
+      "sha256": "3200a0e9d414f42d41f018a17c0ec408002433de797f90a9d3cf153f2bcc506d",
+      "bytes": 797994
+    },
+    {
+      "file": "mohandsco-local-engine-505-index.png",
+      "sha256": "21193fe4eb1e7583e0ef469334d183af874d13aa1fb9f1a18cf0fe1d95a5b72c",
+      "bytes": 887017
+    },
+    {
+      "file": "mohandsco-local-engine-672-index.png",
+      "sha256": "fd1423ed55e98b4d86806e1c87cfecdb02ee305159f2e8b8b218130fd5452a9b",
+      "bytes": 945650
+    },
+    {
+      "file": "mohandsco-local-engine-672goldhen-index.png",
+      "sha256": "ff6aba66773a27a929dd2958fa58e3d0aa5f56aab95fd680e5c04ee8563e1f5f",
+      "bytes": 804274
+    },
+    {
+      "file": "mohandsco-local-engine-900goldhen-cache.png",
+      "sha256": "30a9bfe1624a343ad40b059c4a3773c79d66edc5b253cdaff50639ea0867495c",
+      "bytes": 795045
+    },
+    {
+      "file": "mohandsco-local-engine-900goldhen-index.png",
+      "sha256": "2eac1e6ff6bdeaa4095f2fa9320d92c64246e1812dbbd4c9f67a0b303fb02861",
+      "bytes": 801528
+    },
+    {
+      "file": "mohandsco-local-engine-900v3-cache.png",
+      "sha256": "9336bb9052ffa5d1da57f16673adc7959db2c39c1a49da096aebb1483a7b6a33",
+      "bytes": 794473
+    },
+    {
+      "file": "mohandsco-local-engine-900v3-index.png",
+      "sha256": "2ee0faed0e0f791dd5d4ff2f9e33a956893782be85a0c7cc067493f2befab765",
+      "bytes": 885393
+    },
+    {
+      "file": "mohandsco-local-engine-g2all-cache505.png",
+      "sha256": "dfadbb98629d0959a584bbdd0692525b71d0920dfb21eca23b79913053e3bac7",
+      "bytes": 800372
+    },
+    {
+      "file": "mohandsco-local-engine-g2all-cache700.png",
+      "sha256": "dfadbb98629d0959a584bbdd0692525b71d0920dfb21eca23b79913053e3bac7",
+      "bytes": 800372
+    },
+    {
+      "file": "mohandsco-local-engine-g2all-cache900.png",
+      "sha256": "dfadbb98629d0959a584bbdd0692525b71d0920dfb21eca23b79913053e3bac7",
+      "bytes": 800372
+    },
+    {
+      "file": "mohandsco-local-engine-g2all-cachecss.png",
+      "sha256": "dfadbb98629d0959a584bbdd0692525b71d0920dfb21eca23b79913053e3bac7",
+      "bytes": 800372
+    },
+    {
+      "file": "mohandsco-local-engine-g2all-cacheslopkit.png",
+      "sha256": "dfadbb98629d0959a584bbdd0692525b71d0920dfb21eca23b79913053e3bac7",
+      "bytes": 800372
+    },
+    {
+      "file": "mohandsco-local-engine-g2all-index.png",
+      "sha256": "30a964c8844bc09a56770ce18fa168ab7a7dbcc23ca730e73d11c50d8096274e",
+      "bytes": 804308
+    },
+    {
+      "file": "mohandsco-local-engine-restore-index.png",
+      "sha256": "df49c0892e8919de6aadeecb87ee416dd227ae1658658fe23bfe7a4975644851",
+      "bytes": 801958
+    },
+    {
+      "file": "mohandsco-local-iphone-home.png",
+      "sha256": "974f991dc9fc4d3e7aa2c4eebbdc37b900bd7b369a8396f74c02dc93ad1eee85",
+      "bytes": 390349
+    },
+    {
+      "file": "mohandsco-local-missing-device.png",
+      "sha256": "206bc0f2129cbffcb078460e3463dcd16838efeb41c9f7434a90be0dab72cd31",
+      "bytes": 900464
+    },
+    {
+      "file": "mohandsco-local-navigating.png",
+      "sha256": "1725d2c993b74a84d8d9bf8d4caf075213271ca7de2822125ddbd02f0a15b3d9",
+      "bytes": 896186
+    },
+    {
+      "file": "mohandsco-local-navigation-timeout.png",
+      "sha256": "ce65d589306427b04db2a2539f4c183f63c825a7ec316c5c58d728fd53bb8f45",
+      "bytes": 888827
+    },
+    {
+      "file": "mohandsco-local-offline.png",
+      "sha256": "27a1e332664ce33ebd11dc412836ac554de4ebe72576f34ef422e30a6e791d72",
+      "bytes": 901018
+    },
+    {
+      "file": "mohandsco-local-ps4-1080-home.png",
+      "sha256": "2c1d85b7b6abf5433363618c452de77e262abcaa09310c05c70056546032d3e6",
+      "bytes": 1751229
+    },
+    {
+      "file": "mohandsco-local-ps4-1080-quarantined-engine.png",
+      "sha256": "e70a1862c1f65947cffc26905d1f217da80462b53993b5c6655114c348f55ba7",
+      "bytes": 1506282
+    },
+    {
+      "file": "mohandsco-local-ps4-720-home.png",
+      "sha256": "263fa1fdfd778d2a3fc793eafdfdd87e2818da7053901cf9089413777dc6b30e",
+      "bytes": 901327
+    },
+    {
+      "file": "mohandsco-local-ps4-720-quarantined-engine.png",
+      "sha256": "a1c323d7bde400f9aa6d348894e90c8a900901e19bf37887c0c583421b7632cd",
+      "bytes": 804567
+    },
+    {
+      "file": "mohandsco-local-returned.png",
+      "sha256": "c8f291ab0755e7c98b5f337f57b15fb3f715d72eb877bc1ae813eeed3d3a434a",
+      "bytes": 900595
+    },
+    {
+      "file": "mohandsco-local-runtime-error.png",
+      "sha256": "cb5cc93d8396a780bec1174de04bdfe512a5dc5c8be4ed2892ae14c7b77ca5de",
+      "bytes": 900317
+    },
+    {
+      "file": "mohandsco-local-source-menu-phone.png",
+      "sha256": "9c4c461cd5f50a7a3cc5d439799d2a5d23372c41ddeb76ddf43f27c2b8976ffa",
+      "bytes": 431558
+    },
+    {
+      "file": "mohandsco-local-source-menu-unknown.png",
+      "sha256": "9d35baccaec03a1ae0041649844c83840763b4ad210de0faab5687126408f8c4",
+      "bytes": 434138
+    },
+    {
+      "file": "mohandsco-local-storage-denied.png",
+      "sha256": "9cad6c9e96fd1cc12aa4ab24d02491a7203fca7ce52f45d254b3939f51dc2077",
+      "bytes": 900783
+    },
+    {
+      "file": "mohandsco-local-supplement-real-20-second-notice.png",
+      "sha256": "7c857c6c886e0896896b6718a9f7137b82a74749fc4ed38dbce3b7013d6f82a1",
+      "bytes": 803486
+    },
+    {
+      "file": "mohandsco-local-supplement-route-5.05.png",
+      "sha256": "742236cae16f90b21abb9e77161ca472d97094255386f309ce5fd057a95041fa",
+      "bytes": 887028
+    },
+    {
+      "file": "mohandsco-local-supplement-route-6.72.png",
+      "sha256": "f58f37deef0a9359c5dd99107268412c95dc79244dd98a5c9cfc51b696f97ce4",
+      "bytes": 804483
+    },
+    {
+      "file": "mohandsco-local-supplement-route-9.00.png",
+      "sha256": "f716a05f30941c4e1f1144445953bdca56e3a1c0bbd9d795fb7a5fd15121a3d8",
+      "bytes": 801913
+    },
+    {
+      "file": "mohandsco-local-supplement-source-return-and-error.png",
+      "sha256": "2f8be027d6f76f893c468e8fc20ac27428b561d77a62a1e482d38d3b9219085b",
+      "bytes": 801299
+    },
+    {
+      "file": "mohandsco-local-unknown-home.png",
+      "sha256": "4773715fe38d41f2f12ddeab3b2ecf0139a203479419baed30bcb81d87878a64",
+      "bytes": 893663
+    },
+    {
+      "file": "mohandsco-local-unsupported-home.png",
+      "sha256": "9a9744b1e06cb960f6a529819b614aedd2522f29b5a41252a3c2db15ec0c0dd2",
+      "bytes": 899878
+    }
+  ],
+  "limitations": [
+    "These are local installed Microsoft Edge tests, not cloud execution and not native PS4 tests.",
+    "Every original upstream HTML document is served as an in-memory quarantine: original scripts, handlers, worker/payload requests, manifests and redirects do not run.",
+    "The 15 original pages validate appearance, visible messages, credits and owned identity only. They do not validate the engine.",
+    "HTTP 204 is a controlled no-commit navigation fault, not a real-source response or evidence of successful modification. Actual aborted navigation replaced Edge with its internal error document.",
+    "Six baseline HTML files not materialized in the sparse checkout were not reconstructed or browser-tested.",
+    "Bundled Chromium and WebKit are not installed. No browser installation was downloaded.",
+    "No new fork staging deployment or production modification was performed by QA.",
+    "Old standalone V9 assertions are not used as current-fork functional results. Historical V8 screenshots/geometry are used solely as the protected design baseline."
+  ]
+}

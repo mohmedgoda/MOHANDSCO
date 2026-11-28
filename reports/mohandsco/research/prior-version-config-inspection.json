@@ -1,0 +1,18 @@
+[
+  {
+    "path": "g2all/700/config.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/700/config.js",
+    "sha256": "f31906b947300e11642f571e779a00468a2bd9993083dcd232bd4e6b6a8c0f83",
+    "bytes": 2609,
+    "checked_at": "2026-11-28T07:19:24.051152+00:00",
+    "retention": "Exact version values/metadata only; full implementation not retained"
+  },
+  {
+    "path": "g2all/900/config.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/900/config.js",
+    "sha256": "f31906b947300e11642f571e779a00468a2bd9993083dcd232bd4e6b6a8c0f83",
+    "bytes": 2609,
+    "checked_at": "2026-11-28T07:19:24.698985+00:00",
+    "retention": "Exact version values/metadata only; full implementation not retained"
+  }
+]

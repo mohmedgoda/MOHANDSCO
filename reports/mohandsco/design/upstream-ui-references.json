@@ -1,0 +1,1270 @@
+{
+  "observed_at": "2026-11-28T07:52:39.825621+00:00",
+  "baseline_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "method": "Read already-materialized textual baseline blobs only; HTML parsed inertly, no script/payload execution",
+  "files": [
+    {
+      "path": "505/cache.html",
+      "git_object_id": "3a368e802b6ef8935e14118900b2f0bf1d0c1d81",
+      "bytes": 1551,
+      "sha256": "d0dd41a33173b973da76e02c66cee1f67f53ec0ddd698a748126c968f4bda90d",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "cache.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/SpecterDev"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/Prb29327239"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "cache.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "505/index.html",
+      "git_object_id": "0836d6f903653d4d745159c0437e8dc9255fd3a2",
+      "bytes": 862350,
+      "sha256": "397ea9f2ada3fc42aa90ef0897eabfb2609c0ed7ec5a1eedf97694036936a10e",
+      "references": [
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "exploit.js"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "http://ps4trainer.com/Trainer/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/SpecterDev"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/Prb29327239"
+        }
+      ],
+      "inline_script_blocks": 2,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "../style.css",
+        "exploit.js",
+        "cache.html",
+        "http://ps4trainer.com/Trainer/index.html",
+        "goldhen_2.4b18.14.bin",
+        "goldhen_2.3_505.bin",
+        "todex.bin",
+        "dumper.bin",
+        "ftp.bin",
+        "app2usb.bin",
+        "backup.bin",
+        "restore.bin",
+        "enable-updates.bin",
+        "disable-updates.bin",
+        "kernel-dumper.bin",
+        "ps4debug100.bin",
+        "rif-renamer.bin",
+        "PS4ren.bin",
+        "webrte.bin",
+        "parental-controls.bin",
+        "Orbis-Toolbox-505.bin",
+        "arabic-guy100.bin",
+        "arabic-guy127.bin",
+        "arabic-guy132.bin",
+        "arabic-guy133.bin",
+        "Lamance-v0.9-1.38.bin",
+        "WildeModz-1.32.bin",
+        "WildeModz-1.33.bin",
+        "WildeModz-1.38.bin",
+        "WildeModz-1.46.bin",
+        "OystersMenu-v1.00.bin",
+        "OystersMenu-v1.13.bin",
+        "OystersMenu-v1.19.bin",
+        "OystersMenu-v1.24.bin",
+        "OystersMenu-v1.29.bin"
+      ]
+    },
+    {
+      "path": "672/index.html",
+      "git_object_id": "7d3bc4f8d7cbdefa06c6b8189e372f9c7db373f5",
+      "bytes": 1334148,
+      "sha256": "14c9b544e81ca4d67be766e5a744bfb5e3a46053e779fec4cf1108412f5f8d86",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "cache.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "http://ps4trainer.com/Trainer/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/sleirsgoevy"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        }
+      ],
+      "inline_script_blocks": 4,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "cache.manifest",
+        "../style.css",
+        "http://ps4trainer.com/Trainer/index.html",
+        "pl_loader.js",
+        "jb2.js",
+        "goldhen_2.4b18.14.bin",
+        "pl_hen_2.1.3.bin",
+        "pl_hen_2.1.3b.bin",
+        "pl_mira.bin",
+        "pl_FTP.bin",
+        "pl_App2usb.bin",
+        "pl_loaderBL.js",
+        "pl_DumperG.bin",
+        "pl_DumperU.bin",
+        "pl_DumperGU.bin",
+        "pl_DumperM.bin",
+        "pl_UpdatesEnable.bin",
+        "pl_UpdatesDisable.bin",
+        "pl_DBbackup.bin",
+        "pl_DBrestore.bin",
+        "pl_SaveDataBackup.bin",
+        "pl_SaveDataRestore.bin",
+        "pl_LinuxUSB.bin",
+        "pl_AvatarBackup.bin",
+        "pl_TrophyBackup.bin",
+        "pl_TrophyRestore.bin",
+        "pl_HDD_Backup.bin",
+        "pl_HDD_Restore.bin",
+        "pl_OfflineCacheBackup.bin",
+        "pl_OfflineCacheRestore.bin",
+        "pl_AvatarRestore.bin",
+        "pl_LinuxBaikal.bin",
+        "pl_HistoryBlocker.bin",
+        "pl_WebRTE.bin",
+        "pl_loaderWeb.js",
+        "payload.js",
+        "frontend.js",
+        "pl_PS4Debug.bin",
+        "pl_KernelDumper.bin",
+        "pl_loaderFW.js",
+        "pl_FWspoof.js",
+        "pl_ToDex.bin",
+        "pl_GTA_ArabicGuy100.bin",
+        "pl_GTA_ArabicGuy127.bin",
+        "pl_GTA_ArabicGuy132.bin",
+        "pl_GTA_Lamance-v0.9-1.38.bin",
+        "WildeModz-1.46.bin",
+        "OystersMenu-v1.3.8-v1.00.bin",
+        "OystersMenu-v1.3.8-v1.13.bin",
+        "OystersMenu-v1.3.8-v1.19.bin",
+        "OystersMenu-v1.3.8-v1.24.bin",
+        "OystersMenu-v1.3.8-v1.29.bin",
+        "pl_Orbis-Toolbox-672.bin",
+        "pl_FanThresh.js"
+      ]
+    },
+    {
+      "path": "672goldhen/index.html",
+      "git_object_id": "94d0745dd674bc522a874258724205227641f3b6",
+      "bytes": 18717,
+      "sha256": "99225c6a31a92ffdc646c95179f534366612caca295f824927faf8aa3fc787c5",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "cache.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "jb.js"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/sleirsgoevy"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        }
+      ],
+      "inline_script_blocks": 2,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "cache.manifest",
+        "../style.css",
+        "jb.js",
+        "goldhen_2.4b18.14.bin"
+      ]
+    },
+    {
+      "path": "900goldhen/cache.html",
+      "git_object_id": "b45629939937fac57784f92fcc3dc534a1fda1eb",
+      "bytes": 1356,
+      "sha256": "e66769f936fc23ec4db76f538577cd842bc93338063a5d3296fb8a1bd68a2247",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "cache.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/sleirsgoevy"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/Znullptr"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "cache.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "900goldhen/index.html",
+      "git_object_id": "27f2acafa043eb87c2e25c9003b26c42831aa2e4",
+      "bytes": 1934,
+      "sha256": "abadae1d1b406418425f2a3762fc7e0e2e8fe9c2175f994c2317adb0adbcd7f5",
+      "references": [
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "int64.js"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "rop.js"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "kexploit.js"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "webkit.js"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/sleirsgoevy"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/Znullptr"
+        }
+      ],
+      "inline_script_blocks": 2,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "../style.css",
+        "int64.js",
+        "rop.js",
+        "kexploit.js",
+        "webkit.js",
+        "cache.html",
+        "goldhen_2.4b18.14.bin"
+      ]
+    },
+    {
+      "path": "900v3/cache.html",
+      "git_object_id": "cea3f9dc53c2ec02775cd3eea8ec0e668f6909e2",
+      "bytes": 1375,
+      "sha256": "5a9f1c3f30bea4d17777218536c3332ea96c1f6c05c98743c209ffeef079e3a5",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "cache.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/sleirsgoevy"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/Znullptr"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "cache.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "900v3/index.html",
+      "git_object_id": "fc5f9cb4a45310d556e08cae2dff0e07b999ed1f",
+      "bytes": 26446,
+      "sha256": "a15a781bba666a7304cdc44283232bc1d4427cd8cc9da8143a908dfca377a599",
+      "references": [
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "int64.js"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "rop.js"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "kexploit.js"
+        },
+        {
+          "element": "script",
+          "attribute": "src",
+          "value": "webkit.js"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "webactivator.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "http://ps4trainer.com/Trainer/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/sleirsgoevy"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/Znullptr"
+        }
+      ],
+      "inline_script_blocks": 2,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "../style.css",
+        "int64.js",
+        "rop.js",
+        "kexploit.js",
+        "webkit.js",
+        "cache.html",
+        "webactivator.html",
+        "http://ps4trainer.com/Trainer/index.html",
+        "netcat.js",
+        "malloc.js",
+        "rop2.js",
+        "syscalls.js",
+        "syscalls2.js",
+        "Linux-1gb.js",
+        "jbc_loader.js",
+        "relocator.js",
+        "Linux-2gb.js",
+        "Linux-3gb.js",
+        "Linux-4gb.js",
+        "LinuxPro-1gb.js",
+        "LinuxPro-2gb.js",
+        "LinuxPro-3gb.js",
+        "LinuxPro-4gb.js",
+        "goldhen_2.4b18.14.bin",
+        "goldhen_2.3.bin",
+        "dumperG.bin",
+        "dumperU.bin",
+        "dumperSGU.bin",
+        "dumperMGU.bin",
+        "todex.bin",
+        "ftp.bin",
+        "app2usb.bin",
+        "backup.bin",
+        "restore.bin",
+        "enable-updates.bin",
+        "disable-updates.bin",
+        "history-blocker.bin",
+        "kernel-dumper.bin",
+        "module-dumper.bin",
+        "ps4debug.bin",
+        "disable-aslr.bin",
+        "exit-idu.bin",
+        "rif-renamer.bin",
+        "permanent-uart.bin",
+        "webrte.bin",
+        "Orbis-Toolbox-900.bin",
+        "southbridge.bin",
+        "arabic-guy100.bin",
+        "arabic-guy127.bin",
+        "arabic-guy132.bin",
+        "arabic-guy133.bin",
+        "Expulsion-V4.0-1.38.bin",
+        "Lamance-v0.9-1.38.bin",
+        "WildeModz-1.32.bin",
+        "WildeModz-1.33.bin",
+        "WildeModz-1.38.bin",
+        "WildeModz-1.46.bin",
+        "WildeModz-1.47.bin",
+        "BeefQueefMod-133.bin",
+        "BeefQueefMod-134.bin",
+        "BeefQueefMod-138d.bin",
+        "BeefQueefMod-Unified-147e.bin",
+        "OystersMenu-v1.00.bin",
+        "OystersMenu-v1.13.bin",
+        "OystersMenu-v1.19.bin",
+        "OystersMenu-v1.24.bin",
+        "OystersMenu-v1.29.bin"
+      ]
+    },
+    {
+      "path": "README.md",
+      "git_object_id": "be8fb3ca24a36d105cc8ee243f10ad2f6e4a14b3",
+      "bytes": 392,
+      "sha256": "00c1fed1d039231d266685d2f6b72bea5aebaef4f3ccad8b635ba7d5e81cdb53",
+      "references": [],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": []
+    },
+    {
+      "path": "g2all/505.manifest",
+      "git_object_id": "b066517b5a64a02a115aae3f3ddc31d498ccbf27",
+      "bytes": 111,
+      "sha256": "14d99efcfb76e8fc63842080150755859835097fb69bf5dea377cf8e276833c4",
+      "references": [
+        {
+          "line": "CACHE MANIFEST "
+        },
+        {
+          "line": "CACHE: "
+        },
+        {
+          "line": "../img.jpg"
+        },
+        {
+          "line": "../style.css"
+        },
+        {
+          "line": "goldhen_2.4b18.14.bin"
+        },
+        {
+          "line": "index.html"
+        },
+        {
+          "line": "505\\exploit.js"
+        },
+        {
+          "line": "NETWORK: "
+        },
+        {
+          "line": "* "
+        }
+      ],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": []
+    },
+    {
+      "path": "g2all/700.manifest",
+      "git_object_id": "e2a5114825423fcbe974e7921d32f1dfe116bfdd",
+      "bytes": 558,
+      "sha256": "217b3f9941250260efc3c086bd8eae00c730b6cb5c197ceb1a7439dee75a86a5",
+      "references": [
+        {
+          "line": "CACHE MANIFEST "
+        },
+        {
+          "line": "CACHE: "
+        },
+        {
+          "line": "../img.jpg"
+        },
+        {
+          "line": "../style.css"
+        },
+        {
+          "line": "goldhen_2.4b18.14.bin"
+        },
+        {
+          "line": "index.html"
+        },
+        {
+          "line": "700\\alert.js"
+        },
+        {
+          "line": "700\\config.js"
+        },
+        {
+          "line": "700\\lapse.js"
+        },
+        {
+          "line": "700\\psfree.js"
+        },
+        {
+          "line": "700\\send.js"
+        },
+        {
+          "line": "700\\kpatch\\700.elf"
+        },
+        {
+          "line": "700\\kpatch\\750.elf"
+        },
+        {
+          "line": "700\\kpatch\\800.elf"
+        },
+        {
+          "line": "700\\kpatch\\850.elf"
+        },
+        {
+          "line": "700\\lapse\\700.js"
+        },
+        {
+          "line": "700\\lapse\\750.js"
+        },
+        {
+          "line": "700\\lapse\\751.js"
+        },
+        {
+          "line": "700\\lapse\\800.js"
+        },
+        {
+          "line": "700\\lapse\\850.js"
+        },
+        {
+          "line": "700\\lapse\\852.js"
+        },
+        {
+          "line": "700\\module\\chain.js"
+        },
+        {
+          "line": "700\\module\\int64.js"
+        },
+        {
+          "line": "700\\module\\mem.js"
+        },
+        {
+          "line": "700\\module\\memtools.js"
+        },
+        {
+          "line": "700\\module\\offset.js"
+        },
+        {
+          "line": "700\\module\\rw.js"
+        },
+        {
+          "line": "700\\module\\utils.js"
+        },
+        {
+          "line": "700\\module\\view.js"
+        },
+        {
+          "line": "700\\rop\\700.js"
+        },
+        {
+          "line": "700\\rop\\750.js"
+        },
+        {
+          "line": "700\\rop\\800.js"
+        },
+        {
+          "line": "700\\rop\\850.js"
+        },
+        {
+          "line": "NETWORK: "
+        },
+        {
+          "line": "* "
+        }
+      ],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": []
+    },
+    {
+      "path": "g2all/900.manifest",
+      "git_object_id": "2a0be86cebf59f26383e424f460487dff3678f0d",
+      "bytes": 482,
+      "sha256": "6d046fe579d2b2e9eaad8f133ed458cc817a4cedecaa7ad0078d099a3be25104",
+      "references": [
+        {
+          "line": "CACHE MANIFEST "
+        },
+        {
+          "line": "CACHE: "
+        },
+        {
+          "line": "../img.jpg"
+        },
+        {
+          "line": "../style.css"
+        },
+        {
+          "line": "goldhen_2.4b18.14.bin"
+        },
+        {
+          "line": "index.html"
+        },
+        {
+          "line": "900\\alert.js"
+        },
+        {
+          "line": "900\\config.js"
+        },
+        {
+          "line": "900\\lapse.js"
+        },
+        {
+          "line": "900\\psfree.js"
+        },
+        {
+          "line": "900\\send.js"
+        },
+        {
+          "line": "900\\kpatch\\900.elf"
+        },
+        {
+          "line": "900\\kpatch\\903.elf"
+        },
+        {
+          "line": "900\\kpatch\\950.elf"
+        },
+        {
+          "line": "900\\lapse\\900.js"
+        },
+        {
+          "line": "900\\lapse\\903.js"
+        },
+        {
+          "line": "900\\lapse\\950.js"
+        },
+        {
+          "line": "900\\module\\chain.js"
+        },
+        {
+          "line": "900\\module\\constants.js"
+        },
+        {
+          "line": "900\\module\\int64.js"
+        },
+        {
+          "line": "900\\module\\mem.js"
+        },
+        {
+          "line": "900\\module\\memtools.js"
+        },
+        {
+          "line": "900\\module\\offset.js"
+        },
+        {
+          "line": "900\\module\\rw.js"
+        },
+        {
+          "line": "900\\module\\utils.js"
+        },
+        {
+          "line": "900\\module\\view.js"
+        },
+        {
+          "line": "900\\rop\\900.js"
+        },
+        {
+          "line": "900\\rop\\950.js"
+        },
+        {
+          "line": "NETWORK: "
+        },
+        {
+          "line": "* "
+        }
+      ],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": []
+    },
+    {
+      "path": "g2all/cache505.html",
+      "git_object_id": "b7b717ebf72c04d487ec6179170cf2847b2c99e3",
+      "bytes": 1469,
+      "sha256": "18d4145e6a9f92c6e71c8c0ab078155da7d599f669dc19993e093f4bcfdf21cc",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "505.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://x.com/Kameleonre_"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "505.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "g2all/cache700.html",
+      "git_object_id": "27d236d5242637635fb96e5170a709ddfac780d3",
+      "bytes": 1469,
+      "sha256": "a1ac3c8b09b9c600a892c987219586edf73f1ce7f5c3eba8acaa1f831a404cd6",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "700.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://x.com/Kameleonre_"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "700.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "g2all/cache900.html",
+      "git_object_id": "4919fbf1745da8bb18393a48b03d4e0ea9320430",
+      "bytes": 1469,
+      "sha256": "ca609bae5b3b689e5f061eea3e52e65ccdf2a2199354042a03fe78bca2ba86d1",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "900.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://x.com/Kameleonre_"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "900.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "g2all/cachecss.html",
+      "git_object_id": "840aa4c20be90429f476b38d8682a866bfa12302",
+      "bytes": 1469,
+      "sha256": "f83554aa9a86ef41e4bb9076d4b554786d004cd17a620af33a05b7bca67113f5",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "css.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://x.com/Kameleonre_"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "css.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "g2all/cacheslopkit.html",
+      "git_object_id": "105b575ba982c6e57fd15ba5d67604db42f64009",
+      "bytes": 1473,
+      "sha256": "71a4b53f094e27d166cf93b952bc5773bebaefb4e3cb3653b324850b40b79f77",
+      "references": [
+        {
+          "element": "html",
+          "attribute": "manifest",
+          "value": "slopkit.manifest"
+        },
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://x.com/Kameleonre_"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "slopkit.manifest",
+        "../style.css",
+        "index.html"
+      ]
+    },
+    {
+      "path": "g2all/css.manifest",
+      "git_object_id": "30a397ed34592fc7fc233e9097515cae3e45b8ba",
+      "bytes": 330,
+      "sha256": "24671d4af1f1ab6e072d66ae43bb12f0e813b6e4008d146341837856a81503da",
+      "references": [
+        {
+          "line": "CACHE MANIFEST"
+        },
+        {
+          "line": "CACHE:"
+        },
+        {
+          "line": "../img.jpg"
+        },
+        {
+          "line": "../style.css"
+        },
+        {
+          "line": "goldhen_2.4b18.14.bin"
+        },
+        {
+          "line": "index.html"
+        },
+        {
+          "line": "css\\lapse.js"
+        },
+        {
+          "line": "css\\loader.js"
+        },
+        {
+          "line": "css\\main.js"
+        },
+        {
+          "line": "css\\misc.js"
+        },
+        {
+          "line": "css\\worker.js"
+        },
+        {
+          "line": "css\\workers.js"
+        },
+        {
+          "line": "css\\ps4\\constants.js"
+        },
+        {
+          "line": "css\\ps4\\kernel.js"
+        },
+        {
+          "line": "css\\ps4\\userland.js"
+        },
+        {
+          "line": "css\\ps4\\patches\\1000.bin"
+        },
+        {
+          "line": "css\\ps4\\patches\\1050.bin"
+        },
+        {
+          "line": "css\\ps4\\patches\\1100.bin"
+        },
+        {
+          "line": "css\\ps4\\patches\\1102.bin"
+        },
+        {
+          "line": "NETWORK:"
+        },
+        {
+          "line": "*"
+        }
+      ],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": []
+    },
+    {
+      "path": "g2all/index.html",
+      "git_object_id": "5224d84b447a1b24485b58398415ef2d0d021944",
+      "bytes": 3814,
+      "sha256": "db73ce1b822c54cec0c7b779369730d2a5ffb28a6a9605beb191e4ee4baee928",
+      "references": [
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/_AlAzif"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://x.com/Kameleonre_"
+        }
+      ],
+      "inline_script_blocks": 1,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "../style.css",
+        "cache505.html",
+        "cache700.html",
+        "cache900.html",
+        "cachecss.html",
+        "cacheslopkit.html",
+        "505/exploit.js",
+        "700/alert.js",
+        "900/alert.js",
+        "css/main.js",
+        "slopkit/chain_lapse.js",
+        "slopkit/jb.js"
+      ]
+    },
+    {
+      "path": "g2all/slopkit.manifest",
+      "git_object_id": "e0b35fc5f26471498635c85149decce788e9494f",
+      "bytes": 543,
+      "sha256": "fdd06d7ee512845e28deeb5647ed33db0b81412a06112162773bff91c845b1a4",
+      "references": [
+        {
+          "line": "CACHE MANIFEST "
+        },
+        {
+          "line": "CACHE:"
+        },
+        {
+          "line": "../img.jpg"
+        },
+        {
+          "line": "../style.css"
+        },
+        {
+          "line": "goldhen_2.4b18.14.bin"
+        },
+        {
+          "line": "index.html"
+        },
+        {
+          "line": "slopkit\\afterglow.js"
+        },
+        {
+          "line": "slopkit\\chain_lapse.js"
+        },
+        {
+          "line": "slopkit\\core.js"
+        },
+        {
+          "line": "slopkit\\int64.js"
+        },
+        {
+          "line": "slopkit\\jb.js"
+        },
+        {
+          "line": "slopkit\\mem.js"
+        },
+        {
+          "line": "slopkit\\ps4_offsets.js"
+        },
+        {
+          "line": "slopkit\\rpc_worker.js"
+        },
+        {
+          "line": "slopkit\\patches\\1150.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1200.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1202.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1250.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1252.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1300.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1302.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1304.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1350.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1352.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1400.bin"
+        },
+        {
+          "line": "slopkit\\patches\\1402.bin"
+        },
+        {
+          "line": "NETWORK:"
+        },
+        {
+          "line": "*"
+        }
+      ],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": []
+    },
+    {
+      "path": "index.html",
+      "git_object_id": "db6a1305b303213dcffc21df04920d84cdbb8ac9",
+      "bytes": 3222,
+      "sha256": "8a1526c04010d48a2b1ff7d057da0e432a62999a4c89ba46380804ab9c654a01",
+      "references": [
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "672goldhen/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "672/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "900goldhen/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "900v3/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/GamerHack93"
+        },
+        {
+          "element": "img",
+          "attribute": "src",
+          "value": "btc.jpg"
+        },
+        {
+          "element": "img",
+          "attribute": "src",
+          "value": "eth.jpg"
+        }
+      ],
+      "inline_script_blocks": 2,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "style.css",
+        "g2all/index.html",
+        "505/index.html",
+        "672goldhen/index.html",
+        "672/index.html",
+        "900goldhen/index.html",
+        "900v3/index.html",
+        "restore/index.html"
+      ]
+    },
+    {
+      "path": "restore/index.html",
+      "git_object_id": "5f4c4226b7f283170a3e52548085a5fd6b46c5f4",
+      "bytes": 1694,
+      "sha256": "60bf5a529fd49b4ce16a73421310f46145e1038a7f0621af97252bf0b4b1d0d8",
+      "references": [
+        {
+          "element": "link",
+          "attribute": "href",
+          "value": "../style.css"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "672goldhen/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "672/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "900goldhen/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "900v3/index.html"
+        },
+        {
+          "element": "a",
+          "attribute": "href",
+          "value": "https://twitter.com/GamerHack93"
+        }
+      ],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": [],
+      "inert_quoted_resource_strings": [
+        "../style.css",
+        "505/index.html",
+        "672goldhen/index.html",
+        "672/index.html",
+        "900goldhen/index.html",
+        "900v3/index.html",
+        "../index.html"
+      ]
+    },
+    {
+      "path": "style.css",
+      "git_object_id": "1bef851f2a140b0a577d80497dc4e4455b6b0466",
+      "bytes": 1285,
+      "sha256": "8165adbe3e2127d83175f65d004b0d64cbd4083a36b1511158ccbb2cacea491d",
+      "references": [
+        {
+          "type": "css-url",
+          "value": "img.jpg"
+        }
+      ],
+      "inline_script_blocks": 0,
+      "explicit_license_terms": []
+    }
+  ],
+  "data_uri_false_positive_filter": "License-like strings inside data URIs or long lines excluded; no license conclusion based on incidental Base64 characters."
+}

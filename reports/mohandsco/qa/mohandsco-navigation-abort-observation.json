@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-11-28T08:19:44.403Z",
+  "evidence": "Structured diagnostic observed through the browser tool earlier in this QA session; kept separately from the corrected final HTTP 204 case.",
+  "test_only_response": "The requested same-origin source document was aborted with internetdisconnected before any original response was delivered.",
+  "before": {
+    "state": "navigating",
+    "disabled": false
+  },
+  "after": {
+    "state": null,
+    "text": "Looks like you're not connected to the internet\n\nLet's get you back online!\n\nERR_INTERNET_DISCONNECTED\nTroubleshoot\nWant to play a game while you wait?\nLaunch game\nMicrosoft Edge",
+    "quarantine": false
+  },
+  "conclusion": "Desktop Edge replaced the old document with its own built-in offline page. The site cannot keep showing its old-document watchdog after that replacement. This is not a PS4 behavior finding.",
+  "original_engine_executed": false
+}

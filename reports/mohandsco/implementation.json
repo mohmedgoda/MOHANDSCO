@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-28",
+  "base": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "branch": "work/mohandsco-v9-design-lock",
+  "modified_ui_pages": [
+    "505/cache.html",
+    "505/index.html",
+    "672/index.html",
+    "672goldhen/index.html",
+    "900goldhen/cache.html",
+    "900goldhen/index.html",
+    "900v3/cache.html",
+    "900v3/index.html",
+    "g2all/cache505.html",
+    "g2all/cache700.html",
+    "g2all/cache900.html",
+    "g2all/cachecss.html",
+    "g2all/cacheslopkit.html",
+    "g2all/index.html",
+    "restore/index.html"
+  ],
+  "cache_manifests_extended": [
+    "g2all/505.manifest",
+    "g2all/700.manifest",
+    "g2all/900.manifest",
+    "g2all/css.manifest",
+    "g2all/slopkit.manifest",
+    "505/cache.manifest",
+    "672/cache.manifest",
+    "672goldhen/cache.manifest",
+    "900goldhen/cache.manifest",
+    "900v3/cache.manifest"
+  ],
+  "source_scripts_modified": false,
+  "external_engine_executed": false,
+  "physical_ps4_tests": 0,
+  "own_asset_hashes": {
+    "atmosphere.jpg": "0e5f30d37f433b168fc9f717716673275a7a564d5e2643fc1187ac8933564417",
+    "brand.png": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6",
+    "Cairo-400.woff": "0bf81cc23bdb20a9f5f0eece622f6c3c4eb26490d4c0a705733e02a240b2d0a6",
+    "Cairo-700.woff": "bc652d25fd0432efd2b88bb4078653ea58d41228b698ad77eac7fe6ecf4b09c1",
+    "console.png": "deb94e9ab411a31f9f4ef995dae5a58821dad5bad8089efc6333507940b80068",
+    "gamer.png": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32",
+    "OFL.txt": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9"
+  },
+  "ui_version": "166bf20653424ed4",
+  "cache_resources": [
+    "/mohandsco/theme.css",
+    "/mohandsco/device.js",
+    "/mohandsco/identity.js",
+    "/mohandsco/assets/atmosphere.jpg",
+    "/mohandsco/assets/brand.png",
+    "/mohandsco/assets/console.png",
+    "/mohandsco/assets/gamer.png",
+    "/mohandsco/assets/Cairo-400.woff",
+    "/mohandsco/assets/Cairo-700.woff"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "observed_date": "2026-11-28",
+  "command": "git push --dry-run origin HEAD:refs/heads/work/mohandsco-v9-design-lock",
+  "result": "HTTP403; authenticated Git account lacks write permission to selected repository",
+  "dry_run": true,
+  "pushed": false,
+  "credentials_changed": false,
+  "production_deployed": false,
+  "next_requirement": "Authorize an account with repository Write permission through normal GitHub/Git authentication; never paste a token into chat or commit it."
+}

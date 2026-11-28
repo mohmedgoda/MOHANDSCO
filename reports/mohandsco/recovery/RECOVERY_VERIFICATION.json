@@ -1,0 +1,28 @@
+{
+  "recovered_utc": "2026-11-28T08:24:18.087069+00:00",
+  "source": "C:\\Users\\10\\Desktop\\ps4jilibreak\\mohandsco-fork",
+  "baseline_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "branch": "work/mohandsco-v9-design-lock",
+  "backup": "../recovery-backups/fork-recovery-20261128T081516Z/",
+  "backup_crc_verified": true,
+  "remote_read_command": "git ls-remote --heads --tags origin",
+  "remote_branches_observed": {
+    "main": "52edf4c347a407c58880304b9c17d0c4cc6aace0"
+  },
+  "remote_dev_branch_present_at_read": false,
+  "thread_search_scope": "Available thread list plus current conversation context and project checkpoints; no claim of all-account history scan",
+  "ui_version": "166bf20653424ed4",
+  "browser_result": "447/447 unique assertions;17/17 gates; local Edge",
+  "cloud_browser_executed": false,
+  "physical_ps4_executed": false,
+  "production_mutation": false,
+  "owned_javascript_modern_node_syntax_check": true,
+  "es5_parser_run": false,
+  "python_utilities_compile_check": true,
+  "own_presentation_bytes": 1405478,
+  "limitations": [
+    "No native PS4 memory or frame-rate measurements",
+    "Full inherited distribution review pending",
+    "Current Git credentials have no repository Write permission"
+  ]
+}

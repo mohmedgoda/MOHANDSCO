@@ -1,0 +1,1184 @@
+{
+  "reviewed_at": "2026-11-28T07:23:08.990765+00:00",
+  "source_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "registry_sha256_at_read": "94e065301b82cde437adb889293d27f3066e862a02b5f85258710fecdaadbe4b",
+  "inventory_count": 100,
+  "route_candidate_count": 37,
+  "physical_execution_verified_count": 0,
+  "scope": "GamerHack routing evidence only, separate from full-chain compatibility and GoldHEN activation. No numeric-range firmware routing is proposed.",
+  "routing_policy": "Known exact inventory plus current entry selector plus explicit component/version evidence; no synthetic 7.99/10.99/13.99.",
+  "gamerhack_route_exclusions_requiring_more_evidence": [
+    "10.01",
+    "10.70",
+    "10.71"
+  ],
+  "rows": [
+    {
+      "version": "1.01",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.05",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.06",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.07",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.50",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.50.1",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.51",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.52",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.60",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.61",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.62",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.70",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.71",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.72",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.74",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.75",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "1.76",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.00",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.01",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.02",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.03",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.04",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.50",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.51",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.55",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "2.57",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "3.00",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "3.10",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "3.11",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "3.15",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "3.50",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "3.55",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "3.70",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.00",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.01",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.05",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.06",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.07",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.50",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.55",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.70",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.71",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.72",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.73",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "4.74",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.00",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.01",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.03",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.05",
+      "gamerhack_route": "/505/index.html",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Exact named menu destination and page identity; source claim, no physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17",
+        "goldhen-2.4b17.2",
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.07",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Explicit equality in g2all selector; no physical execution verification.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.50",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.53",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.53.1",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Unknown",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.55",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "5.56",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.00",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.02",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.20",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.50",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.51",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.70",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.71",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17",
+        "goldhen-2.4b17.2",
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "6.72",
+      "gamerhack_route": "/672goldhen/index.html",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Exact named menu destination and page identity; source claim, no physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17",
+        "goldhen-2.4b17.2",
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "7.00",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "7.01",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "7.02",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "7.50",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "7.51",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "7.55",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "8.00",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "8.01",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "8.03",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "8.50",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "8.52",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "9.00",
+      "gamerhack_route": "/900goldhen/index.html",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Exact named menu destination and page identity; source claim, no physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17",
+        "goldhen-2.4b17.2",
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "9.03",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.3"
+      ],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "9.04",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "9.50",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "9.51",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "9.60",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND prior PSFree/Lapse exact list. Not a measured success claim.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Upstream Supported",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "10.00",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND named CSS version/patch key. Artifact presence is not an execution test.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17.2",
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Requires External Hardware",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "10.01",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17.2",
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Requires External Hardware",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "10.50",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND named CSS version/patch key. Artifact presence is not an execution test.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Requires External Hardware",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "10.70",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Requires External Hardware",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "10.71",
+      "gamerhack_route": null,
+      "route_candidate": false,
+      "evidence_status": "not_approved_by_this_review",
+      "basis": "No conservative GamerHack route approved by this review; this is not proof of impossibility or absence of another method.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Requires External Hardware",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "11.00",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND named CSS version/patch key. Artifact presence is not an execution test.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b17",
+        "goldhen-2.4b17.2",
+        "goldhen-2.4b17.3",
+        "goldhen-2.4b18"
+      ],
+      "legacy_method_classification_retained": "Requires External Hardware",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "11.02",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND named CSS version/patch key. Artifact presence is not an execution test.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "11.50",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "11.52",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "12.00",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.4"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "12.02",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.4",
+        "goldhen-2.4b18.8"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "12.50",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.7"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "12.52",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.7"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "13.00",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.9"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "13.02",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.12"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "13.04",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.12"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "13.50",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.12"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "13.52",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.11"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "14.00",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.13"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    },
+    {
+      "version": "14.02",
+      "gamerhack_route": "/g2all/",
+      "route_candidate": true,
+      "evidence_status": "upstream_route_claim",
+      "basis": "Known exact inventory version covered by current g2all selector AND explicit Slopkit version key/alias. No physical execution verification.",
+      "goldhen_exact_releases_retained": [
+        "goldhen-2.4b18.14"
+      ],
+      "legacy_method_classification_retained": "Experimental",
+      "physical_execution_verified": false,
+      "execution_success_claimed": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "observed_at": "2026-11-28T08:02:01.482495+00:00",
+  "scope": "Inert bounded HTTP text responses only; no browser execution, engine scripts or binaries requested.",
+  "responses": [
+    {
+      "url": "https://mohandsco.pages.dev/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://mohandsco.pages.dev/g2all/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://mohandsco.pages.dev/g2all/css.manifest",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://mohandsco.pages.dev/g2all/700.manifest",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://mohandsco.pages.dev/style.css",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

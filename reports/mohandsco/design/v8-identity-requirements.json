@@ -1,0 +1,51 @@
+{
+  "observed_at": "2026-11-28T07:53:27.856215+00:00",
+  "authoritative_v8_zip_sha256": "15338524fd1360d51b8af355cdee3489dc51e12deec0d2ab817f9cdcf4f23a87",
+  "protected_assets": [
+    {
+      "source_path": "assets/Cairo-400.woff",
+      "candidate_target": "mohandsco/assets/Cairo-400.woff",
+      "bytes": 41528,
+      "sha256": "0bf81cc23bdb20a9f5f0eece622f6c3c4eb26490d4c0a705733e02a240b2d0a6"
+    },
+    {
+      "source_path": "assets/Cairo-700.woff",
+      "candidate_target": "mohandsco/assets/Cairo-700.woff",
+      "bytes": 42564,
+      "sha256": "bc652d25fd0432efd2b88bb4078653ea58d41228b698ad77eac7fe6ecf4b09c1"
+    },
+    {
+      "source_path": "assets/atmosphere.jpg",
+      "candidate_target": "mohandsco/assets/atmosphere.jpg",
+      "bytes": 18069,
+      "sha256": "0e5f30d37f433b168fc9f717716673275a7a564d5e2643fc1187ac8933564417"
+    },
+    {
+      "source_path": "assets/brand.png",
+      "candidate_target": "mohandsco/assets/brand.png",
+      "bytes": 374505,
+      "sha256": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6"
+    },
+    {
+      "source_path": "assets/console.png",
+      "candidate_target": "mohandsco/assets/console.png",
+      "bytes": 213686,
+      "sha256": "deb94e9ab411a31f9f4ef995dae5a58821dad5bad8089efc6333507940b80068"
+    },
+    {
+      "source_path": "assets/gamer.png",
+      "candidate_target": "mohandsco/assets/gamer.png",
+      "bytes": 680443,
+      "sha256": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32"
+    }
+  ],
+  "v8_main_fragment_sha256": "b607249675466c305a6693bcfaf71f0a2bb54c850a00a3ebe5c5a99e118d618b",
+  "v8_style_sha256": "310e08b71d268c18cf5137bd172739dd14348c9cb9e5ff988474dcdc6f404dda",
+  "upstream_root_style_sha256": "8165adbe3e2127d83175f65d004b0d64cbd4083a36b1511158ccbb2cacea491d",
+  "upstream_root_style_git_oid": "1bef851f2a140b0a577d80497dc4e4455b6b0466",
+  "license_like_paths_in_upstream_tree": [],
+  "copy_performed_by_this_audit": false,
+  "engine_execution_performed": false,
+  "binary_content_fetched_by_this_audit": false,
+  "complete_engine_blob_count": 274
+}

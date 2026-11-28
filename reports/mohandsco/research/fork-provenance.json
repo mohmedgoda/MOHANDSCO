@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-11-28T07:51:57.288221+00:00",
+  "url": "https://api.github.com/repos/mohmedgoda/MOHANDSCO",
+  "status": 200,
+  "response_bytes": 16174,
+  "response_sha256": "f96cc41f9a4203e0e6e8b0645f866f42b92741a092c578123d4f3a0497faaadb",
+  "full_name": "mohmedgoda/MOHANDSCO",
+  "fork": true,
+  "private": false,
+  "default_branch": "main",
+  "pushed_at": "2026-11-19T01:41:44Z",
+  "updated_at": "2026-11-28T07:32:20Z",
+  "license_detected": null,
+  "parent": "GamerHack/GamerHack.github.io",
+  "source": "GamerHack/GamerHack.github.io",
+  "local_branch_at_review": "work/mohandsco-v9-design-lock",
+  "local_head_at_review": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "note": "Fork relationship and public visibility are observed metadata; they are not a blanket component redistribution grant."
+}

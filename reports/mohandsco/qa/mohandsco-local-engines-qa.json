@@ -1,0 +1,2152 @@
+{
+  "executed_at": "2026-11-28T08:15:05.660Z",
+  "mode": "quarantined-interface",
+  "source_root": "C:\\Users\\10\\Desktop\\ps4jilibreak\\mohandsco-fork",
+  "baseline_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "label": "local",
+  "completed": true,
+  "physical_console_tests": 0,
+  "original_engine_scripts_executed": 0,
+  "checks": [
+    {
+      "name": "Fixture has no upstream script: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 505/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 505/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 505/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 3,
+        "current": 5
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 505/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 108
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 672/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 4,
+        "current": 6
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 672/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 51
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 672goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 3,
+        "current": 5
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 672goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900goldhen/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900goldhen/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 6,
+        "current": 8
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900v3/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900v3/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900v3/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 6,
+        "current": 8
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900v3/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 179
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache505.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache505.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache700.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache700.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache900.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache900.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cachecss.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cachecss.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: restore/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0,
+        "current": 2
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: restore/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 12
+      }
+    },
+    {
+      "name": "Quarantine denies script /g2all/css/main.js",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies script /505/exploit.js",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies fetch /g2all/goldhen.bin",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies worker /worker.js",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies other /g2all/cachecss.manifest",
+      "pass": true
+    },
+    {
+      "name": "Quarantine permits only owned identity script",
+      "pass": true
+    },
+    {
+      "name": "Own route inventory matches 37 exact reviewed records",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 5.05",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 5.07",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 6.72",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.01",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.02",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.50",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.51",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 7.55",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.01",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.03",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.50",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 8.52",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.03",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.04",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.50",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.51",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 9.60",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 10.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 10.50",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.02",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.50",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 11.52",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.02",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.50",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 12.52",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.02",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.04",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.50",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 13.52",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 14.00",
+      "pass": true
+    },
+    {
+      "name": "Exact firmware chooses own-origin route 14.02",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 7.99",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 8.88",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 9.99",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 10.99",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 11.99",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 12.99",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 13.99",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 14.03",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 99.99",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked ",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 11.0",
+      "pass": true
+    },
+    {
+      "name": "Unverified or malformed firmware blocked 11.00.1",
+      "pass": true
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4)",
+      "pass": true
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4 11.000) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+      "pass": true
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4 11.00.1) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+      "pass": true
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 5 11.00)",
+      "pass": true
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (Android 14; PlayStation 4 11.00)",
+      "pass": true
+    },
+    {
+      "name": "No invented detection for Mozilla/5.0 (PlayStation 4 11.00) AppleWebKit/605.1.15 (KHTML, like Gecko) PlayStation 4 9.00",
+      "pass": true
+    },
+    {
+      "name": "Owned main has no iframe",
+      "pass": true
+    },
+    {
+      "name": "Owned main has no firmware selection UI",
+      "pass": true
+    },
+    {
+      "name": "Owned main has no external GamerHack redirect",
+      "pass": true
+    },
+    {
+      "name": "V8 contact retained 01202306712",
+      "pass": true
+    },
+    {
+      "name": "V8 contact retained 01202752735",
+      "pass": true
+    },
+    {
+      "name": "V8 contact retained 035250179",
+      "pass": true
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/brand.png",
+      "pass": true
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/console.png",
+      "pass": true
+    },
+    {
+      "name": "Protected V8 asset identity mohandsco/assets/gamer.png",
+      "pass": true
+    },
+    {
+      "name": "V8 primary stylesheet byte identity",
+      "pass": true
+    },
+    {
+      "name": "Upstream root stylesheet byte identity",
+      "pass": true
+    },
+    {
+      "name": "Owned UI has no source engine import/network/payload logic: mohandsco/device.js",
+      "pass": true
+    },
+    {
+      "name": "Owned UI does not persist activation: mohandsco/device.js",
+      "pass": true
+    },
+    {
+      "name": "Owned UI has no source engine import/network/payload logic: mohandsco/landing.js",
+      "pass": true
+    },
+    {
+      "name": "Owned UI does not persist activation: mohandsco/landing.js",
+      "pass": true
+    },
+    {
+      "name": "Owned UI has no source engine import/network/payload logic: mohandsco/identity.js",
+      "pass": true
+    },
+    {
+      "name": "Owned UI does not persist activation: mohandsco/identity.js",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture renders identity: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 505/cache.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 505/cache.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 505/cache.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 505/cache.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 505/cache.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 505/index.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 505/index.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 505/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 505/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 505/index.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 672/index.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 672/index.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 672/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 672/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 672/index.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 672goldhen/index.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 672goldhen/index.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 672goldhen/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 672goldhen/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 672goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900goldhen/cache.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 900goldhen/cache.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900goldhen/cache.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900goldhen/cache.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900goldhen/cache.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900goldhen/index.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 900goldhen/index.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900goldhen/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900goldhen/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900v3/cache.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 900v3/cache.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900v3/cache.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900v3/cache.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900v3/cache.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: 900v3/index.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: 900v3/index.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: 900v3/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: 900v3/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: 900v3/index.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cache505.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cache505.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cache505.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cache505.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cache505.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cache700.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cache700.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cache700.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cache700.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cache700.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cache900.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cache900.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cache900.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cache900.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cache900.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cachecss.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cachecss.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cachecss.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cachecss.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cachecss.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: g2all/index.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: g2all/index.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: g2all/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: g2all/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: g2all/index.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Branded fixture renders identity: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Branded fixture shows actual detected badge: restore/index.html",
+      "pass": true,
+      "detail": "إصدار الجهاز: 11.00"
+    },
+    {
+      "name": "Branded fixture is isolated: restore/index.html",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ]
+    },
+    {
+      "name": "Branded fixture has no original script/binary network: restore/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Branded fixture no uncaught UI error: restore/index.html",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Original message remains visible: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original developer credits remain visible: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Engine visual fixture no horizontal overflow: restore/index.html",
+      "pass": true,
+      "detail": {
+        "width": 1280,
+        "viewport": 1280
+      }
+    },
+    {
+      "name": "Source unchanged through QA: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: index.html",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/theme.css",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/device.js",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/identity.js",
+      "pass": true
+    },
+    {
+      "name": "Source unchanged through QA: mohandsco/landing.js",
+      "pass": true
+    }
+  ],
+  "fixtures": [
+    {
+      "file": "505/cache.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "aa8689806a4050f75020f9437380bd57b2ddf7913ef922c3faff97ea4040ea29",
+      "shipped_sha256": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e"
+    },
+    {
+      "file": "505/index.html",
+      "original_script_count": 5,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 108,
+      "fixture_sha256": "935305e9da56f1b4a2a24f685445b10f8bb93b781ad2706c1958742dceec8646",
+      "shipped_sha256": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb"
+    },
+    {
+      "file": "672/index.html",
+      "original_script_count": 6,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 51,
+      "fixture_sha256": "103ffe7a2621e32be243dec3d04be4b4ccc960f863214986fe95ac215ede70a2",
+      "shipped_sha256": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05"
+    },
+    {
+      "file": "672goldhen/index.html",
+      "original_script_count": 5,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 1,
+      "fixture_sha256": "a773fae4ea5455f9ec0a47c4f1deec2c50ed85abc310ac9d3009b499706c298d",
+      "shipped_sha256": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf"
+    },
+    {
+      "file": "900goldhen/cache.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "f27b8f133258f652f5b7363be85e9f2e459b1ab8763697c9dc0ec45cea8da996",
+      "shipped_sha256": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55"
+    },
+    {
+      "file": "900goldhen/index.html",
+      "original_script_count": 8,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 1,
+      "fixture_sha256": "78b0e753379322f75dd1fd2b25d7f712749fefea86cdad8b448567ea7088b4a1",
+      "shipped_sha256": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351"
+    },
+    {
+      "file": "900v3/cache.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "46c1c4c7a7615ba458a29a49be12382ff429c5c7a96206dd1d7466806334b1b4",
+      "shipped_sha256": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d"
+    },
+    {
+      "file": "900v3/index.html",
+      "original_script_count": 8,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 179,
+      "fixture_sha256": "35e83bd8f66f3b80518194727b591729c87ce8cfdfd41c30a4db935c18e8bd42",
+      "shipped_sha256": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49"
+    },
+    {
+      "file": "g2all/cache505.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "34418a355257fe5a21fa2c4d436171e28885d2569797fac622b586f7d9710886",
+      "shipped_sha256": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd"
+    },
+    {
+      "file": "g2all/cache700.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "34418a355257fe5a21fa2c4d436171e28885d2569797fac622b586f7d9710886",
+      "shipped_sha256": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a"
+    },
+    {
+      "file": "g2all/cache900.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "34418a355257fe5a21fa2c4d436171e28885d2569797fac622b586f7d9710886",
+      "shipped_sha256": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2"
+    },
+    {
+      "file": "g2all/cachecss.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "34418a355257fe5a21fa2c4d436171e28885d2569797fac622b586f7d9710886",
+      "shipped_sha256": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e"
+    },
+    {
+      "file": "g2all/cacheslopkit.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "34418a355257fe5a21fa2c4d436171e28885d2569797fac622b586f7d9710886",
+      "shipped_sha256": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc"
+    },
+    {
+      "file": "g2all/index.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "33395e724b3676b760899c860add4ae1208e69c7c7e63fe8d894f2e23f9f2467",
+      "shipped_sha256": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904"
+    },
+    {
+      "file": "restore/index.html",
+      "original_script_count": 2,
+      "retained_owned_scripts": [
+        "/mohandsco/device.js",
+        "/mohandsco/identity.js"
+      ],
+      "original_event_handler_count": 12,
+      "fixture_sha256": "de8915aadfb49747c294286350000a474b339a939d7ed2643bb9cdb95f7c8043",
+      "shipped_sha256": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526"
+    }
+  ],
+  "cases": [
+    {
+      "name": "engine-505/cache.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 5.05 FW Host v2.5 by GamerHack\n\n\nStarting Cache Installation...\nSpecial Thanks to:@_AlAzifLeeful@SpecterDevSiSTR0@Prb29327239",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-505-cache.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-505/index.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 5.05 FW Host v2.5 by GamerHack\n\n\nLoading... Please Wait\nSpecial Thanks to:@_AlAzifLeeful@SpecterDevSiSTR0@Prb29327239",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-505-index.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-672/index.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 6.72 FW Host v3.0 by GamerHack\n\n\nPass =     Main Payloads    Fail =\nGoldHEN v2.4b18.14 HEN v2.1.3 HEN v2.1.3b Mira\n\nPayloads\nJailbreak FTP App2USB Bin Loader\nDump Game Only Dump Update Only Dump Game + Update Dump G. + U. Merged\nEnable Updates Disable Updates Backup and Restore History Blocker\nLinux USB Linux Baikal WebRTE PS4 Trainer Web\nToDEX PS4 Debug Kernel Dumper Spoof Firmware\nWeb-Activator Games Mods Orbis-Toolbox Fan Threshold°C\n\nSpecial Thanks to:@sleirsgoevyLeeful@_AlAzif",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-672-index.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-672goldhen/index.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPass =     PS4 6.72 FW GoldHEN Host by GamerHack    Fail =\n\n\nLoading GoldHEN v2.4b18.14... Please Wait\nSpecial Thanks to:@sleirsgoevyLeeful@_AlAzif",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-672goldhen-index.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-900goldhen/cache.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 9.00 FW GoldHEN Host by GamerHack\n\n\nWait a Moment...\nSpecial Thanks to:@sleirsgoevyChendoChap@ZnullptrSiSTR0",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-900goldhen-cache.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-900goldhen/index.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 9.00 FW GoldHEN Host by GamerHack\n\n\nLoading GoldHEN v2.4b18.14... Please Wait\nSpecial Thanks to:@sleirsgoevyChendoChap@ZnullptrSiSTR0",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-900goldhen-index.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-900v3/cache.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 9.00 FW Host v3.0 by GamerHack\n\n\nWait a Moment...\nSpecial Thanks to:@sleirsgoevyChendoChap@ZnullptrSiSTR0",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-900v3-cache.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-900v3/index.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 9.00 FW Host v3.0 by GamerHack\n\n\nLoading Jailbreak... Please Wait\n\n\nSpecial Thanks to:@sleirsgoevyChendoChap@ZnullptrSiSTR0",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-900v3-index.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-g2all/cache505.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack\n\n\nStarting Cache Installation...\nSpecial Thanks to:@_AlAzifChendoChap@Kameleonre_SiSTR0 Abc",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-g2all-cache505.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-g2all/cache700.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack\n\n\nStarting Cache Installation...\nSpecial Thanks to:@_AlAzifChendoChap@Kameleonre_SiSTR0 Abc",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-g2all-cache700.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-g2all/cache900.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack\n\n\nStarting Cache Installation...\nSpecial Thanks to:@_AlAzifChendoChap@Kameleonre_SiSTR0 Abc",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-g2all-cache900.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-g2all/cachecss.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack\n\n\nStarting Cache Installation...\nSpecial Thanks to:@_AlAzifChendoChap@Kameleonre_SiSTR0 Abc",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-g2all-cachecss.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-g2all/cacheslopkit.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack\n\n\nStarting Cache Installation...\nSpecial Thanks to:@_AlAzifChendoChap@Kameleonre_SiSTR0 Abc",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-g2all-cacheslopkit.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-g2all/index.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack\n\n\nLoading GoldHEN v2.4b18.14... Please Wait\nSpecial Thanks to:@_AlAzifChendoChap@Kameleonre_SiSTR0 Abc",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-g2all-index.png",
+      "fixture_only": true
+    },
+    {
+      "name": "engine-restore/index.html",
+      "state": null,
+      "badge": "إصدار الجهاز: 11.00",
+      "text": "إصدار الجهاز: 11.00\n\nهذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.\n\nالرئيسية\nPS4 Restore Host to User's Guide\n\n\nSelect Your Firmware\n5.05 FW v2.5 6.72 FW GoldHEN 6.72 FW v3.0\n9.00 FW GoldHEN 9.00 FW v3.0\nReturn\nDesigned by:@GamerHack93A special thanks to all the devs on the scene.",
+      "iframes": 0,
+      "manualSelect": 0,
+      "width": 1280,
+      "viewport": 1280,
+      "scripts": [
+        "http://127.0.0.1:9380/mohandsco/device.js",
+        "http://127.0.0.1:9380/mohandsco/identity.js"
+      ],
+      "quarantine": true,
+      "screenshot": "mohandsco-local-engine-restore-index.png",
+      "fixture_only": true
+    }
+  ],
+  "requests_blocked": [],
+  "source_sha256": {
+    "505/cache.html": "32d70513a5a3822b615f76ddb3deed664d5983bba8eee33984d9742b91a26b0e",
+    "505/index.html": "5088c49983a5a73a271daf813791b7e15787c3b73d450024122b58fa5d747efb",
+    "672/index.html": "732ab8b4113db4a09dac64bc5780ba1bf598fa9443c42e598adc05bc00fcec05",
+    "672goldhen/index.html": "471b29f9bc3c2ed932be756b06d30b31cb15f195dc7d30c68b1a3ff52be71faf",
+    "900goldhen/cache.html": "2941aa5b51d2b2ea3f279c815dd8b0aacc4178867f43acd0be0bc9b89fe9ec55",
+    "900goldhen/index.html": "89fb3b0ae92e8ef26f4606bb8b9def1b8e68da7b67ea6d8b4ab2e2fdd3a1c351",
+    "900v3/cache.html": "30a6e5872ced14a334d3318e6d2afe835393c9500446b92865a4a6822369c86d",
+    "900v3/index.html": "b61888ee55b7ce783592b358fcc5f5ee0c50fc94c12f8b293fadee0fb8260f49",
+    "g2all/cache505.html": "b85dde105d9f0ddcbbf143bb1bfeeb2528c8c0a69af6a0d678fefb27c5be93fd",
+    "g2all/cache700.html": "11517a169739ad102eeae9f4ca5666f7fa3d3eeca3683d94b72f458010c4059a",
+    "g2all/cache900.html": "59b52bcbf50a7a5669e101bd44b3fc59385808a36aee6092c0e1ae3647086bb2",
+    "g2all/cachecss.html": "a2a254fce0817aa85491cc015b338cb2c81e064cefb17fdcba1585d2011dc04e",
+    "g2all/cacheslopkit.html": "1cd075142b9d2a575b898fc5d1f8e2e5ef96a0dd72c80a8139170769f2af51cc",
+    "g2all/index.html": "3bcfed402253d8d2fda7a23a27e42675b42e0dbc12b3fc11710629c2b43b6904",
+    "restore/index.html": "bbbf5314c5c7a5ba4cc151cea82e54478872d78b2cd73d7da0406eb174548526",
+    "index.html": "ef1a50e5e4d97761102f118e8b827e746a8a34fb573aa1c5954f8a94f181c017",
+    "mohandsco/theme.css": "dbe4fecfce5156692508f88421e357262633edf315d38c38a0dd7dd01149b4b6",
+    "mohandsco/device.js": "a7dd8153fdfc0b14d6b1c035b557896cdbb92af22caf3bc734273ebcd353384b",
+    "mohandsco/identity.js": "efefa4115814b268c2e673a5724ee90debda5889209dc2de564926639875922d",
+    "mohandsco/landing.js": "2118d0d43bfaa381afbb1b75180808841c74d0a0a12623a9b68c91441620569f"
+  },
+  "excluded_baseline_paths": [
+    {
+      "file": "900v3/webactivator.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/505/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/672/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/672goldhen/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/900goldhen/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/900v3/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    }
+  ],
+  "limits": [
+    "Engine HTML is a quarantined test fixture, not a functional engine test.",
+    "Original inline scripts, event handlers, dynamic modules, workers, payloads and AppCache manifests are excluded from browser responses.",
+    "PS4 user-agent and viewport simulation on desktop Edge cannot certify native PS4 behavior or GoldHEN activation.",
+    "No binary or engine request is permitted to reach the network. No production mutation, push or deployment is performed."
+  ],
+  "git_head": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "git_branch": "work/mohandsco-v9-design-lock",
+  "exact_local_routes": [
+    {
+      "version": "5.05",
+      "target": "/505/index.html"
+    },
+    {
+      "version": "5.07",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "6.72",
+      "target": "/672goldhen/index.html"
+    },
+    {
+      "version": "7.00",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "7.01",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "7.02",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "7.50",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "7.51",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "7.55",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "8.00",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "8.01",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "8.03",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "8.50",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "8.52",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "9.00",
+      "target": "/900goldhen/index.html"
+    },
+    {
+      "version": "9.03",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "9.04",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "9.50",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "9.51",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "9.60",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "10.00",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "10.50",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "11.00",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "11.02",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "11.50",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "11.52",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "12.00",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "12.02",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "12.50",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "12.52",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "13.00",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "13.02",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "13.04",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "13.50",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "13.52",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "14.00",
+      "target": "/g2all/index.html"
+    },
+    {
+      "version": "14.02",
+      "target": "/g2all/index.html"
+    }
+  ],
+  "protected_assets": [
+    {
+      "file": "mohandsco/assets/Cairo-400.woff",
+      "expected": "0bf81cc23bdb20a9f5f0eece622f6c3c4eb26490d4c0a705733e02a240b2d0a6",
+      "actual": "0bf81cc23bdb20a9f5f0eece622f6c3c4eb26490d4c0a705733e02a240b2d0a6",
+      "bytes": 41528
+    },
+    {
+      "file": "mohandsco/assets/Cairo-700.woff",
+      "expected": "bc652d25fd0432efd2b88bb4078653ea58d41228b698ad77eac7fe6ecf4b09c1",
+      "actual": "bc652d25fd0432efd2b88bb4078653ea58d41228b698ad77eac7fe6ecf4b09c1",
+      "bytes": 42564
+    },
+    {
+      "file": "mohandsco/assets/atmosphere.jpg",
+      "expected": "0e5f30d37f433b168fc9f717716673275a7a564d5e2643fc1187ac8933564417",
+      "actual": "0e5f30d37f433b168fc9f717716673275a7a564d5e2643fc1187ac8933564417",
+      "bytes": 18069
+    },
+    {
+      "file": "mohandsco/assets/brand.png",
+      "expected": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6",
+      "actual": "e31f38d7e20d5e45d81537bfe1152da56a4199d0397b5e4f3ca2c3a350c1a9a6",
+      "bytes": 374505
+    },
+    {
+      "file": "mohandsco/assets/console.png",
+      "expected": "deb94e9ab411a31f9f4ef995dae5a58821dad5bad8089efc6333507940b80068",
+      "actual": "deb94e9ab411a31f9f4ef995dae5a58821dad5bad8089efc6333507940b80068",
+      "bytes": 213686
+    },
+    {
+      "file": "mohandsco/assets/gamer.png",
+      "expected": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32",
+      "actual": "c373ca5f79eb5aba664bfcdd7ea9edd6cbb9df44d0bcc0031bf9c86b6c6e5c32",
+      "bytes": 680443
+    }
+  ],
+  "url": "http://127.0.0.1:9380/",
+  "browser_availability": {
+    "chromium": false,
+    "webkit": false,
+    "edge": "Installed channel requested"
+  },
+  "browser_version": "158.0.4370.33",
+  "summary": {
+    "completed": true,
+    "passed": 297,
+    "total": 297,
+    "failed": 0
+  }
+}

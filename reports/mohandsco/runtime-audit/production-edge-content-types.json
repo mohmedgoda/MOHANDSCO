@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-28T08:03:46.956Z",
+  "scope": "Inert original-source HTTP text/header inspection using Edge with website JavaScript and service workers disabled; no engine or binary execution",
+  "responses": [
+    {
+      "path": "/",
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-ray": "a617dbce9ed0536a-CAI",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sat, 28 Nov 2026 08:03:52 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NJnjH0LQDUbrmrsWnXbXykOmwIU9Usei4XKiKJHQb4wJskQs0Pgoucm8L7oIU5FCUfloRG9j2%2F2t%2B%2FnWNRmv2Jk90Boy3k2xP5f3Dy5MXatKzAV9EyJ2tfvKP4%2F7jIYhKcimDf%2FtpG4sbyAGphrq8j08\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "x-content-type-options": "nosniff"
+      },
+      "sha256": "8a1526c04010d48a2b1ff7d057da0e432a62999a4c89ba46380804ab9c654a01",
+      "bytes": 3222
+    },
+    {
+      "path": "/g2all/",
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-ray": "a617dbcfff27536a-CAI",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sat, 28 Nov 2026 08:03:52 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=MQi0HfVA6avDtx6QBIj8nRgChEd8R5w26QOt5rQkD8pnj9craS8NyIZPjCYxabSVoT%2FqEVoQ4mR2g9pNwtzgZc6Yv9NXloJNm5sW%2FHCzEBXJETNHzBsQrXo7%2BSB%2FvTfe7q34tFqX1tnwjYis2TNw%2F26g\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "x-content-type-options": "nosniff"
+      },
+      "sha256": "db73ce1b822c54cec0c7b779369730d2a5ffb28a6a9605beb191e4ee4baee928",
+      "bytes": 3814
+    },
+    {
+      "path": "/g2all/css.manifest",
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-ray": "a617dbd06f43536a-CAI",
+        "content-length": "330",
+        "content-type": "text/cache-manifest; charset=utf-8",
+        "date": "Sat, 28 Nov 2026 08:03:53 GMT",
+        "etag": "\"1635db8d327a378e6b731efe174a7a41\"",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=rVyu8MILF52o19zbozaGiPFpmq%2F5XvQZ3u1aoqzl8vfy8qAmnRLdckbUbOZVUlACsHE3HnroQ%2Byb2XauM6Nrbv985QiH4ooNulLe4KAvwdWvKYkQran%2BfuMfQawASWeRPtPmNSipU2GJrM3aWRczl8pG\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "x-content-type-options": "nosniff"
+      },
+      "sha256": "24671d4af1f1ab6e072d66ae43bb12f0e813b6e4008d146341837856a81503da",
+      "bytes": 330
+    },
+    {
+      "path": "/g2all/700.manifest",
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-ray": "a617dbd2bfe8536a-CAI",
+        "content-length": "558",
+        "content-type": "text/cache-manifest; charset=utf-8",
+        "date": "Sat, 28 Nov 2026 08:03:53 GMT",
+        "etag": "\"a45d4fea725203de667bd28fc05ad802\"",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=o2FU27OxP6lNixXX0DsfX%2BQt2u0FWBTqe3hYQ79JXpJZl4u%2BGeDX4F%2FhnXCcUz9smC0sfj4j3XdDJau3snh%2BDaOMWlKtFaGT23YEEpRrju%2FGinMVtJkDwVqL9QF%2B4I5X%2BvIUfgTt%2BBWcwgZq5anXvX2j\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "x-content-type-options": "nosniff"
+      },
+      "sha256": "217b3f9941250260efc3c086bd8eae00c730b6cb5c197ceb1a7439dee75a86a5",
+      "bytes": 558
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-ray": "a617dbd56884536a-CAI",
+        "content-encoding": "br",
+        "content-type": "text/css; charset=utf-8",
+        "date": "Sat, 28 Nov 2026 08:03:53 GMT",
+        "etag": "W/\"bb63933c972fd87207e0f0602ce3d94a\"",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=KDpV96eS%2FsYi4gVgC9lOxyHZgMPcurzRBcmYtiTtwOLZwLDwNFabu75C%2B5N2pjIAFGZsO%2FrD0sOLIPpKJHnnU88Vi9NUwxa%2FZbeDFP3FtSKRZ12FdLFFFjrD9Zt7yVlyvlNyub93hf7IbAjrYs7QhqhO\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "x-content-type-options": "nosniff"
+      },
+      "sha256": "8165adbe3e2127d83175f65d004b0d64cbd4083a36b1511158ccbb2cacea491d",
+      "bytes": 1285
+    }
+  ],
+  "blocked": [
+    "https://mohandsco.pages.dev/btc.jpg",
+    "https://mohandsco.pages.dev/eth.jpg",
+    "https://mohandsco.pages.dev/img.jpg"
+  ]
+}

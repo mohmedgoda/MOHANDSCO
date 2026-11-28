@@ -1,0 +1,119 @@
+[
+  {
+    "path": "g2all/css/main.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/css/main.js",
+    "checked_at": "2026-11-28T07:18:02.025047+00:00",
+    "status": 200,
+    "bytes": 3178,
+    "sha256": "5f447e651f5ce8f20ecb0dbd2d5917da9f45818d09f8b5dc78366275b3e0370d",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/css/ps4/constants.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/css/ps4/constants.js",
+    "checked_at": "2026-11-28T07:18:02.906366+00:00",
+    "status": 200,
+    "bytes": 23889,
+    "sha256": "52c6af4a7f75c87238345ad6f6e0761a04e3c54a052ed68a5363461a5a92ef72",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/slopkit/ps4_offsets.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/slopkit/ps4_offsets.js",
+    "checked_at": "2026-11-28T07:18:03.570417+00:00",
+    "status": 200,
+    "bytes": 17278,
+    "sha256": "c8777be0a148d414e0f16224c2de4e6f3ad33db8dbc6fbcdab2dc701654b31bf",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/slopkit/jb.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/slopkit/jb.js",
+    "checked_at": "2026-11-28T07:18:04.279755+00:00",
+    "status": 200,
+    "bytes": 31557,
+    "sha256": "6a25023ddf4332174e91af44b520b06099b60c08a1c47aaaf78c9a39d9110f4d",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/slopkit/chain_lapse.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/slopkit/chain_lapse.js",
+    "checked_at": "2026-11-28T07:18:04.935262+00:00",
+    "status": 200,
+    "bytes": 209270,
+    "sha256": "9be0d73106be02283fa423a5df7e8eea0759c5c9aa3f7fff3b0ad904c50d7329",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/700/alert.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/700/alert.js",
+    "checked_at": "2026-11-28T07:18:05.862232+00:00",
+    "status": 200,
+    "bytes": 1697,
+    "sha256": "b3352504520ecf2a187d21cc3de4b1db93dedbfacd9d238e84428d5b0714759b",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/700/module/offset.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/700/module/offset.js",
+    "checked_at": "2026-11-28T07:18:06.569224+00:00",
+    "status": 200,
+    "bytes": 1930,
+    "sha256": "88ae276045da184e796b08fe951eae176e7b76f657d561a5803a62006d24a34b",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/900/alert.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/900/alert.js",
+    "checked_at": "2026-11-28T07:18:07.226758+00:00",
+    "status": 200,
+    "bytes": 1809,
+    "sha256": "2ab0603afd508f1df66df097ef422b439223cf8069c05264458e026e8e963ff1",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/900/module/offset.js",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/900/module/offset.js",
+    "checked_at": "2026-11-28T07:18:07.915333+00:00",
+    "status": 200,
+    "bytes": 1931,
+    "sha256": "1966bff1bd12a296bf8f1f0e6510416d2d9c2d40c20bfb85959034b281c955e1",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/cachecss.html",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/cachecss.html",
+    "checked_at": "2026-11-28T07:18:08.553461+00:00",
+    "status": 200,
+    "bytes": 1469,
+    "sha256": "f83554aa9a86ef41e4bb9076d4b554786d004cd17a620af33a05b7bca67113f5",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/css.manifest",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/css.manifest",
+    "checked_at": "2026-11-28T07:18:09.226926+00:00",
+    "status": 200,
+    "bytes": 330,
+    "sha256": "24671d4af1f1ab6e072d66ae43bb12f0e813b6e4008d146341837856a81503da",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/cacheslopkit.html",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/cacheslopkit.html",
+    "checked_at": "2026-11-28T07:18:09.886604+00:00",
+    "status": 200,
+    "bytes": 1473,
+    "sha256": "71a4b53f094e27d166cf93b952bc5773bebaefb4e3cb3653b324850b40b79f77",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  },
+  {
+    "path": "g2all/slopkit.manifest",
+    "url": "https://raw.githubusercontent.com/GamerHack/GamerHack.github.io/52edf4c347a407c58880304b9c17d0c4cc6aace0/g2all/slopkit.manifest",
+    "checked_at": "2026-11-28T07:18:10.545609+00:00",
+    "status": 200,
+    "bytes": 543,
+    "sha256": "fdd06d7ee512845e28deeb5647ed33db0b81412a06112162773bff91c845b1a4",
+    "inspection": "Inert text only; no evaluation, launch or binary retrieval; full implementation not retained"
+  }
+]

@@ -1,0 +1,622 @@
+{
+  "executed_at": "2026-11-28T07:55:54.905Z",
+  "mode": "quarantine-fixture-audit",
+  "source_root": "C:\\Users\\10\\Desktop\\ps4jilibreak\\mohandsco-fork",
+  "baseline_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "label": "local",
+  "completed": true,
+  "physical_console_tests": 0,
+  "original_engine_scripts_executed": 0,
+  "checks": [
+    {
+      "name": "Fixture has no upstream script: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 505/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 505/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 505/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 3,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 505/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 108
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 672/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 4,
+        "current": 4
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 672/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 51
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 672goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 3,
+        "current": 3
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 672goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900goldhen/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900goldhen/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 6,
+        "current": 6
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900goldhen/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900v3/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900v3/cache.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: 900v3/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 6,
+        "current": 6
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: 900v3/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 179
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache505.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache505.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache700.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache700.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cache900.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cache900.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cachecss.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cachecss.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/cacheslopkit.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: g2all/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 1,
+        "current": 1
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: g2all/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0
+      }
+    },
+    {
+      "name": "Fixture has no upstream script: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture has no inline event or manifest: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Fixture preserves upstream message element: restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "Original script blocks stay byte-identical: restore/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 0,
+        "current": 0
+      }
+    },
+    {
+      "name": "Original inline handlers remain in shipping file: restore/index.html",
+      "pass": true,
+      "detail": {
+        "baseline": 12
+      }
+    },
+    {
+      "name": "Quarantine denies script /g2all/css/main.js",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies script /505/exploit.js",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies fetch /g2all/goldhen.bin",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies worker /worker.js",
+      "pass": true
+    },
+    {
+      "name": "Quarantine denies other /g2all/cachecss.manifest",
+      "pass": true
+    },
+    {
+      "name": "Quarantine permits only owned identity script",
+      "pass": true
+    }
+  ],
+  "fixtures": [
+    {
+      "file": "505/cache.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "e8069868340196fc4baeec82528c6fee3b3a070110c191150422d4f6c05fa6b9",
+      "shipped_sha256": "d0dd41a33173b973da76e02c66cee1f67f53ec0ddd698a748126c968f4bda90d"
+    },
+    {
+      "file": "505/index.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 108,
+      "fixture_sha256": "5f242e4906f8a33465bdca35189da74c61e1c5f151b41a5698a14cddae29c481",
+      "shipped_sha256": "397ea9f2ada3fc42aa90ef0897eabfb2609c0ed7ec5a1eedf97694036936a10e"
+    },
+    {
+      "file": "672/index.html",
+      "original_script_count": 4,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 51,
+      "fixture_sha256": "e2c58fdb7ca6a05604c78e00b012cb1325a299513239266c065aa4aff1ddce55",
+      "shipped_sha256": "14c9b544e81ca4d67be766e5a744bfb5e3a46053e779fec4cf1108412f5f8d86"
+    },
+    {
+      "file": "672goldhen/index.html",
+      "original_script_count": 3,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 1,
+      "fixture_sha256": "41c118a1436f3cdccded2aebf2acb65791a66588dbc29f4b5dbb28c064d00c6b",
+      "shipped_sha256": "99225c6a31a92ffdc646c95179f534366612caca295f824927faf8aa3fc787c5"
+    },
+    {
+      "file": "900goldhen/cache.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "b7d196efe4c0f451d268537b428b2df38abc1ec88b1262f19cba7731b4eb7640",
+      "shipped_sha256": "e66769f936fc23ec4db76f538577cd842bc93338063a5d3296fb8a1bd68a2247"
+    },
+    {
+      "file": "900goldhen/index.html",
+      "original_script_count": 6,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 1,
+      "fixture_sha256": "6284d0d2d4a82b0d8b4abe53790d7866ae5bf2e88ff37c498ba5d57b17541384",
+      "shipped_sha256": "abadae1d1b406418425f2a3762fc7e0e2e8fe9c2175f994c2317adb0adbcd7f5"
+    },
+    {
+      "file": "900v3/cache.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "0f8c74777bb5c0e8c545622f4d59820798e28c453b483f7088d983961a272486",
+      "shipped_sha256": "5a9f1c3f30bea4d17777218536c3332ea96c1f6c05c98743c209ffeef079e3a5"
+    },
+    {
+      "file": "900v3/index.html",
+      "original_script_count": 6,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 179,
+      "fixture_sha256": "966a0edcdac04c87ce5b817162fa7cacec83c5948cfb7d572dedf7b54b8a440f",
+      "shipped_sha256": "a15a781bba666a7304cdc44283232bc1d4427cd8cc9da8143a908dfca377a599"
+    },
+    {
+      "file": "g2all/cache505.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "f94f8e22478dea1708218448ca5238f460a97c23d2360df94ef3b81883288ce0",
+      "shipped_sha256": "18d4145e6a9f92c6e71c8c0ab078155da7d599f669dc19993e093f4bcfdf21cc"
+    },
+    {
+      "file": "g2all/cache700.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "f94f8e22478dea1708218448ca5238f460a97c23d2360df94ef3b81883288ce0",
+      "shipped_sha256": "a1ac3c8b09b9c600a892c987219586edf73f1ce7f5c3eba8acaa1f831a404cd6"
+    },
+    {
+      "file": "g2all/cache900.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "f94f8e22478dea1708218448ca5238f460a97c23d2360df94ef3b81883288ce0",
+      "shipped_sha256": "ca609bae5b3b689e5f061eea3e52e65ccdf2a2199354042a03fe78bca2ba86d1"
+    },
+    {
+      "file": "g2all/cachecss.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "f94f8e22478dea1708218448ca5238f460a97c23d2360df94ef3b81883288ce0",
+      "shipped_sha256": "f83554aa9a86ef41e4bb9076d4b554786d004cd17a620af33a05b7bca67113f5"
+    },
+    {
+      "file": "g2all/cacheslopkit.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "f94f8e22478dea1708218448ca5238f460a97c23d2360df94ef3b81883288ce0",
+      "shipped_sha256": "71a4b53f094e27d166cf93b952bc5773bebaefb4e3cb3653b324850b40b79f77"
+    },
+    {
+      "file": "g2all/index.html",
+      "original_script_count": 1,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 0,
+      "fixture_sha256": "7e78e3e4af3c8dc01b8886f4cd2659c280eafd34e1c713d9690ee8f51a3fd4b6",
+      "shipped_sha256": "db73ce1b822c54cec0c7b779369730d2a5ffb28a6a9605beb191e4ee4baee928"
+    },
+    {
+      "file": "restore/index.html",
+      "original_script_count": 0,
+      "retained_owned_scripts": [],
+      "original_event_handler_count": 12,
+      "fixture_sha256": "276c305130bd9aef87bb4e38aa69bb0b218f18d13bd187deaf1e715f8ccb4b89",
+      "shipped_sha256": "60bf5a529fd49b4ce16a73421310f46145e1038a7f0621af97252bf0b4b1d0d8"
+    }
+  ],
+  "cases": [],
+  "requests_blocked": [],
+  "source_sha256": {
+    "505/cache.html": "d0dd41a33173b973da76e02c66cee1f67f53ec0ddd698a748126c968f4bda90d",
+    "505/index.html": "397ea9f2ada3fc42aa90ef0897eabfb2609c0ed7ec5a1eedf97694036936a10e",
+    "672/index.html": "14c9b544e81ca4d67be766e5a744bfb5e3a46053e779fec4cf1108412f5f8d86",
+    "672goldhen/index.html": "99225c6a31a92ffdc646c95179f534366612caca295f824927faf8aa3fc787c5",
+    "900goldhen/cache.html": "e66769f936fc23ec4db76f538577cd842bc93338063a5d3296fb8a1bd68a2247",
+    "900goldhen/index.html": "abadae1d1b406418425f2a3762fc7e0e2e8fe9c2175f994c2317adb0adbcd7f5",
+    "900v3/cache.html": "5a9f1c3f30bea4d17777218536c3332ea96c1f6c05c98743c209ffeef079e3a5",
+    "900v3/index.html": "a15a781bba666a7304cdc44283232bc1d4427cd8cc9da8143a908dfca377a599",
+    "g2all/cache505.html": "18d4145e6a9f92c6e71c8c0ab078155da7d599f669dc19993e093f4bcfdf21cc",
+    "g2all/cache700.html": "a1ac3c8b09b9c600a892c987219586edf73f1ce7f5c3eba8acaa1f831a404cd6",
+    "g2all/cache900.html": "ca609bae5b3b689e5f061eea3e52e65ccdf2a2199354042a03fe78bca2ba86d1",
+    "g2all/cachecss.html": "f83554aa9a86ef41e4bb9076d4b554786d004cd17a620af33a05b7bca67113f5",
+    "g2all/cacheslopkit.html": "71a4b53f094e27d166cf93b952bc5773bebaefb4e3cb3653b324850b40b79f77",
+    "g2all/index.html": "db73ce1b822c54cec0c7b779369730d2a5ffb28a6a9605beb191e4ee4baee928",
+    "restore/index.html": "60bf5a529fd49b4ce16a73421310f46145e1038a7f0621af97252bf0b4b1d0d8"
+  },
+  "excluded_baseline_paths": [
+    {
+      "file": "900v3/webactivator.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/505/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/672/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/672goldhen/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/900goldhen/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    },
+    {
+      "file": "restore/900v3/index.html",
+      "reason": "Not materialized in the authorized working checkout; not reconstructed or browser-tested."
+    }
+  ],
+  "limits": [
+    "Engine HTML is a quarantined test fixture, not a functional engine test.",
+    "Original inline scripts, event handlers, dynamic modules, workers, payloads and AppCache manifests are excluded from browser responses.",
+    "PS4 user-agent and viewport simulation on desktop Edge cannot certify native PS4 behavior or GoldHEN activation.",
+    "No binary or engine request is permitted to reach the network. No production mutation, push or deployment is performed."
+  ],
+  "git_head": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "git_branch": "work/mohandsco-v9-design-lock",
+  "summary": {
+    "completed": true,
+    "passed": 81,
+    "total": 81,
+    "failed": 0
+  }
+}

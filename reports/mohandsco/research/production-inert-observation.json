@@ -1,0 +1,30 @@
+{
+  "reviewed_at": "2026-11-28T07:51:58+00:00",
+  "method": "Inert urllib HTTP GET of exactly two HTML documents, without browser execution, subresource loads or binary requests. Bodies not retained.",
+  "production_changed_by_this_review": false,
+  "pages": [
+    {
+      "url": "https://mohandsco.pages.dev/",
+      "status": 200,
+      "bytes": 3222,
+      "sha256": "8a1526c04010d48a2b1ff7d057da0e432a62999a4c89ba46380804ab9c654a01",
+      "title": "PS4 Exploit Host by GamerHack",
+      "matches_pinned_upstream_entry": true,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_frame_options": null,
+      "content_security_policy": null
+    },
+    {
+      "url": "https://mohandsco.pages.dev/g2all/",
+      "status": 200,
+      "bytes": 3814,
+      "sha256": "db73ce1b822c54cec0c7b779369730d2a5ffb28a6a9605beb191e4ee4baee928",
+      "title": "PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack",
+      "matches_pinned_upstream_entry": true,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_frame_options": null,
+      "content_security_policy": null
+    }
+  ],
+  "interpretation": "Current production serves the upstream-source UI at the checked root and g2all routes. This supersedes earlier Phase2 claims that production still serves the old branded runtime. Equality of two HTML documents does not prove the whole deployment, Git integration configuration, subresource availability, licensing clearance or PS4 operation."
+}

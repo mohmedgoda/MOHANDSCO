@@ -21,3 +21,14 @@ css\ps4\patches\1102.bin
 
 NETWORK:
 *
+# MOHANDSCO presentation 166bf20653424ed4; original entries unchanged
+CACHE:
+/mohandsco/theme.css
+/mohandsco/device.js
+/mohandsco/identity.js
+/mohandsco/assets/atmosphere.jpg
+/mohandsco/assets/brand.png
+/mohandsco/assets/console.png
+/mohandsco/assets/gamer.png
+/mohandsco/assets/Cairo-400.woff
+/mohandsco/assets/Cairo-700.woff

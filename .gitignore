@@ -1,0 +1,8 @@
+/release/
+/reports/mohandsco/qa/**/*.png
+/reports/mohandsco/qa/*.png
+**/__pycache__/
+**/node_modules/
+.env
+.env.*
+!.env.example

@@ -4,7 +4,7 @@
  * يعرض الحالة الحقيقية «غير مدعوم» ويستمر الموقع أونلاين دون أي كسر. */
 (function () {
   'use strict';
-  var VERSION = '9.2';
+  var VERSION = '9.3';
   function makePill() {
     var el = document.getElementById('mohandsco-offline-status');
     if (el) { return el; }

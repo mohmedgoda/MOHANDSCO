@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- Phase D ONLY: temporary regression evidence harness. NOT part of the site.
+     Delete after Phase D tests. Loads the site in an iframe of exact size
+     (?w=1280&h=720&page=index.html) and reports: geometry, JS/resource errors,
+     performance resources, Cache Storage contents, Service Worker registration,
+     and SHA-256 (crypto.subtle) of identity assets + audio + key files. -->
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>انحدار — Phase D</title>
+<style>body{margin:0;background:#111;color:#fff;font-family:monospace}#info,#errors,#cache,#hashes,#sw{padding:8px;font-size:13px;white-space:pre-wrap}button{margin:8px;padding:8px 14px;font-size:14px}a#dl{display:none;margin:8px;padding:8px 14px;background:#f2c14e;color:#000;font-size:14px}iframe{display:block;border:2px solid #f2c14e;background:#020714}</style></head>
+<body><div id="info">جارٍ القياس…</div><div id="errors">ERRORS []</div><div id="cache">CACHE …</div><div id="sw">SW …</div><div id="hashes">SHA256 …</div><button id="remeasure" type="button">إعادة القياس</button><button id="makedl" type="button">تجهيز تنزيل JSON</button><a id="dl" download="phase-d-evidence.json" href="#">تنزيل ملف JSON بالأدلة</a><iframe id="f"></iframe>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w') || '1280', 10);
+  var h = parseInt(q.get('h') || '720', 10);
+  var page = q.get('page') || 'index.html';
+  var f = document.getElementById('f');
+  f.style.width = w + 'px'; f.style.height = h + 'px';
+  var errors = [];
+  var evidence = {page: page, viewportAsked: {w: w, h: h}, errors: errors};
+  function showErrors(){ document.getElementById('errors').textContent = 'ERRORS ' + JSON.stringify(errors); }
+  function attachErr(win){
+    if (!win || win.__dErrAttached) return;
+    win.__dErrAttached = true;
+    try {
+      win.addEventListener('error', function(e){
+        var t = e.target || {};
+        errors.push({type: 'resource-or-js', message: e.message || '', filename: e.filename || '', lineno: e.lineno || 0, src: t.src || t.href || ''});
+        showErrors();
+      }, true);
+      win.onerror = function(m, s, l){ errors.push({type: 'onerror', message: m, filename: s, lineno: l}); showErrors(); return false; };
+    } catch(e){}
+  }
+  var poll = setInterval(function(){ try { if (f.contentWindow) attachErr(f.contentWindow); } catch(e){} }, 50);
+  function r(el){ if(!el) return null; var b = el.getBoundingClientRect(); return {top:+b.top.toFixed(3), bottom:+b.bottom.toFixed(3), left:+b.left.toFixed(3), right:+b.right.toFixed(3), width:+b.width.toFixed(3), height:+b.height.toFixed(3)}; }
+  function hex(buf){ var a = new Uint8Array(buf), s = ''; for (var i=0;i<a.length;i++){ var x=a[i].toString(16); s += (x.length===1?'0':'')+x; } return s; }
+  function sha256(url){ return fetch(url).then(function(resp){ if(!resp.ok) throw new Error('HTTP '+resp.status+' '+url); return resp.arrayBuffer(); }).then(function(b){ return crypto.subtle.digest('SHA-256', b); }).then(hex); }
+  function collect(){
+    try {
+      var d = f.contentWindow.document, win = f.contentWindow;
+      var logo = d.querySelector('.brand img'), panel = d.querySelector('.panel'), launch = d.querySelector('.launch'), contacts = d.querySelector('.contacts');
+      var htmlClass = d.documentElement.className || '';
+      var scripts = d.querySelectorAll('script[src]'); var perfLoaded = false; for (var i=0;i<scripts.length;i++){ if(scripts[i].src && scripts[i].src.indexOf('perf.js')!==-1) perfLoaded = true; }
+      var res = []; try { var entries = win.performance.getEntriesByType('resource'); for (var j=0;j<entries.length;j++){ res.push({name: entries[j].name, transferSize: entries[j].transferSize, duration: +entries[j].duration.toFixed(1)}); } } catch(e){ res = [{error: String(e)}]; }
+      var out = {viewport:{w:win.innerWidth, h:win.innerHeight}, scrollWidth:d.documentElement.scrollWidth, clientWidth:d.documentElement.clientWidth, horizontalOverflow:d.documentElement.scrollWidth-d.documentElement.clientWidth, logo:r(logo), panel:r(panel), launch:r(launch), contacts:r(contacts), htmlClass:htmlClass, perfLoaded:perfLoaded, perfPaused:htmlClass.indexOf('mohandsco-paused')!==-1, perfSlow:htmlClass.indexOf('mohandsco-slow')!==-1, resources:res, resourceCount:res.length, pageTitle:d.title};
+      out.logoTop = out.logo ? out.logo.top : null;
+      out.logoClippedPx = out.logo ? Math.max(0, -out.logo.top) : null;
+      out.panelContactsOverlapPx = (out.panel && out.contacts) ? +(out.panel.bottom - out.contacts.top).toFixed(3) : null;
+      evidence.measure = out;
+      document.getElementById('info').textContent = 'RESULT ' + JSON.stringify(out);
+    } catch(e){ document.getElementById('info').textContent = 'ERROR ' + e; }
+  }
+  f.onload = function(){
+    clearInterval(poll);
+    attachErr(f.contentWindow);
+    setTimeout(function(){
+      collect();
+      try {
+        f.contentWindow.caches.keys().then(function(names){
+          evidence.cacheNames = names;
+          var jobs = names.map(function(n){ return f.contentWindow.caches.open(n).then(function(c){ return c.keys().then(function(reqs){ return {name:n, count:reqs.length, urls:reqs.map(function(rq){ return rq.url; })}; }); }); });
+          return Promise.all(jobs);
+        }).then(function(list){
+          evidence.caches = list;
+          document.getElementById('cache').textContent = 'CACHE ' + JSON.stringify(list);
+        }).catch(function(e){ document.getElementById('cache').textContent = 'CACHE ERROR ' + e; });
+      } catch(e){ document.getElementById('cache').textContent = 'CACHE ERROR ' + e; }
+      try {
+        if (f.contentWindow.navigator.serviceWorker) {
+          f.contentWindow.navigator.serviceWorker.getRegistration().then(function(reg){
+            evidence.sw = reg ? {active: reg.active ? reg.active.scriptURL : null, scope: reg.scope} : null;
+            document.getElementById('sw').textContent = 'SW ' + JSON.stringify(evidence.sw);
+          });
+        } else { document.getElementById('sw').textContent = 'SW unsupported'; }
+      } catch(e){ document.getElementById('sw').textContent = 'SW ERROR ' + e; }
+      var files = ['mohandsco/assets/brand.png','mohandsco/assets/gamer.png','mohandsco/assets/console.png','mohandsco/assets/atmosphere.jpg','mohandsco/assets/Cairo-400.woff','mohandsco/assets/Cairo-700.woff','mohandsco/assets/OFL.txt','mohandsco/audio/ayah-33-56-alafasy.mp3','mohandsco/style.css','mohandsco/theme.css','mohandsco/device.js','mohandsco/perf.js','mohandsco-sw.js','mohandsco/offline.js','index.html','source-menu.html'];
+      var done = 0; var hashes = {};
+      files.forEach(function(u){
+        sha256(u).then(function(hh){ hashes[u]=hh; }).catch(function(e){ hashes[u]='ERROR '+e; }).then(function(){
+          done++;
+          if (done === files.length) { evidence.sha256 = hashes; document.getElementById('hashes').textContent = 'SHA256 ' + JSON.stringify(hashes); }
+        });
+      });
+    }, 2000);
+  };
+  document.getElementById('remeasure').addEventListener('click', collect, false);
+  document.getElementById('makedl').addEventListener('click', function(){
+    evidence.errors = errors;
+    evidence.when = new Date().toISOString();
+    var blob = new Blob([JSON.stringify(evidence, null, 2)], {type:'application/json'});
+    var a = document.getElementById('dl');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'phase-d-evidence-' + w + 'x' + h + '-' + page.replace(/[^A-Za-z0-9]+/g,'_') + '.json';
+    a.style.display = 'inline-block';
+  }, false);
+  f.src = page;
+})();
+</script></body></html>

@@ -171,7 +171,7 @@
 
 ### التزامات المرحلة C على `work/mohandsco-v9-design-lock`
 
-`8a3fbb9` (style.css)، `758d0ed` (SW v9.3)، `91c1f2d` (perf.js)، `e8b77a4` (offline.js 9.3)، `d39b855` (theme.css)، `7a8753c` (source-menu.html)، `2cc311d` (index.html)، `9e30e98` و`d7b31ad` (صفحة الاختبار المؤقتة — أُنشئت ثم حُدّثت ثم حُذفت في `e551141`)، `f3a3831` (OFFLINE.md v9.3) — الرأس الحالي `e551141`.
+`8a3fbb9` (style.css)، `758d0ed` (SW v9.3)، `91c1f2d` (perf.js)، `e8b77a4` (offline.js 9.3)، `d39b855` (theme.css)، `7a8753c` (source-menu.html)، `2cc311d` (index.html)، `9e30e98` و`d7b31ad` (صفحة الاختبار المؤقتة — أُنشئت ثم حُدّثت ثم حُذفت في `e551141`)، `f3a3831` (OFFLINE.md v9.3).
 
 ### النشر والحدود المتبقية
 

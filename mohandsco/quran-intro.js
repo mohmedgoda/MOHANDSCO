@@ -8,8 +8,10 @@
  * - It never touches firmware detection, the runtime engines or any
  *   payload, and it never removes or hides the sound button.
  * - It never changes layout, colours, images, fonts or the button's
- *   place: the button keeps the class "quran-sound-toggle" and the
- *   same fixed position defined by the site stylesheets.
+ *   place: the button keeps the original id and class
+ *   "quran-intro-toggle" (styled in mohandsco/landing.css: fixed
+ *   44px circle, bottom-left corner, blue/purple gradient) and the
+ *   "is-muted" class when muted, exactly as before Phase A.
  * - Any audio error is contained here; it can never break the
  *   landing page and it is never reported as a device-detection
  *   failure (this module shares no state with the detection code).
@@ -198,10 +200,14 @@
       return label;
     }
 
+    /* The button keeps the original id/class "quran-intro-toggle"
+       (styled in mohandsco/landing.css) and the original "is-muted"
+       class when muted, so its place and design never change. */
     function syncIcon() {
       if (!btn) return;
       try {
         btn.innerHTML = iconFor();
+        btn.className = "quran-intro-toggle" + (userMuted ? " is-muted" : "");
         var label = labelFor();
         btn.setAttribute("aria-label", label);
         btn.title = label + " — نقرة مزدوجة لكتم الصوت";
@@ -481,11 +487,15 @@
         }, false);
       } catch (e) {}
     }
-    /* ---------- sound button: same place, same class, same design ---------- */
+    /* ---------- sound button: same place, same class, same design ----------
+       Original id/class "quran-intro-toggle" (styled in
+       mohandsco/landing.css: fixed 44px circle, bottom-left corner,
+       blue/purple gradient, "is-muted" variant when muted). */
     try {
       btn = doc.createElement("button");
       btn.type = "button";
-      btn.className = "quran-sound-toggle";
+      btn.id = "quran-intro-toggle";
+      btn.className = "quran-intro-toggle";
       btn.setAttribute("aria-label", "تشغيل تلاوة آية الافتتاح");
       btn.title = "تلاوة آية الافتتاح — نقرة للتشغيل/الإيقاف المؤقت/إعادة التشغيل، ونقرة مزدوجة لكتم الصوت";
       btn.addEventListener("click", function () {
@@ -554,7 +564,7 @@
        nothing on the page. */
     try {
       win.MohandscoQuranIntro = {
-        version: "phase-a-1",
+        version: "phase-a-2",
         getState: function () {
           return {
             state: state,

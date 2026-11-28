@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Phase C ONLY: temporary viewport measurement harness. NOT part of the site.
+     Delete after Phase C tests. Loads the site in an iframe of exact size
+     (?w=1280&h=720&page=index.html) and reports element geometry. -->
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>اختبار أبعاد — Phase C</title>
+<style>body{margin:0;background:#111;color:#fff;font-family:monospace}#info{padding:8px;font-size:14px;white-space:pre-wrap}iframe{display:block;border:2px solid #f2c14e;background:#020714}</style></head>
+<body><div id="info">جارٍ القياس…</div><iframe id="f"></iframe>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w') || '1280', 10);
+  var h = parseInt(q.get('h') || '720', 10);
+  var page = q.get('page') || 'index.html';
+  var f = document.getElementById('f');
+  f.style.width = w + 'px'; f.style.height = h + 'px'; f.src = page;
+  function r(el){ if(!el) return null; var b = el.getBoundingClientRect(); return {top:+b.top.toFixed(3), bottom:+b.bottom.toFixed(3), left:+b.left.toFixed(3), right:+b.right.toFixed(3), width:+b.width.toFixed(3), height:+b.height.toFixed(3)}; }
+  f.onload = function(){
+    setTimeout(function(){
+      try {
+        var d = f.contentWindow.document, win = f.contentWindow;
+        var logo = d.querySelector('.brand img'), panel = d.querySelector('.panel'), launch = d.querySelector('.launch'), contacts = d.querySelector('.contacts');
+        var out = {viewport:{w:win.innerWidth, h:win.innerHeight}, scrollWidth:d.documentElement.scrollWidth, clientWidth:d.documentElement.clientWidth, horizontalOverflow: d.documentElement.scrollWidth - d.documentElement.clientWidth, logo:r(logo), panel:r(panel), launch:r(launch), contacts:r(contacts)};
+        out.logoTop = out.logo ? out.logo.top : null;
+        out.logoClippedPx = out.logo ? Math.max(0, -out.logo.top) : null;
+        out.launchContactsOverlapPx = (out.launch && out.contacts) ? +(out.launch.bottom - out.contacts.top).toFixed(3) : null;
+        out.panelContactsOverlapPx = (out.panel && out.contacts) ? +(out.panel.bottom - out.contacts.top).toFixed(3) : null;
+        out.gapLaunchContactsPx = (out.launch && out.contacts) ? +(out.contacts.top - out.launch.bottom).toFixed(3) : null;
+        document.getElementById('info').textContent = 'RESULT ' + JSON.stringify(out);
+      } catch(e){ document.getElementById('info').textContent = 'ERROR ' + e; }
+    }, 2000);
+  };
+})();
+</script></body></html>

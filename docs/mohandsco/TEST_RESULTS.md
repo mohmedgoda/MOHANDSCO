@@ -55,3 +55,5 @@ python tools/verify-mohandsco-release.py
 ```
 
 كلمة engine-only في اسم خيار الاختبار تعني **عرض الصفحات المعزولة** ولا تنفذ المحرك. اقرأ QA_REVIEW_AR.md وتقرير JSON قبل إعادة تشغيل suite. فحص الأرشيف النهائي وpatch والبصمات له إيصال منفصل `release/mohandsco/FINAL_ARCHIVE_AUDIT.json`.
+
+فحص بناء الحزمة كشف فرق EOL في fixture تطبيق patch، وليس في ZIP: ورث Git المؤقت core.autocrlf=true من إعداد التثبيت، بينما المستودع false. حُفظت النتيجة الأولى، ثم طابقت fixture سياسة المستودع محليًا قبل إعادة فحص البايتات. لا تُطبّع بايتات الأصول أو تخفف شرط المقارنة لإخفاء الفروق.

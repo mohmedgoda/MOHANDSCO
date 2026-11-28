@@ -58,6 +58,8 @@ def main():
         target=Path(td).resolve()
         if not target.is_relative_to(OUT.resolve()):raise RuntimeError('Temporary patch directory escaped release root')
         run('init','-q',cwd=target)
+        run('config','core.autocrlf','false',cwd=target)
+        check('Patch fixture matches repository LF policy without changing global Git config',run('config','--get','core.autocrlf',cwd=target).decode().strip()=='false')
         for spec in original:
             p=target/spec.split(':',1)[1];p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(run('show',spec))
         patch=str((OUT/'MOHANDSCO_FORK_UI.patch').resolve())

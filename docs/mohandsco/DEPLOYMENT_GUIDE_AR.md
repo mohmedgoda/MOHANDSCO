@@ -27,4 +27,4 @@
 
 ## استخدام patch بدل ZIP
 
-طبّق `MOHANDSCO_FORK_UI.patch` على نسخة نظيفة من نفس المرجع، باستخدام `git apply --check` قبل `git apply`. هذه الطريقة تحفظ ملفات المصدر غير المذكورة. لا تمسح الفرع أو تعيد إنشاء الشجرة من ملفات sparse checkout، ولا تستخدم git clean/reset على عمل غير محفوظ.
+طبّق `MOHANDSCO_FORK_UI.patch` على نسخة نظيفة من نفس المرجع، باستخدام `git -c core.autocrlf=false apply --check` قبل `git -c core.autocrlf=false apply` للحفاظ على البايتات على Windows. هذا اختيار للأمر فقط ولا يغير إعدادات Git العامة. هذه الطريقة تحفظ ملفات المصدر غير المذكورة. لا تمسح الفرع أو تعيد إنشاء الشجرة من ملفات sparse checkout، ولا تستخدم git clean/reset على عمل غير محفوظ.

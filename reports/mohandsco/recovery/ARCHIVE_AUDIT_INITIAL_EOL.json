@@ -1,0 +1,1731 @@
+{
+  "checked_at": "2026-11-28T08:25:42.387490+00:00",
+  "source_commit": "c3015c15092a1da54b4b634a13d11e2fb0ff6bd2",
+  "ui_version": "166bf20653424ed4",
+  "scope": "Archive/readback/UI patch fixture verification only; no source engine execution",
+  "summary": {
+    "completed": true,
+    "passed": 397,
+    "total": 429,
+    "failed": 32
+  },
+  "checks": [
+    {
+      "name": "Frozen UI version retained",
+      "pass": true
+    },
+    {
+      "name": "Archive source commit is current HEAD",
+      "pass": true
+    },
+    {
+      "name": "Production, physical and public staging are not claimed",
+      "pass": true
+    },
+    {
+      "name": "Complete Cloudflare host ZIP is not misrepresented",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip CRC integrity",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip unique paths",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip bounded relative paths",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip no inherited executable exports",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip required reports and disclaimer",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 505/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 672/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 672goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 900goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 900v3/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/ACCEPTANCE_CHECKLIST.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/ARCHITECTURE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/BUG_REGISTER.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/CHANGELOG.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/DEPLOYMENT_GUIDE_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/DESIGN_INTEGRITY_REPORT.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/DESIGN_LOCK.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/FINAL_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/FIRMWARE_COMPATIBILITY.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/FORK_REVIEW.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/HANDOFF.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/LICENSING.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/PHYSICAL_TEST_MATRIX.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/RECOVERY_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/ROLLBACK_GUIDE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/ROOT_CAUSE_ANALYSIS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/SHARED_TASKS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file docs/mohandsco/TEST_RESULTS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/505.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/700.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/900.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/css.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file g2all/slopkit.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/assets/atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/assets/brand.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/assets/Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/assets/Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/assets/console.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/assets/gamer.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/assets/OFL.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/device.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/identity.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/landing.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/landing.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/style.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file mohandsco/theme.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file README_MOHANDSCO_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip reviewed file source-menu.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 505/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 672/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 672goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 900goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 900v3/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/ACCEPTANCE_CHECKLIST.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/ARCHITECTURE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/BUG_REGISTER.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/CHANGELOG.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/DEPLOYMENT_GUIDE_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/DESIGN_INTEGRITY_REPORT.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/DESIGN_LOCK.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/FINAL_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/FIRMWARE_COMPATIBILITY.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/FORK_REVIEW.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/HANDOFF.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/LICENSING.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/PHYSICAL_TEST_MATRIX.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/RECOVERY_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/ROLLBACK_GUIDE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/ROOT_CAUSE_ANALYSIS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/SHARED_TASKS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback docs/mohandsco/TEST_RESULTS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/505.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/700.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/900.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/css.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback g2all/slopkit.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/assets/atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/assets/brand.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/assets/Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/assets/Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/assets/console.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/assets/gamer.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/assets/OFL.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/device.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/identity.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/landing.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/landing.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/style.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback mohandsco/theme.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback README_MOHANDSCO_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip source readback source-menu.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip locked asset atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip locked asset brand.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip locked asset Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip locked asset Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip locked asset console.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip locked asset gamer.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip locked asset OFL.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip exact V8 primary CSS",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FORK_UI_UPDATE.zip explicit incomplete-host disclaimer",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip CRC integrity",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip unique paths",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip bounded relative paths",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip no inherited executable exports",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip required reports and disclaimer",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 505/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 672/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 672goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 900goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 900v3/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/ACCEPTANCE_CHECKLIST.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/ARCHITECTURE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/BUG_REGISTER.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/CHANGELOG.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/DEPLOYMENT_GUIDE_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/DESIGN_INTEGRITY_REPORT.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/DESIGN_LOCK.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/FINAL_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/FIRMWARE_COMPATIBILITY.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/FORK_REVIEW.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/HANDOFF.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/LICENSING.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/PHYSICAL_TEST_MATRIX.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/RECOVERY_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/ROLLBACK_GUIDE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/ROOT_CAUSE_ANALYSIS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/SHARED_TASKS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file docs/mohandsco/TEST_RESULTS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/505.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/700.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/900.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/css.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file g2all/slopkit.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/assets/atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/assets/brand.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/assets/Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/assets/Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/assets/console.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/assets/gamer.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/assets/OFL.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/device.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/identity.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/landing.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/landing.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/style.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file mohandsco/theme.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file README_MOHANDSCO_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip reviewed file source-menu.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback .gitignore",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 505/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 505/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 505/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 672/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 672/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 672goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 672goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 900goldhen/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 900goldhen/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 900goldhen/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 900v3/cache.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 900v3/cache.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback 900v3/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/ACCEPTANCE_CHECKLIST.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/ARCHITECTURE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/BUG_REGISTER.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/CHANGELOG.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/DEPLOYMENT_GUIDE_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/DESIGN_INTEGRITY_REPORT.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/DESIGN_LOCK.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/FINAL_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/FIRMWARE_COMPATIBILITY.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/FORK_REVIEW.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/HANDOFF.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/LICENSING.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/PHYSICAL_TEST_MATRIX.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/RECOVERY_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/ROLLBACK_GUIDE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/ROOT_CAUSE_ANALYSIS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/SHARED_TASKS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback docs/mohandsco/TEST_RESULTS.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/505.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/700.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/900.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/cache505.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/cache700.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/cache900.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/cachecss.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/cacheslopkit.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/css.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback g2all/slopkit.manifest",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/assets/atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/assets/brand.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/assets/Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/assets/Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/assets/console.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/assets/gamer.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/assets/OFL.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/device.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/identity.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/landing.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/landing.js",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/style.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback mohandsco/theme.css",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback README_MOHANDSCO_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/check-source-preservation.py",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/engine-blob-preservation-baseline.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/post-branding-preservation.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/quoted-resource-references.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/upstream-tree-baseline.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/upstream-tree-baseline.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/upstream-ui-references.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/design/v8-identity-requirements.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/git-write-permission.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/implementation.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/mohandsco-fixtures-qa.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/mohandsco-local-engines-qa.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/mohandsco-local-navigation-qa.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/mohandsco-local-partial-268.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/mohandsco-local-qa.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/mohandsco-local-supplement-qa.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/mohandsco-navigation-abort-observation.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/MOHANDSCO_QA_FINAL.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/qa/QA_REVIEW_AR.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/recovery/RECOVERY_VERIFICATION.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/fork-provenance.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/fork-tree-inventory.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/fork-tree-inventory.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/prior-compatibility-static-inspection.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/prior-exact-selectors-inspection.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/prior-gamerhack-evidence.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/prior-gamerhack-routing-evidence.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/prior-goldhen-reference-refresh.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/prior-head-observation.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/prior-version-config-inspection.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/production-inert-observation.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/research/README.md",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/runtime-audit/production-content-types.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback reports/mohandsco/runtime-audit/production-edge-content-types.json",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback restore/index.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback source-menu.html",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback tests/mohandsco-browser-qa.cjs",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback tests/mohandsco-production-headers.cjs",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback tests/mohandsco-qa-receipt.cjs",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback tools/prepare-mohandsco.py",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback tools/preview-mohandsco.py",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip source readback tools/verify-mohandsco-release.py",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip locked asset atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip locked asset brand.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip locked asset Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip locked asset Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip locked asset console.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip locked asset gamer.png",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip locked asset OFL.txt",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip exact V8 primary CSS",
+      "pass": true
+    },
+    {
+      "name": "MOHANDSCO_FINAL_SOURCE.zip explicit incomplete-host disclaimer",
+      "pass": true
+    },
+    {
+      "name": "SCREENSHOTS.zip CRC integrity",
+      "pass": true
+    },
+    {
+      "name": "SCREENSHOTS.zip unique paths",
+      "pass": true
+    },
+    {
+      "name": "SCREENSHOTS.zip bounded relative paths",
+      "pass": true
+    },
+    {
+      "name": "SCREENSHOTS.zip no inherited executable exports",
+      "pass": true
+    },
+    {
+      "name": "41 PNG screenshots included",
+      "pass": true,
+      "detail": 41
+    },
+    {
+      "name": "Screenshot bytes match before-v8-android-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match before-v8-ps4-1080-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match before-v8-ps4-720-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-android-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-desktop-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-505-cache.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-505-index.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-672-index.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-672goldhen-index.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-900goldhen-cache.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-900goldhen-index.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-900v3-cache.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-900v3-index.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-g2all-cache505.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-g2all-cache700.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-g2all-cache900.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-g2all-cachecss.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-g2all-cacheslopkit.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-g2all-index.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-engine-restore-index.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-iphone-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-missing-device.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-navigating.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-navigation-timeout.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-offline.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-ps4-1080-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-ps4-1080-quarantined-engine.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-ps4-720-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-ps4-720-quarantined-engine.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-returned.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-runtime-error.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-source-menu-phone.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-source-menu-unknown.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-storage-denied.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-supplement-real-20-second-notice.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-supplement-route-5.05.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-supplement-route-6.72.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-supplement-route-9.00.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-supplement-source-return-and-error.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-unknown-home.png",
+      "pass": true
+    },
+    {
+      "name": "Screenshot bytes match mohandsco-local-unsupported-home.png",
+      "pass": true
+    },
+    {
+      "name": "UI patch applies cleanly to original materialized UI baseline",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source source-menu.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 505/cache.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 505/index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 672/index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 672goldhen/index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 900goldhen/cache.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 900goldhen/index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 900v3/cache.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 900v3/index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/cache505.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/cache700.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/cache900.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/cachecss.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/cacheslopkit.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source restore/index.html",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/505.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/700.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/900.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/css.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source g2all/slopkit.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 505/cache.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 672/cache.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 672goldhen/cache.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 900goldhen/cache.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source 900v3/cache.manifest",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source mohandsco/device.js",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source mohandsco/identity.js",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source mohandsco/landing.css",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source mohandsco/landing.js",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source mohandsco/style.css",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source mohandsco/theme.css",
+      "pass": false
+    },
+    {
+      "name": "Patched bytes match source mohandsco/assets/atmosphere.jpg",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source mohandsco/assets/brand.png",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source mohandsco/assets/Cairo-400.woff",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source mohandsco/assets/Cairo-700.woff",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source mohandsco/assets/console.png",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source mohandsco/assets/gamer.png",
+      "pass": true
+    },
+    {
+      "name": "Patched bytes match source mohandsco/assets/OFL.txt",
+      "pass": true
+    },
+    {
+      "name": "Release checksum ACCEPTANCE_CHECKLIST.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum ARCHITECTURE.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum BUG_REGISTER.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum CHANGELOG.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum DEPLOYMENT_GUIDE_AR.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum DESIGN_INTEGRITY_REPORT.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum DESIGN_LOCK.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum FINAL_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum FIRMWARE_COMPATIBILITY.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum FORK_REVIEW.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum HANDOFF.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum LICENSING.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum MOHANDSCO_FINAL_SOURCE.zip",
+      "pass": true
+    },
+    {
+      "name": "Release checksum MOHANDSCO_FORK_UI.patch",
+      "pass": true
+    },
+    {
+      "name": "Release checksum MOHANDSCO_FORK_UI_UPDATE.zip",
+      "pass": true
+    },
+    {
+      "name": "Release checksum PHYSICAL_TEST_MATRIX.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum PROJECT_STATE.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum RECOVERY_REPORT_AR.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum RELEASE_RECEIPT.json",
+      "pass": true
+    },
+    {
+      "name": "Release checksum ROLLBACK_GUIDE.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum ROOT_CAUSE_ANALYSIS.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum SCREENSHOTS.zip",
+      "pass": true
+    },
+    {
+      "name": "Release checksum SHARED_TASKS.md",
+      "pass": true
+    },
+    {
+      "name": "Release checksum TEST_RESULTS.md",
+      "pass": true
+    },
+    {
+      "name": "447 unique assertions and17 gates remain accepted",
+      "pass": true
+    }
+  ]
+}

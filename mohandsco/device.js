@@ -1,5 +1,5 @@
 /* Own presentation/routing facts only. Upstream execution code is not modified. */
-/* Browser-only compatibility, 28 Nov 2026. 9.00 no longer routes to /900goldhen (pOOBs4, USB required); it routes to /g2all (PSFree/Lapse, browser-only). 12.50-14.02 have no documented browser-only method and get no launch target. */
+/* Browser-only compatibility, 28 Nov 2026. 9.00 no longer routes to /900goldhen (pOOBs4, USB required); it routes to /g2all (PSFree/Lapse, browser-only). 12.00-14.02 use afterglow (WebKit + APM UaF, NOT Lapse), documented by well0nez/afterglow-web and PSDevWiki; the repo's g2all/slopkit chain (jb.js / ps4_offsets.js / patches/*.bin) already covers all eleven versions. No version was tested on real hardware by MOHANDSCO. */
 (function(root){'use strict';
 var versions=["5.05","5.07","6.72","7.00","7.01","7.02","7.50","7.51","7.55","8.00","8.01","8.03","8.50","8.52","9.00","9.03","9.04","9.50","9.51","9.60","10.00","10.50","11.00","11.02","11.50","11.52","12.00","12.02","12.50","12.52","13.00","13.02","13.04","13.50","13.52","14.00","14.02"],special={'5.05':'/MOHANDSCO/505/index.html','6.72':'/MOHANDSCO/672goldhen/index.html'};
 function m(kind,method,label,source,note){return {kind:kind,method:method,label:label,source:source,note:note||''};}
@@ -32,17 +32,17 @@ var methods={
 '11.02':B('Lapse','g2all/css/main.js (WebKit userland + lapse.js) — سلسلة GamerHack في المستودع','لم يؤكدها Al-Azif/psfree-lapse الذي يدعم حتى 9.60 فقط، ولم تختبر على جهاز حقيقي.'),
 '11.50':B('Lapse','g2all/slopkit (chain_lapse.js / jb.js) — سلسلة GamerHack في المستودع','لم تختبر على جهاز حقيقي.'),
 '11.52':B('Lapse','g2all/slopkit (chain_lapse.js / jb.js) — سلسلة GamerHack في المستودع','لم تختبر على جهاز حقيقي.'),
-'12.00':B('Lapse','g2all/slopkit (chain_lapse.js / jb.js) — سلسلة GamerHack في المستودع','إزاحات 12.00 في المستودع مكتوب عليها UNTESTED-on-hardware.'),
-'12.02':B('Lapse','g2all/slopkit (chain_lapse.js / jb.js) — سلسلة GamerHack في المستودع','لم تختبر على جهاز حقيقي.'),
-'12.50':N('Lapse حتى 12.02 فقط.'),
-'12.52':N('Lapse حتى 12.02 فقط.'),
-'13.00':N('Lapse حتى 12.02 فقط.'),
-'13.02':N('Lapse حتى 12.02 فقط.'),
-'13.04':N('Lapse حتى 12.02 فقط.'),
-'13.50':N('Lapse حتى 12.02 فقط.'),
-'13.52':N('Lapse حتى 12.02 فقط.'),
-'14.00':N('Lapse حتى 12.02 فقط.'),
-'14.02':N('Lapse حتى 12.02 فقط.')
+'12.00':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1200.bin)','لم تختبر على جهاز حقيقي (UNTESTED-on-hardware في ملف الإزاحات).'),
+'12.02':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1202.bin)','لم تختبر على جهاز حقيقي (UNTESTED-on-hardware في ملف الإزاحات؛ WebKit مطابق لـ12.00).'),
+'12.50':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1250.bin)','لم تختبر على جهاز حقيقي؛ إزاحات النواة STILL-UNVERIFIED في ملف الإزاحات.'),
+'12.52':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1252.bin)','لم تختبر على جهاز حقيقي؛ تشارك 12.50 ولا يوجد تفريغ وحدات 12.52.'),
+'13.00':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1300.bin)','ملف الإزاحات يدّعي إثباتًا على الجهاز؛ لم يختبره MOHANDSCO على جهاز حقيقي.'),
+'13.02':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1302.bin)','ملف الإزاحات يدّعي إثباتًا على الجهاز (نواة مقيسة من kernel_1302.elf)؛ لم يختبره MOHANDSCO على جهاز حقيقي.'),
+'13.04':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1304.bin)','تشارك نواة 13.02 حسب ملف الإزاحات؛ لم يختبره MOHANDSCO على جهاز حقيقي.'),
+'13.50':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1350.bin)','ملف الإزاحات يدّعي إثباتًا على الجهاز لكن تصحيح 1350.bin نفسه UNTESTED-on-hw؛ لم يختبره MOHANDSCO على جهاز حقيقي.'),
+'13.52':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1352.bin)','ملف الإزاحات يدّعي أنه يعمل على الجهاز؛ تصحيح 1352.bin موثّق OFFLINE-ONLY؛ لم يختبره MOHANDSCO على جهاز حقيقي.'),
+'14.00':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1400.bin)','WebKit مطابق لـ13.52 حسب ملف الإزاحات؛ نواة afterglow (APM UaF)؛ لم يختبره MOHANDSCO على جهاز حقيقي.'),
+'14.02':B('afterglow','well0nez/afterglow-web (WebKit + APM UaF، ليس Lapse) + g2all/slopkit (jb.js / patches/1402.bin)','WebKit موروث من 14.00 وغير مقيس (unmeasured)؛ لم يختبره MOHANDSCO على جهاز حقيقي.')
 };
 function methodFor(value){var v=normalize(value);return Object.prototype.hasOwnProperty.call(methods,v)?methods[v]:null;}
 function normalize(value){var m=/^(\d{1,2})\.(\d{2})$/.exec(String(value||'').replace(/^\s+|\s+$/g,''));return m&&+m[1]>0?String(+m[1])+'.'+m[2]:'';}

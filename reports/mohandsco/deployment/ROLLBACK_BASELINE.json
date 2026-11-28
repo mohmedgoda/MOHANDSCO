@@ -1,0 +1,14 @@
+{
+  "prepared_utc": "2026-11-28T08:41:54.105884+00:00",
+  "production_not_changed": true,
+  "canonical_deployment_id": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+  "canonical_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "production_url": "https://mohandsco.pages.dev/",
+  "immutable_production_snapshot_url": "https://bf2cd1ff.mohandsco.pages.dev",
+  "production_branch": "main",
+  "development_branch": "work/mohandsco-v9-design-lock",
+  "production_rollback_executed": false,
+  "preview_auto_build_excluded": true,
+  "preview_rollback_strategy": "Keep each immutable preview URL and a SHA256-frozen UI artifact. If a later preview is rejected, redeploy the last approved UI-only artifact to the same non-production branch with explicit --branch; never deploy main.",
+  "future_production_rollback_strategy": "Only after explicit authorization for a production operation, use the pinned successful production deployment in Cloudflare dashboard Rollback, verify its commit and public response; do not execute in this phase."
+}

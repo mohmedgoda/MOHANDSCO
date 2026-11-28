@@ -24,7 +24,9 @@ def main():
     impl = json.loads((ROOT/'reports/mohandsco/implementation.json').read_text(encoding='utf-8'))
     check('Frozen UI version retained',receipt['ui_version']==impl['ui_version']=='166bf20653424ed4')
     check('Archive source commit is current HEAD',receipt['source_commit']==run('rev-parse','HEAD').decode().strip())
-    check('Production, physical and public staging are not claimed',not any(receipt[x] for x in ['production_deployed','physical_ps4_verified','public_staging_verified']))
+    check('Production and physical execution are not claimed',not any(receipt[x] for x in ['production_deployed','physical_ps4_verified']))
+    if receipt.get('public_staging_verified'):
+        check('Public preview is accurately limited to isolated UI',receipt.get('full_engine_staging_verified') is False and receipt.get('isolated_ui_preview',{}).get('environment')=='preview' and receipt.get('isolated_ui_preview_test_summary',{}).get('failed')==0)
     check('Complete Cloudflare host ZIP is not misrepresented',(OUT/'MOHANDSCO_CLOUDFLARE_READY.zip').exists() is False)
     required = {'index.html','source-menu.html','README_MOHANDSCO_AR.md','PROJECT_STATE.md','docs/mohandsco/PROJECT_STATE.md','docs/mohandsco/RECOVERY_REPORT_AR.md','docs/mohandsco/DESIGN_LOCK.md','docs/mohandsco/BUG_REGISTER.md','docs/mohandsco/TEST_RESULTS.md','docs/mohandsco/CHANGELOG.md','RELEASE_RECEIPT.json'}
     for name in ['MOHANDSCO_FORK_UI_UPDATE.zip','MOHANDSCO_FINAL_SOURCE.zip','SCREENSHOTS.zip']:

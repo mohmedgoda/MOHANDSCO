@@ -57,3 +57,11 @@ python tools/verify-mohandsco-release.py
 كلمة engine-only في اسم خيار الاختبار تعني **عرض الصفحات المعزولة** ولا تنفذ المحرك. اقرأ QA_REVIEW_AR.md وتقرير JSON قبل إعادة تشغيل suite. فحص الأرشيف النهائي وpatch والبصمات له إيصال منفصل `release/mohandsco/FINAL_ARCHIVE_AUDIT.json`.
 
 فحص بناء الحزمة كشف فرق EOL في fixture تطبيق patch، وليس في ZIP: ورث Git المؤقت core.autocrlf=true من إعداد التثبيت، بينما المستودع false. حُفظت النتيجة الأولى، ثم طابقت fixture سياسة المستودع محليًا قبل إعادة فحص البايتات. لا تُطبّع بايتات الأصول أو تخفف شرط المقارنة لإخفاء الفروق.
+
+## مرحلة HTTPS الجديدة بعد d3642b4
+
+بقيت نتائج المصدر447/447 و17/17 كما هي ولم تُكرر. بناء المعاينة الجديدة تحقق ساكنًا177/177، ثم اختُبر رابط https://6b63ab8f.mohandsco.pages.dev/ في Edge158.0.4370.45:254/254 ناجحة، completed:true، و23 لقطة جديدة. إصدارات Edge المسجلة تعكس وقت كل تشغيل؛ لا تغير نتائج المرحلة السابقة.
+
+قرأ الاختبار17مستندHTML عن HTTPS مع JavaScript معطل أولًا وطابق hashes قبل تفعيل وحدات UI فقط. تشمل الحالات native navigation إلىالمسارالمعزول والعودة/reload والاكتشاف720/1080/mobile/unknown/unsupported ووسمUI-only وعناصرالمصدرالمعطلة والأصولالستة وCSP/no-store و404بعناوينprobeمخترعة. لا طلبات production في هذه suite ولا محرك أوpayload. تقرير مقارنة الإنتاج المنفصل معطلJS لا يُخلط بهذه الحدود.
+
+الأدلة: reports/mohandsco/deployment/PREVIEW_TEST_RESULTS.json وPREVIEW_TEST_REVIEW_AR.md وPREVIEW_DESIGN_AUDIT.json. صور هذه المرحلة في DEPLOYMENT_SCREENSHOTS.zip، منفصلة عن41صورة المرحلة السابقة. Cloudflare canonical redirects منindex.html إلىالدليل متوقعة ضمننفسالأصل وليستتشغيلًا ناجحًا للمحرك. اختبارverify-only لأداةالنشر فحص36ملفًا وقواعدحمايةالإنتاج دونإعادةرفع. قبولPS4 الحقيقي مازالPending.

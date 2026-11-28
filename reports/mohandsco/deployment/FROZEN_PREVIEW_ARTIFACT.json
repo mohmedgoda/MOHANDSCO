@@ -1,0 +1,10 @@
+{
+  "archive": "MOHANDSCO_CLOUDFLARE_UI_PREVIEW.zip",
+  "sha256": "389f29c5c7d91c922cb289ba5196197957f59ce6e462a38da66b090a8f4a4c04",
+  "size_bytes": 1406154,
+  "scope": "UI-only generated artifact; no PS4 engine or payload",
+  "deployment_id": "6b63ab8f-1fde-4c1b-a17e-131267b87363",
+  "url": "https://6b63ab8f.mohandsco.pages.dev",
+  "source_commit": "d3642b4a10c5c02613338e13adcb4189154109ea",
+  "production_rollback_executed": false
+}

@@ -1,5 +1,7 @@
 # MOHANDSCO fork — licensing and distribution audit
 
+**Deployment-phase update, 28 November 2026:** Read `reports/mohandsco/deployment/LICENSING_REFRESH.md` before acting on this earlier bounded audit. Absence of a general detected licence does not establish a blanket prohibition on authorized UI work or a GitHub-fork branch push. GitHub official sign-in and current push permission were verified, and the development branch was pushed. Full inherited-binary distribution outside GitHub remains unreviewed; the separate Cloudflare preview publishes a clearly marked isolated UI artifact only. The earlier 403 is historical and resolved.
+
 Reviewed: **28 November 2026**. Baseline: `52edf4c347a407c58880304b9c17d0c4cc6aace0`, the same source commit already reviewed for V9. This is a bounded engineering audit, not legal clearance or a finding that all inherited material is unlawful. No binary was fetched or executed by this review.
 
 ## Observed scope

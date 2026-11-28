@@ -1,0 +1,201 @@
+{
+  "reviewed_at": "2026-11-28T08:36:44.371876+00:00",
+  "baseline_commit": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+  "candidate_commit": "d3642b4a10c5c02613338e13adcb4189154109ea",
+  "method": "Official policy/developer metadata HTTP reads plus Git tree object comparison. No engine/blob retrieval or execution. No compatibility re-audit.",
+  "local_evidence": {
+    "baseline_tracked_files": 311,
+    "candidate_tracked_files": 388,
+    "inherited_engine_files_compared": 274,
+    "inherited_engine_object_ids_unchanged": true,
+    "inherited_binary_paths": 163,
+    "changed_inherited_paths": [
+      "505/cache.html",
+      "505/cache.manifest",
+      "505/index.html",
+      "672/cache.manifest",
+      "672/index.html",
+      "672goldhen/cache.manifest",
+      "672goldhen/index.html",
+      "900goldhen/cache.html",
+      "900goldhen/cache.manifest",
+      "900goldhen/index.html",
+      "900v3/cache.html",
+      "900v3/cache.manifest",
+      "900v3/index.html",
+      "g2all/505.manifest",
+      "g2all/700.manifest",
+      "g2all/900.manifest",
+      "g2all/cache505.html",
+      "g2all/cache700.html",
+      "g2all/cache900.html",
+      "g2all/cachecss.html",
+      "g2all/cacheslopkit.html",
+      "g2all/css.manifest",
+      "g2all/index.html",
+      "g2all/slopkit.manifest",
+      "index.html",
+      "restore/index.html"
+    ],
+    "added_paths_count": 77,
+    "inherited_paths_deleted": [],
+    "scope_limit": "Unchanged object IDs are not a content/safety/licensing audit of those files."
+  },
+  "assessment": {
+    "github_ui_patch_push": "Distinct from off-platform host publication; no blanket licensing prohibition on authorized independent UI work inferred merely from absent repository licence. GitHub service permissions and inherited-file rights remain scoped.",
+    "cloudflare_host_distribution": "GitHub fork permission is not independent off-platform redistribution permission for every inherited component. Unknown permissions are an evidence gap, not proof of prohibition.",
+    "branch_trigger": "A GitHub push can also trigger a Pages preview/build. Actual project branch settings and output scope must be checked before calling it GitHub-only.",
+    "independent_layer": "Newly authored UI code/tests/reports and authorized user-supplied assets can be considered separately, with OFL font notice and attribution. Do not call a delta package a complete executable host.",
+    "current_git_write_permission": "Not checked by this licensing refresh. Historical 403 receipt is not a current authorization test.",
+    "blanket_legal_clearance": false,
+    "identified_blanket_ban_on_all_ui_pushes": false,
+    "physical_verification": false
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "GitHub Terms, User-Generated Content",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "checked_at": "2026-11-28T08:36:36.412596+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "bytes_read": 367615,
+      "sha256": "fdd258fdc29006dd2e75b671beca24bb32168f8331b5eb06bc874daa4471cf7f",
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S2",
+      "title": "GitHub Licensing a Repository",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "checked_at": "2026-11-28T08:36:37.414882+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "bytes_read": 226213,
+      "sha256": "098cb0e8c5dc538ce064e2ab5df428f5434be47ccf4be27b9b01bff47071fba3",
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S3",
+      "title": "User fork metadata",
+      "url": "https://api.github.com/repos/mohmedgoda/MOHANDSCO",
+      "checked_at": "2026-11-28T08:36:38.474112+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://api.github.com/repos/mohmedgoda/MOHANDSCO",
+      "bytes_read": 16174,
+      "sha256": "f96cc41f9a4203e0e6e8b0645f866f42b92741a092c578123d4f3a0497faaadb",
+      "observations": {
+        "full_name": "mohmedgoda/MOHANDSCO",
+        "fork": true,
+        "private": false,
+        "license": null,
+        "default_branch": "main",
+        "pushed_at": "2026-11-19T01:41:44Z",
+        "parent": "GamerHack/GamerHack.github.io"
+      },
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S4",
+      "title": "GamerHack repository metadata",
+      "url": "https://api.github.com/repos/GamerHack/GamerHack.github.io",
+      "checked_at": "2026-11-28T08:36:39.579304+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://api.github.com/repos/GamerHack/GamerHack.github.io",
+      "bytes_read": 5562,
+      "sha256": "83c0935350caf1420a24056f40deabfe7e374cc655eb5fa6f34eeecc155e7e25",
+      "observations": {
+        "full_name": "GamerHack/GamerHack.github.io",
+        "fork": false,
+        "private": false,
+        "license": null,
+        "default_branch": "main",
+        "pushed_at": "2026-11-19T01:41:44Z"
+      },
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S5",
+      "title": "GoldHEN developer repository metadata",
+      "url": "https://api.github.com/repos/GoldHEN/GoldHEN",
+      "checked_at": "2026-11-28T08:36:40.427313+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://api.github.com/repos/GoldHEN/GoldHEN",
+      "bytes_read": 5929,
+      "sha256": "8179379da23c87f410cde8a28a2f48a7f1ef6ab554ec1e14f2e097e4e68b33c8",
+      "observations": {
+        "full_name": "GoldHEN/GoldHEN",
+        "fork": false,
+        "private": false,
+        "license": null,
+        "default_branch": "master",
+        "pushed_at": "2026-02-10T18:05:00Z"
+      },
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S6",
+      "title": "PSFree developer repository metadata",
+      "url": "https://api.github.com/repos/Al-Azif/psfree-lapse",
+      "checked_at": "2026-11-28T08:36:41.416629+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://api.github.com/repos/Al-Azif/psfree-lapse",
+      "bytes_read": 5267,
+      "sha256": "a18cf7cdff3840cbdce8f6e67cbaead93ab1c69efd5c58bd0b9e9cf01346775c",
+      "observations": {
+        "full_name": "Al-Azif/psfree-lapse",
+        "fork": false,
+        "private": false,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "default_branch": "main",
+        "pushed_at": "2025-09-05T18:41:15Z"
+      },
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S7",
+      "title": "GNU AGPL official text",
+      "url": "https://www.gnu.org/licenses/agpl-3.0.html",
+      "checked_at": "2026-11-28T08:36:42.261308+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://www.gnu.org/licenses/agpl-3.0.html",
+      "bytes_read": 49215,
+      "sha256": "0d2e954c96bff82cb4e6b9499e0d7e1ef56ec5f17cbd46a207eb6ea0bcca0bd0",
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S8",
+      "title": "Cloudflare Pages branch deployment controls",
+      "url": "https://developers.cloudflare.com/pages/configuration/branch-build-controls/",
+      "checked_at": "2026-11-28T08:36:43.659927+00:00",
+      "primary_source": true,
+      "http_status": 200,
+      "final_url": "https://developers.cloudflare.com/pages/configuration/branch-build-controls/",
+      "bytes_read": 122119,
+      "sha256": "1f92683f775c739c2fe03317f16faa231c84a9653a7ddabe792d184a8aa9e9d5",
+      "retention": "Response metadata/digest and bounded findings only; complete page/API response not retained."
+    },
+    {
+      "id": "S9",
+      "title": "Bundled Cairo font notice and OFL 1.1",
+      "path": "mohandsco/assets/OFL.txt",
+      "checked_at": "2026-11-28T08:36:44.370892+00:00",
+      "sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9",
+      "license_observed": "SIL Open Font License 1.1",
+      "copyright_observed": "Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo)",
+      "scope": "Font notice only; not a licence for PS4 artwork or host engines."
+    }
+  ]
+}

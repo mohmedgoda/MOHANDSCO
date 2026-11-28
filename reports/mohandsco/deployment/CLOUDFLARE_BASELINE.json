@@ -1,0 +1,188 @@
+{
+  "checked_utc": "2026-11-28T08:36:52.192553+00:00",
+  "name": "mohandsco",
+  "subdomain": "mohandsco.pages.dev",
+  "production_branch": "main",
+  "source": {
+    "type": "github",
+    "config": {
+      "owner": "mohmedgoda",
+      "repo_name": "MOHANDSCO",
+      "production_branch": "main",
+      "deployments_enabled": true,
+      "production_deployments_enabled": true,
+      "preview_deployment_setting": "all",
+      "preview_branch_includes": [
+        "*"
+      ],
+      "preview_branch_excludes": []
+    }
+  },
+  "build_config": {
+    "build_command": "",
+    "destination_dir": "",
+    "root_dir": ""
+  },
+  "canonical_deployment": {
+    "id": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+    "environment": "production",
+    "url": "https://bf2cd1ff.mohandsco.pages.dev",
+    "created_on": "2026-11-28T07:38:52.905272Z",
+    "latest_stage": {
+      "name": "deploy",
+      "started_on": "2026-11-28T07:38:59.788072Z",
+      "ended_on": "2026-11-28T07:39:09.614883Z",
+      "status": "success"
+    },
+    "deployment_trigger": {
+      "type": "ad_hoc",
+      "metadata": {
+        "branch": "main",
+        "commit_hash": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+        "commit_message": "Add files via upload",
+        "commit_dirty": false
+      }
+    },
+    "aliases": null
+  },
+  "latest_deployment": {
+    "id": "ec13d902-2237-4a23-93f1-8808f9d3a889",
+    "environment": "preview",
+    "url": "https://ec13d902.mohandsco.pages.dev",
+    "created_on": "2026-11-28T07:46:56.851062Z",
+    "latest_stage": {
+      "name": "deploy",
+      "started_on": null,
+      "ended_on": "2026-11-28T07:46:58.081664Z",
+      "status": "success"
+    },
+    "deployment_trigger": {
+      "type": "ad_hoc",
+      "metadata": {
+        "branch": "v9",
+        "commit_hash": "eae17d6687c461e1b28af101c402c7f0479a732f",
+        "commit_message": "MOHANDSCO V9 final staging cache recovery",
+        "commit_dirty": true
+      }
+    },
+    "aliases": [
+      "https://v9.mohandsco.pages.dev"
+    ]
+  },
+  "recent_deployments": [
+    {
+      "id": "ec13d902-2237-4a23-93f1-8808f9d3a889",
+      "environment": "preview",
+      "url": "https://ec13d902.mohandsco.pages.dev",
+      "created_on": "2026-11-28T07:46:56.851062Z",
+      "latest_stage": {
+        "name": "deploy",
+        "started_on": null,
+        "ended_on": "2026-11-28T07:46:58.081664Z",
+        "status": "success"
+      },
+      "deployment_trigger": {
+        "type": "ad_hoc",
+        "metadata": {
+          "branch": "v9",
+          "commit_hash": "eae17d6687c461e1b28af101c402c7f0479a732f",
+          "commit_message": "MOHANDSCO V9 final staging cache recovery",
+          "commit_dirty": true
+        }
+      },
+      "aliases": [
+        "https://v9.mohandsco.pages.dev"
+      ]
+    },
+    {
+      "id": "793a270b-3a16-4230-b6c8-b9311cc95d4e",
+      "environment": "preview",
+      "url": "https://793a270b.mohandsco.pages.dev",
+      "created_on": "2026-11-28T07:40:07.459926Z",
+      "latest_stage": {
+        "name": "deploy",
+        "started_on": null,
+        "ended_on": "2026-11-28T07:40:08.739833Z",
+        "status": "success"
+      },
+      "deployment_trigger": {
+        "type": "ad_hoc",
+        "metadata": {
+          "branch": "v9",
+          "commit_hash": "933f576fdbd81a2b7c007fc8dca1823e689d6f20",
+          "commit_message": "MOHANDSCO V9 staging navigation fix",
+          "commit_dirty": true
+        }
+      },
+      "aliases": null
+    },
+    {
+      "id": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+      "environment": "production",
+      "url": "https://bf2cd1ff.mohandsco.pages.dev",
+      "created_on": "2026-11-28T07:38:52.905272Z",
+      "latest_stage": {
+        "name": "deploy",
+        "started_on": "2026-11-28T07:38:59.788072Z",
+        "ended_on": "2026-11-28T07:39:09.614883Z",
+        "status": "success"
+      },
+      "deployment_trigger": {
+        "type": "ad_hoc",
+        "metadata": {
+          "branch": "main",
+          "commit_hash": "52edf4c347a407c58880304b9c17d0c4cc6aace0",
+          "commit_message": "Add files via upload",
+          "commit_dirty": false
+        }
+      },
+      "aliases": null
+    },
+    {
+      "id": "b1d73ddf-89db-406b-befd-22811d3eb87f",
+      "environment": "preview",
+      "url": "https://b1d73ddf.mohandsco.pages.dev",
+      "created_on": "2026-11-28T07:33:46.347528Z",
+      "latest_stage": {
+        "name": "deploy",
+        "started_on": null,
+        "ended_on": "2026-11-28T07:33:47.605042Z",
+        "status": "success"
+      },
+      "deployment_trigger": {
+        "type": "ad_hoc",
+        "metadata": {
+          "branch": "v9",
+          "commit_hash": "2e0fec57a454cae00519506bd957be3d70645732",
+          "commit_message": "MOHANDSCO V9 staging candidate",
+          "commit_dirty": true
+        }
+      },
+      "aliases": null
+    },
+    {
+      "id": "9554fdfa-e2b1-469b-a3c7-5c8b0cf55184",
+      "environment": "production",
+      "url": "https://9554fdfa.mohandsco.pages.dev",
+      "created_on": "2026-11-27T19:17:55.563763Z",
+      "latest_stage": {
+        "name": "deploy",
+        "started_on": null,
+        "ended_on": "2026-11-27T19:17:57.229849Z",
+        "status": "success"
+      },
+      "deployment_trigger": {
+        "type": "ad_hoc",
+        "metadata": {
+          "branch": "main",
+          "commit_hash": "",
+          "commit_message": "",
+          "commit_dirty": false
+        }
+      },
+      "aliases": null
+    }
+  ],
+  "credentials_logged": false,
+  "mutations_performed": false
+}

@@ -1,0 +1,14 @@
+
+ ⛅️ wrangler 4.168.0 (update available 4.169.0)
+───────────────────────────────────────────────
+Uploading... (8/35)
+Uploading... (17/35)
+Uploading... (26/35)
+Uploading... (35/35)
+✨ Success! Uploaded 27 files (8 already uploaded) (1.04 sec)
+
+✨ Uploading _headers
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://6b63ab8f.mohandsco.pages.dev
+✨ Deployment alias URL: https://work-mohandsco-v9-design-loc.mohandsco.pages.dev
+

@@ -1,0 +1,219 @@
+{
+  "observed_at_utc": "2026-11-28T08:41:50.182Z",
+  "completed_at_utc": "2026-11-28T08:41:52.616Z",
+  "url": "https://mohandsco.pages.dev/",
+  "browser": "Installed Microsoft Edge 158.0.4370.45",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "user_agent": "Mozilla/5.0 (PlayStation 4 11.00) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+  "navigation": {
+    "status": 200,
+    "final_url": "https://mohandsco.pages.dev/",
+    "title": "PS4 Exploit Host by GamerHack",
+    "body_text": "PS4 Exploit Host by GamerHack\n\n\nSelect Your Firmware\nGoldHEN Multi FW 5.05 FW v2.5 6.72 FW GoldHEN 6.72 FW v3.0\n9.00 FW GoldHEN 9.00 FW v3.0\nRestore Host\nFor Donations (Only in Cryptocurrencies)\nDesigned by:@GamerHack93A special thanks to all the devs on the scene."
+  },
+  "website_javascript_enabled": false,
+  "service_workers": "blocked",
+  "allowed_resource_paths": [
+    "/",
+    "/style.css",
+    "/img.jpg",
+    "/btc.jpg",
+    "/eth.jpg"
+  ],
+  "requests": [
+    {
+      "url": "https://mohandsco.pages.dev/",
+      "method": "GET",
+      "resource_type": "document",
+      "allowed": true
+    },
+    {
+      "url": "https://mohandsco.pages.dev/style.css",
+      "method": "GET",
+      "resource_type": "stylesheet",
+      "allowed": true
+    },
+    {
+      "url": "https://mohandsco.pages.dev/btc.jpg",
+      "method": "GET",
+      "resource_type": "image",
+      "allowed": true
+    },
+    {
+      "url": "https://mohandsco.pages.dev/eth.jpg",
+      "method": "GET",
+      "resource_type": "image",
+      "allowed": true
+    },
+    {
+      "url": "https://mohandsco.pages.dev/img.jpg",
+      "method": "GET",
+      "resource_type": "image",
+      "allowed": true
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://mohandsco.pages.dev/",
+      "status": 200,
+      "resource_type": "document",
+      "bytes": 3222,
+      "sha256": "8a1526c04010d48a2b1ff7d057da0e432a62999a4c89ba46380804ab9c654a01",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-encoding": "br",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "date": "Sat, 28 Nov 2026 08:41:50 GMT",
+        "server": "cloudflare",
+        "cf-ray": "a618136b3bb05368-CAI",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://mohandsco.pages.dev/style.css",
+      "status": 200,
+      "resource_type": "stylesheet",
+      "bytes": 1285,
+      "sha256": "8165adbe3e2127d83175f65d004b0d64cbd4083a36b1511158ccbb2cacea491d",
+      "headers": {
+        "content-type": "text/css; charset=utf-8",
+        "content-encoding": "br",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"bb63933c972fd87207e0f0602ce3d94a\"",
+        "date": "Sat, 28 Nov 2026 08:41:50 GMT",
+        "server": "cloudflare",
+        "cf-ray": "a618136c2c9e5368-CAI",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://mohandsco.pages.dev/btc.jpg",
+      "status": 200,
+      "resource_type": "image",
+      "bytes": 78144,
+      "sha256": "ec09e963b908f47e456ac6fc10d368616663b16d8f49fd6a4f3e64845d931b9c",
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "78144",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "etag": "\"0c3605d4383c8dd10e42e5e94dfe5c6d\"",
+        "date": "Sat, 28 Nov 2026 08:41:50 GMT",
+        "server": "cloudflare",
+        "cf-ray": "a618136c2ca05368-CAI",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://mohandsco.pages.dev/eth.jpg",
+      "status": 200,
+      "resource_type": "image",
+      "bytes": 77259,
+      "sha256": "0732d7ecf41f57208257ba529fa3f5b312b23332f1f8913c21f388837e1383c5",
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "77259",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "etag": "\"4990b01cd42f2120d5face9105460b2e\"",
+        "date": "Sat, 28 Nov 2026 08:41:50 GMT",
+        "server": "cloudflare",
+        "cf-ray": "a618136c2ca25368-CAI",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://mohandsco.pages.dev/img.jpg",
+      "status": 200,
+      "resource_type": "image",
+      "bytes": 93467,
+      "sha256": "9002befdc689a4e29bd7988a2a815aa94ec01072f38c6b172fea9d78c02a0451",
+      "headers": {
+        "content-type": "image/jpeg",
+        "content-length": "93467",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "etag": "\"fdc8ed1e42ecb8f26a53adf32c90b0cd\"",
+        "date": "Sat, 28 Nov 2026 08:41:50 GMT",
+        "server": "cloudflare",
+        "cf-ray": "a618136d8a535363-CAI",
+        "x-content-type-options": "nosniff"
+      }
+    }
+  ],
+  "blocked_requests": [],
+  "source_preservation_from_existing_audit": {
+    "audit_path": "C:/Users/10/Desktop/ps4jilibreak/mohandsco-fork/release/mohandsco/DESIGN_ZIP_AUDIT.json",
+    "sealed_source_commit": "d3642b4a10c5c02613338e13adcb4189154109ea",
+    "ui_version": "166bf20653424ed4",
+    "engine_metadata": {
+      "head": "d3642b4a10c5c02613338e13adcb4189154109ea",
+      "status": "",
+      "receipts": {
+        "MOHANDSCO_FORK_UI_UPDATE.zip": {
+          "source_commit": "d3642b4a10c5c02613338e13adcb4189154109ea",
+          "ui_version": "166bf20653424ed4",
+          "generated_utc": "2026-11-28T08:27:30.818119+00:00"
+        },
+        "MOHANDSCO_FINAL_SOURCE.zip": {
+          "source_commit": "d3642b4a10c5c02613338e13adcb4189154109ea",
+          "ui_version": "166bf20653424ed4",
+          "generated_utc": "2026-11-28T08:27:30.818119+00:00"
+        }
+      },
+      "engine_count": 274,
+      "engine_oids_match": true,
+      "engine_materialized_count": 0,
+      "upstream_root_style_sha256": "8165adbe3e2127d83175f65d004b0d64cbd4083a36b1511158ccbb2cacea491d"
+    },
+    "prior_checks_reexecuted": false,
+    "audit_sha256": "94137d0a8aa17d9018800991fe46938a4e8871bb9a0e50b32c2c0100f26a86ec"
+  },
+  "production_root_matches_pinned_original": true,
+  "pinned_original_root_sha256": "8a1526c04010d48a2b1ff7d057da0e432a62999a4c89ba46380804ab9c654a01",
+  "screenshot": {
+    "path": "C:/Users/10/Desktop/ps4jilibreak/mohandsco-fork/reports/mohandsco/deployment/production-before.png",
+    "sha256": "c1b0d2f4ba93f1c98a1bef70575bccf97a39331d09301c9190192829d70cb0cc",
+    "dimensions": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "approved_reference": {
+    "path": "C:/Users/10/Desktop/ps4jilibreak/mohandsco-fork/reports/mohandsco/qa/mohandsco-local-ps4-1080-home.png",
+    "sha256": "2c1d85b7b6abf5433363618c452de77e262abcaa09310c05c70056546032d3e6",
+    "dimensions": {
+      "width": 1920,
+      "height": 1126
+    }
+  },
+  "original_v8_reference": {
+    "path": "C:/Users/10/Desktop/ps4jilibreak/mohandsco-fork/reports/mohandsco/qa/before-v8-ps4-1080-home.png",
+    "sha256": "2ffaf9308a4477e014a23153aa85faae603ab20f671e5f5b725cd7fe00cd87df",
+    "dimensions": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "scope": "Visual production root only. No link clicks, original engines, payloads, storage writes, console operation or deployment. PS4 UA/viewport is not a physical PS4 test.",
+  "visual_review": {
+    "visually_inspected_all_three_images": true,
+    "production_identity": "Original GamerHack English host menu, controller background, manual firmware buttons, cryptocurrency donation control and original author credit.",
+    "approved_identity": "Original V8 MOHANDSCO character left, Arabic/English central logo, PlayStation console right, blue/purple neon, glass/radar, Arabic Cairo typography, services panel and all three contact numbers.",
+    "candidate_vs_v8": "Approved candidate retains the V8 main identity/layout. Its reference additionally shows the small provenance/footer and updated truthful operation-status wording; references are not asserted pixel-identical.",
+    "difference_classification": "Expected deployment-version difference: production still serves original source UI. This is not a DESIGN LOCK failure of candidate 166bf20653424ed4.",
+    "reference_limit": "The approved candidate reference is 1920x1126 full-page; production and V8 reference are 1920x1080. No numerical pixel-diff/animation/timing equivalence claimed.",
+    "physical_console_evidence": false,
+    "operation_success_assessed": false
+  },
+  "allowed_requests_summary": {
+    "document": 1,
+    "stylesheet": 1,
+    "images": 3,
+    "total": 5,
+    "all_status_200": true,
+    "script_engine_payload_requests": 0,
+    "route_default": "deny all except exact same-origin path AND resource type allowlist"
+  },
+  "report_path": "C:/Users/10/Desktop/ps4jilibreak/mohandsco-fork/reports/mohandsco/deployment/PRODUCTION_COMPARISON_AR.md"
+}

@@ -46,6 +46,16 @@ def package():
  (OUT/'MOHANDSCO_FORK_UI.patch').write_bytes(patch)
  files=[ROOT/'index.html',ROOT/'source-menu.html',ROOT/'README_MOHANDSCO_AR.md',ROOT/'PROJECT_STATE.md']+[ROOT/p for p in record['modified_ui_pages']+record['cache_manifests_extended']]+[p for p in (ROOT/'mohandsco').rglob('*') if p.is_file()]+docs
  receipt={'generated_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'base_commit':BASE,'source_commit':subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD']).decode().strip(),'branch':record['branch'],'ui_version':record['ui_version'],'package_type':'UI update/review source for existing fork; not standalone hosting','production_deployed':False,'public_staging_verified':False,'physical_ps4_verified':False,'inherited_binary_exports':0,'requested_full_cloudflare_zip':'NOT_CREATED: distribution review incomplete; checkout intentionally UI-only','ui_update_files':{p.relative_to(ROOT).as_posix():sha(p) for p in sorted(set(files))},'qa_summary_sha256':sha(qa)}
+ preview=ROOT/'reports/mohandsco/deployment/PREVIEW_DEPLOYMENT.json'
+ preview_tests=ROOT/'reports/mohandsco/deployment/PREVIEW_TEST_RESULTS.json'
+ if preview.exists():
+  receipt['isolated_ui_preview']=json.loads(preview.read_text(encoding='utf-8'))
+  receipt['full_engine_staging_verified']=False
+ if preview_tests.exists():
+  preview_result=json.loads(preview_tests.read_text(encoding='utf-8'))
+  receipt['isolated_ui_preview_test_summary']=preview_result.get('summary')
+  receipt['public_staging_verified']=bool(preview_result.get('completed') and preview_result.get('summary',{}).get('failed')==0)
+  receipt['public_staging_scope']='Isolated UI-only review; no inherited engine, payload or physical PS4 certification'
  receipt_bytes=(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
  (OUT/'RELEASE_RECEIPT.json').write_bytes(receipt_bytes)
  extras={'RELEASE_RECEIPT.json':receipt_bytes}

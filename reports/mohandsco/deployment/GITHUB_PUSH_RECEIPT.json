@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-11-28T08:39:50.866619+00:00",
+  "source_commit": "d3642b4a10c5c02613338e13adcb4189154109ea",
+  "branch": "work/mohandsco-v9-design-lock",
+  "push_exit": 0,
+  "remote_refs": "52edf4c347a407c58880304b9c17d0c4cc6aace0\trefs/heads/main\nd3642b4a10c5c02613338e13adcb4189154109ea\trefs/heads/work/mohandsco-v9-design-lock\n",
+  "development_ref_verified": true,
+  "production_main_unchanged": true,
+  "force_push": false,
+  "canonical_production_before": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+  "preview_policy_guarded": true
+}

@@ -1,6 +1,7 @@
 /release/
 /reports/mohandsco/qa/**/*.png
 /reports/mohandsco/qa/*.png
+/reports/mohandsco/deployment/*.png
 **/__pycache__/
 **/node_modules/
 .env

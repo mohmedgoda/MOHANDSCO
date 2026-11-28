@@ -9,3 +9,5 @@
 `MOHANDSCO_FINAL_SOURCE.zip` يتضمن مصدر تعديل مهندسكو والاختبارات والتقارير وpatch؛ لا يعني الاسم اكتمال المحرك الموروث. `MOHANDSCO_FORK_UI_UPDATE.zip` هو الملفات المعدلة للإضافة إلى Fork قائم. حالة `MOHANDSCO_CLOUDFLARE_READY.zip` الكامل: غير منتج؛ راجع العوائق في التقرير.
 
 المعاينة المحلية عبر `python tools/preview-mohandsco.py` تعزل المحرك في استجابة المتصفح لغرض التصميم. لا تستخدم هذا الخادم كـhost وظيفي. أوامر إعادة الاختبار في TEST_RESULTS.md. المسارات المحلية داخل تقارير QA تعكس بيئة الاختبار وقد تحتاج ضبطًا عند النقل.
+
+أحدث مرحلة: تم حل GitHub403 ورفع فرع التطوير، ونشر معاينة UI معزولة على https://6b63ab8f.mohandsco.pages.dev/ دون تغيير الإنتاج. اقرأ docs/mohandsco/DEPLOYMENT_PHASE_AR.md وإيصالات deployment؛ لا تختبر تفعيل PS4 عبر هذه المعاينة.

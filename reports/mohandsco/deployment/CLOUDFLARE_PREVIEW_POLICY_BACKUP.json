@@ -1,0 +1,12 @@
+{
+  "project": "mohandsco",
+  "source_type": "github",
+  "preview_policy": {
+    "preview_deployment_setting": "all",
+    "preview_branch_includes": [
+      "*"
+    ],
+    "preview_branch_excludes": []
+  },
+  "canonical_production_id": "bf2cd1ff-b962-4176-a4fd-277f73992468"
+}

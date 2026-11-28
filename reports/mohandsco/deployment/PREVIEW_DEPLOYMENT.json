@@ -1,0 +1,25 @@
+{
+  "verified_utc": "2026-11-28T08:44:56.856740+00:00",
+  "id": "6b63ab8f-1fde-4c1b-a17e-131267b87363",
+  "url": "https://6b63ab8f.mohandsco.pages.dev",
+  "aliases": [
+    "https://work-mohandsco-v9-design-loc.mohandsco.pages.dev"
+  ],
+  "environment": "preview",
+  "latest_stage": {
+    "name": "deploy",
+    "started_on": null,
+    "ended_on": "2026-11-28T08:44:51.300805Z",
+    "status": "success"
+  },
+  "branch": "work/mohandsco-v9-design-lock",
+  "source_commit": "d3642b4a10c5c02613338e13adcb4189154109ea",
+  "generated_artifact": true,
+  "ui_version": "166bf20653424ed4",
+  "scope": "UI-only preview; inherited execution removed only from generated artifact",
+  "engine_or_payload_included": false,
+  "physical_ps4_verified": false,
+  "canonical_production_before": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+  "canonical_production_after": "bf2cd1ff-b962-4176-a4fd-277f73992468",
+  "production_unchanged": true
+}

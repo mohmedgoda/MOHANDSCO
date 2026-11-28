@@ -6,8 +6,8 @@
  * الجيدة إذا فشل تثبيت النسخة الجديدة.
  */
 'use strict';
-var VERSION = 'v9.2';
-var CACHE_NAME = 'mohandsco-ui-v9.2';
+var VERSION = 'v9.3';
+var CACHE_NAME = 'mohandsco-ui-v9.3';
 var CACHE_PREFIX = 'mohandsco-ui-';
 /* قائمة موارد الواجهة والصوت — تم التحقق منها مقابل الكود عند 1a6ec41.
  * './' هو طلب التنقل إلى جذر الموقع، و'./index.html' هو الملف نفسه؛
@@ -24,6 +24,7 @@ var UI_URLS = [
   './mohandsco/quran-intro.js',
   './mohandsco/identity.js',
   './mohandsco/offline.js',
+    './mohandsco/perf.js',
   './style.css',
   './mohandsco/assets/brand.png',
   './mohandsco/assets/gamer.png',

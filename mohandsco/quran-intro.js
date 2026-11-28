@@ -15,7 +15,7 @@
     try {
       alreadyPlayed = !!window.sessionStorage && window.sessionStorage.getItem(FLAG) === "1";
     } catch (e) { alreadyPlayed = false; }
-    if (alreadyPlayed) { return; }
+    
 
     var doc = document;
     var audio = null;
@@ -129,7 +129,7 @@
 
     renderIcon();
     try { window.__mohandscoQuranIntro = { audio: audio, button: btn, flag: FLAG }; } catch (e) {}
-    tryPlay();
+    alreadyPlayed || tryPlay();
   } catch (e) {
     /* Quran intro must never break the site. */
   }

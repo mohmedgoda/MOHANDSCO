@@ -6,8 +6,8 @@
  * الجيدة إذا فشل تثبيت النسخة الجديدة.
  */
 'use strict';
-var VERSION = 'v9.3';
-var CACHE_NAME = 'mohandsco-ui-v9.3';
+var VERSION = 'v9.4';
+var CACHE_NAME = 'mohandsco-ui-v9.4';
 var CACHE_PREFIX = 'mohandsco-ui-';
 /* قائمة موارد الواجهة والصوت — تم التحقق منها مقابل الكود عند 1a6ec41.
  * './' هو طلب التنقل إلى جذر الموقع، و'./index.html' هو الملف نفسه؛
@@ -33,6 +33,7 @@ var UI_URLS = [
   './mohandsco/assets/Cairo-400.woff',
   './mohandsco/assets/Cairo-700.woff',
   './mohandsco/audio/ayah-33-56-alafasy.mp3',
+  './mohandsco/audio/ayah-33-56-alafasy-reference.mp3',
   './btc.jpg',
   './eth.jpg'
 ];

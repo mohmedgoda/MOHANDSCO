@@ -192,7 +192,7 @@
        the "playing" event, so a refused autoplay never shows a
        playing icon. */
     var state = "idle";
-    var stateReason = "";
+    var stateReason = ""; var lastPlayRejection = ""; var lastAudioError = null;
     var userMuted = false;
     var endedOnce = false;
     var autoplayAttempted = false;
@@ -278,7 +278,7 @@
         btn.className = "quran-intro-toggle" + (userMuted ? " is-muted" : "");
         var label = labelFor();
         btn.setAttribute("aria-label", label);
-        btn.title = label + " — نقرة مزدوجة لكتم الصوت";
+        btn.title = label + (state === "error" ? errorDetail() : "") + " — نقرة مزدوجة لكتم الصوت";
         btn.setAttribute("data-quran-state", state);
         btn.setAttribute("data-quran-muted", userMuted ? "1" : "0");
         btn.setAttribute("data-quran-ps4", isPS4 ? "1" : "0");
@@ -443,9 +443,9 @@
       } catch (e) {}
     }
 
-    function handlePlayFailure(err, fromUser) {
+    /* Step 12 (Phase 2): diagnostic exposure only. On any audio error, snapshot what the browser reported so support can see it. No behaviour change, no autoplay change, nothing hidden. audio.error.code: 1 aborted, 2 network, 3 decode, 4 source-not-supported. */ function mpegSupport() { try { return (audioOK && audio && audio.canPlayType) ? audio.canPlayType("audio/mpeg") : ""; } catch (e) { return ""; } } function recordAudioError(kind) { var snap = { kind: kind || "error", code: 0, networkState: -1, readyState: 0, duration: 0, canPlayType: "", src: "", playRejection: lastPlayRejection || "" }; try { if (audioOK && audio) { try { snap.code = (audio.error && audio.error.code) ? audio.error.code : 0; } catch (e) {} try { snap.networkState = audio.networkState; } catch (e) {} try { snap.readyState = audio.readyState; } catch (e) {} try { snap.duration = audio.duration || 0; } catch (e) {} snap.canPlayType = mpegSupport(); try { snap.src = audio.currentSrc || audio.src || ""; } catch (e) {} } } catch (e) {} lastAudioError = snap; return snap; } function errorDetail() { if (!lastAudioError) return ""; var parts = []; if (lastAudioError.code) parts.push("رمز الخطأ: " + lastAudioError.code); if (lastAudioError.playRejection) parts.push("الرفض: " + lastAudioError.playRejection); if (!parts.length) return ""; return " (" + parts.join("، ") + ")"; } function handlePlayFailure(err, fromUser) {
       releaseOwnership();
-      var name = (err && err.name) || "";
+      var name = (err && err.name) || ""; lastPlayRejection = name || ""; recordAudioError("play-failed");
       if (name === "NotAllowedError") {
         setState("blocked", "autoplay-refused");
         armFirstInteraction();
@@ -554,7 +554,7 @@
         }, false);
         audio.addEventListener("error", function () {
           releaseOwnership();
-          setState("error", "media-error");
+          recordAudioError("media-error"); setState("error", "media-error");
         }, false);
       } catch (e) {}
       /* Phase A-3: progress events for the watchdog (see AUDIO-06). */
@@ -655,7 +655,7 @@
             ended: audioOK ? !!audio.ended : false,
             currentTime: audioOK ? audio.currentTime : 0,
             duration: audioOK ? (audio.duration || 0) : 0,
-            readyState: audioOK ? audio.readyState : 0,
+            readyState: audioOK ? audio.readyState : 0, networkState: audioOK ? audio.networkState : -1, audioErrorCode: lastAudioError ? lastAudioError.code : 0, canPlayType: mpegSupport(), src: audioOK ? (audio.currentSrc || audio.src || "") : "", lastPlayRejection: lastPlayRejection || "", lastAudioError: lastAudioError,
             channel: channelOK ? "broadcast" : (lsOK ? "localStorage" : "none"),
             owner: readOwner()
           };

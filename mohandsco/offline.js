@@ -4,7 +4,7 @@
  * يعرض الحالة الحقيقية «غير مدعوم» ويستمر الموقع أونلاين دون أي كسر. */
 (function () {
   'use strict';
-  var VERSION = '9.3';
+  var VERSION = '9.4';
   function makePill() {
     var el = document.getElementById('mohandsco-offline-status');
     if (el) { return el; }
@@ -38,7 +38,7 @@
     var done = s.total - s.missing.length;
     var prefix = navigator.onLine ? 'أوفلاين: ' : 'دون اتصال: ';
     if (s.ready) {
-      setText('جهازك جاهز للاستخدام.');
+      setText('جهازك جاهز للاستخدام. (v' + VERSION + ')');
     } else if (s.missing.length) {
       var el = setText('لم تكتمل العملية، يرجى إعادة المحاولة.');
       el.title = 'ملفات ناقصة: ' + s.missing.join(', ');

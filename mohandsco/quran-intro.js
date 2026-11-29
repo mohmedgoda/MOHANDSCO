@@ -94,7 +94,7 @@
  */
 (function () {
   try {
-    var SRC = "mohandsco/audio/ayah-33-56-alafasy.mp3";
+    var SRC = "mohandsco/audio/ayah-33-56-alafasy.mp3"; /* Phase 3 B2: ?quran=ref loads the A/B reference recording; default loads the original. */ var SRC_REF = "mohandsco/audio/ayah-33-56-alafasy-reference.mp3"; try { if (/[?&]quran=ref(&|$)/.test((window.location && window.location.search) || "")) { SRC = SRC_REF; } } catch (e) {}
     var CHANNEL_NAME = "mohandsco-quran-audio-v1";
     var OWNER_KEY = "mohandsco:quran-audio-owner-v1";
     var HEARTBEAT_MS = 2000;

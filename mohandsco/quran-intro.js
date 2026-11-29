@@ -37,14 +37,19 @@
  *   user start the recitation manually (first allowed interaction).
  * - AUDIO-03: single-owner playback across tabs where the browser
  *   allows it: BroadcastChannel when available, with a localStorage
- *   owner record + "storage" event as fallback. A tab claims
- *   ownership only when it starts playing; other tabs pause. A
- *   single tab that had no owner can claim ownership.
- * - AUDIO-04: The playback must never loop and must never overlap
- *   itself: at most one playback instance per tab, and any other
- *   <audio> / <video> on the page is paused when the recitation
- *   starts (pauseOtherMedia). On "ended" the state returns to
- *   "idle" (replay from the beginning on the next click).
+ *   owner record + "storage" event as fallback, plus a heartbeat
+ *   so the other tabs know the owning tab is still alive and
+ *   playing. A tab claims ownership only when it starts playing,
+ *   and only when the MP3 loads; other tabs pause. A single tab
+ *   that had no owner can claim ownership.
+ * - AUDIO-04: There is no replay on a normal navigation, no replay
+ *   on back/forward navigation and no replay from an in-memory
+ *   cache (bfcache): when the page is shown after a normal
+ *   navigation, autoplay starts only when the navigation type is
+ *   "navigate" or unknown (in particular, reload, back_forward and
+ *   prerender never start autoplay); when the page comes back from
+ *   bfcache, the player stays in its previous state and no source
+ *   is restored if it was released.
  * - AUDIO-05: Mute state is persistent (localStorage), affects only
  *   this audio element, never the system volume, and never removes
  *   or hides the button. Mute is a separate flag from Play/Pause.
@@ -60,65 +65,47 @@
  *   an error retry resets the source and calls audio.load(), and
  *   the first-interaction retry listens to mousedown and click as
  *   well as pointerdown / keydown (old WebKit has no Pointer Events).
+ * PS4 limits: the old WebKit on PS4 does not support BroadcastChannel,
+ * and it does not fire some events reliably; heartbeat + localStorage
+ * are the fallback there.
  */
 (function () {
   "use strict";
-  var SRC = "mohandsco/audio/ayah-33-56-alafasy.mp3";
-  var STORAGE_KEY = "mohandsco_quran_owner";
-  var MUTED_KEY = "mohandsco_quran_muted";
-  var CHANNEL_NAME = "mohandsco_quran_owner";
-  var MUTE_CHANNEL_NAME = "mohandsco_quran_mute";
-  var BUTTON_ID = "quran-intro-toggle";
-  var BUTTON_CLASS = "quran-intro-toggle";
-  var doc = (typeof document !== "undefined") ? document : null;
-  var win = (typeof window !== "undefined") ? window : null;
-  if (!doc || !win) return;
-  var deviceInfo = null;
   try {
-    if (typeof win.__MOHANDSCO_DEVICE__ === "object" && win.__MOHANDSCO_DEVICE__ !== null) {
-      deviceInfo = win.__MOHANDSCO_DEVICE__;
+    var SRC = "mohandsco/audio/ayah-33-56-alafasy.mp3";
+    var CHANNEL_NAME = "mohandsco-quran-audio-v1";
+    var OWNER_KEY = "mohandsco-quran-audio-owner";
+    var MUTE_KEY = "mohandsco-quran-audio-muted";
+    var HEARTBEAT_MS = 2000;
+    var STALE_MS = 5000;
+    var doc = (typeof document !== "undefined") ? document : null;
+    var win = (typeof window !== "undefined") ? window : null;
+    if (!doc || !win) return;
+    function safeParse(raw) {
+      try { return JSON.parse(raw); } catch (e) { return null; }
     }
-  } catch (e) {}
-  var ua = "";
-  try { ua = (typeof win.navigator !== "undefined" && win.navigator) ? (win.navigator.userAgent || "") : ""; } catch (e) {}
-  var IS_PS4 = false;
-  try {
-    if (deviceInfo && (deviceInfo.isPS4 === true || deviceInfo.platform === "ps4" || deviceInfo.device === "ps4")) {
-      IS_PS4 = true;
-    } else if (ua.indexOf("PlayStation 4") !== -1) {
-      IS_PS4 = true;
-    }
-  } catch (e) {}
-  var IS_DESKTOP = false;
-  try {
-    if (deviceInfo && typeof deviceInfo.isDesktop === "boolean") {
-      IS_DESKTOP = deviceInfo.isDesktop;
-    } else if (ua) {
-      IS_DESKTOP = ua.indexOf("PlayStation") === -1 && ua.indexOf("Android") === -1 && ua.indexOf("iPhone") === -1 && ua.indexOf("iPad") === -1;
-    }
-  } catch (e) {}
-  var IS_IOS = false;
-  try {
-    IS_IOS = ua.indexOf("iPhone") !== -1 || ua.indexOf("iPad") !== -1;
-  } catch (e) {}
-  try {
-    if (win.__MOHANDSCO_QURAN__) return;
-  } catch (e) {}
-  try {
-    var button = null;
-    try { button = doc.getElementById(BUTTON_ID); } catch (e) { button = null; }
-    if (!button && doc.body) {
+    function nowMs() { return Date.now(); }
+    function isPS4Device(ua) {
       try {
-        button = doc.createElement("button");
-        button.id = BUTTON_ID;
-        button.className = BUTTON_CLASS;
-        button.setAttribute("type", "button");
-        button.setAttribute("aria-label", "Play Quran intro");
-        button.setAttribute("aria-pressed", "false");
-        button.setAttribute("title", "Quran intro — Surah Al-Ahzab (33), Ayah 56");
-        button.setAttribute("data-quran-intro", "ayah-33-56");
-        doc.body.appendChild(button);
-      } catch (e) { button = null; }
+        if (win.MohandscoDevice && win.MohandscoDevice.isPS4 === true) return true;
+      } catch (e) {}
+      try {
+        var device = win.MohandscoDevice || win.__MOHANDSCO_DEVICE__ || null;
+        if (device && (device.isPS4 === true || device.platform === "ps4" || device.device === "ps4")) return true;
+      } catch (e) {}
+      if (typeof ua === "string" && ua.indexOf("PlayStation 4") !== -1) return true;
+      return false;
+    }
+    function getNavigationType() {
+      try {
+        var entries = (win.performance && win.performance.getEntriesByType) ? win.performance.getEntriesByType("navigation") : null;
+        var entry = entries && entries.length > 0 ? entries[0] : null;
+        if (entry && entry.type) return entry.type;
+        if (win.performance && win.performance.navigation && typeof win.performance.navigation.type === "number") {
+          return ["navigate", "reload", "back_forward", "prerender"][win.performance.navigation.type] || "unknown";
+        }
+      } catch (e) {}
+      return "unknown";
     }
     var audio = null;
     try { audio = doc.createElement("audio"); } catch (e) { audio = null; }
@@ -146,16 +133,17 @@
         else if (doc.documentElement) doc.documentElement.appendChild(audio);
       } catch (e) {}
     }
-    var mutedFlag = null;
-    try { mutedFlag = doc.querySelector ? doc.querySelector("[data-quran-muted]") : null; } catch (e) { mutedFlag = null; }
-    var buttonOK = !!button;
+    var ua = "";
+    try { ua = (win.navigator && win.navigator.userAgent) ? win.navigator.userAgent : ""; } catch (e) {}
+    var isPS4 = isPS4Device(ua);
+    var navType = getNavigationType();
     var state = "idle";
-    var stateError = null;
-    var isMuted = readMutedFlag();
-    var firstInteractionDone = false;
-    var isPlaying = false;
+    var stateReason = null;
+    var userMuted = false;
+    var endedOnce = false;
+    var autoplayAttempted = false;
+    var firstInteractionArmed = false;
     var playWatchdog = null;
-    var playTimeoutMs = 10000;
     var playProgress = false;
     var playWatchdogMs = 10000;
     function notePlayProgress() { playProgress = true; }
@@ -189,149 +177,164 @@
         } catch (e) {}
       }, playWatchdogMs);
     }
-    function readMutedFlag() {
-      var value = false;
-      try {
-        if (win.localStorage) {
-          var raw = win.localStorage.getItem(MUTED_KEY);
-          if (raw === "1" || raw === "true") value = true;
-        }
-      } catch (e) {}
-      return value;
+    var ICON_ON = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>';
+    var ICON_OFF = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3z"/><line x1="16" y1="9" x2="22" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="9" x2="16" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    var ICON_PLAY = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+    var ICON_PAUSE = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+    var ICON_REPLAY = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 1 0 2.6-6.4"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4v5h5"/></svg>';
+    var ICON_WARN = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 2 20h20L12 3z"/><line x1="12" y1="10" x2="12" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/></svg>';
+    var btn = null;
+    try { btn = doc.getElementById("quran-intro-toggle"); } catch (e) { btn = null; }
+    function iconFor(s) {
+      if (!btn) return "";
+      if (s === "playing") return userMuted ? ICON_OFF : ICON_ON;
+      if (s === "paused") return ICON_PAUSE;
+      if (s === "error" || s === "blocked" || s === "yielded") return ICON_WARN;
+      if (s === "ended") return ICON_REPLAY;
+      if (s === "starting") return ICON_PLAY;
+      return ICON_PLAY;
     }
-    function saveMutedFlag(muted) {
+    function labelFor(s) {
+      if (!audioOK) return "المتصفح لا يدعم تشغيل الصوت";
+      if (s === "playing") return "جارٍ تشغيل تلاوة آية الافتتاح — اضغط للإيقاف المؤقت";
+      if (s === "starting") return "جارٍ بدء تشغيل التلاوة…";
+      if (s === "paused") return "التلاوة متوقفة مؤقتًا — اضغط للاستئناف";
+      if (s === "ended") return "انتهت التلاوة — اضغط لإعادة التشغيل من البداية";
+      if (s === "error") return "تعذّر تحميل التلاوة — اضغط لإعادة المحاولة";
+      if (s === "blocked") return "التشغيل التلقائي مرفوض من المتصفح — اضغط لتشغيل التلاوة";
+      if (s === "yielded") return "تبويب آخر يشغّل التلاوة الآن — اضغط لإعادة المحاولة";
+      return "تشغيل تلاوة آية الافتتاح";
+    }
+    function syncIcon() {
+      if (!btn) return;
+      try { btn.innerHTML = iconFor(state); } catch (e) {}
       try {
-        if (win.localStorage) win.localStorage.setItem(MUTED_KEY, muted ? "1" : "0");
+        var label = labelFor(state);
+        if (userMuted) label = label + " (الصوت مكتوم)";
+        btn.setAttribute("aria-label", label);
+        btn.setAttribute("title", label + " — نقرة مزدوجة لكتم الصوت");
+      } catch (e) {}
+      try {
+        if (userMuted) btn.classList.add("is-muted");
+        else btn.classList.remove("is-muted");
       } catch (e) {}
     }
-    function setButtonState(nextState) {
-      if (!buttonOK) return;
-      var icon = "\u25B6";
-      var label = "Play Quran intro";
-      var pressed = "false";
-      if (nextState === "playing") {
-        icon = "\u23F8";
-        label = "Pause Quran intro";
-        pressed = "true";
-      } else if (nextState === "paused") {
-        icon = "\u25B6";
-        label = "Resume Quran intro";
-        pressed = "false";
-      } else if (nextState === "starting") {
-        icon = "\u25B6";
-        label = "Loading Quran intro";
-        pressed = "false";
-      } else if (nextState === "blocked") {
-        icon = "\uD83D\uDD07";
-        label = "Tap to play Quran intro";
-        pressed = "false";
-      } else if (nextState === "error") {
-        icon = "\u26A0";
-        label = "Quran intro unavailable — tap to retry";
-        pressed = "false";
+    function setState(next, reason) {
+      state = next;
+      stateReason = reason || null;
+      syncIcon();
+    }
+    var tabId = "tab-" + nowMs() + "-" + Math.floor(Math.random() * 1000000);
+    var channel = null;
+    try {
+      if (typeof BroadcastChannel !== "undefined" && BroadcastChannel) channel = new BroadcastChannel(CHANNEL_NAME);
+    } catch (e) { channel = null; }
+    function lsOK() { try { return !!win.localStorage; } catch (e) { return false; } }
+    function readOwner() {
+      if (!lsOK()) return null;
+      try { return safeParse(win.localStorage.getItem(OWNER_KEY)); } catch (e) { return null; }
+    }
+    function writeOwner() {
+      if (!lsOK()) return;
+      try { win.localStorage.setItem(OWNER_KEY, JSON.stringify({ tabId: tabId, at: nowMs() })); } catch (e) {}
+    }
+    function clearOwnerIfMine() {
+      if (!lsOK()) return;
+      try {
+        var owner = readOwner();
+        if (owner && owner.tabId === tabId) win.localStorage.removeItem(OWNER_KEY);
+      } catch (e) {}
+    }
+    function ownerIsLive(owner) {
+      if (!owner || !owner.tabId || typeof owner.at !== "number") return false;
+      return (nowMs() - owner.at) < STALE_MS;
+    }
+    var heartbeatTimer = null;
+    function startHeartbeat() {
+      stopHeartbeat();
+      try {
+        heartbeatTimer = win.setInterval(function () {
+          try { if (state === "playing" || state === "starting") writeOwner(); } catch (e) {}
+        }, HEARTBEAT_MS);
+      } catch (e) {}
+    }
+    function stopHeartbeat() {
+      if (heartbeatTimer !== null) {
+        try { win.clearInterval(heartbeatTimer); } catch (e) {}
+        heartbeatTimer = null;
       }
-      try { button.textContent = icon; } catch (e) {}
-      try { button.setAttribute("aria-label", label); } catch (e) {}
-      try { button.setAttribute("aria-pressed", pressed); } catch (e) {}
-      try { button.setAttribute("title", label); } catch (e) {}
-      try {
-        if (isMuted) button.classList.add("is-muted");
-        else button.classList.remove("is-muted");
-      } catch (e) {}
-      try {
-        if (mutedFlag) mutedFlag.textContent = isMuted ? "Muted" : "";
-      } catch (e) {}
     }
-    function setState(nextState, error) {
-      state = nextState;
-      stateError = error || null;
-      setButtonState(nextState);
+    function broadcast(type, payload) {
+      if (!channel) return;
+      try { channel.postMessage({ type: type, from: tabId, at: nowMs(), payload: payload || null }); } catch (e) {}
     }
-    if (audioOK) {
+    function pauseForOtherTab() {
+      if (!audioOK) return;
       try {
-        audio.addEventListener("playing", function () {
-          try {
-            if (playWatchdog !== null) {
-              try { win.clearTimeout(playWatchdog); } catch (e) {}
-              playWatchdog = null;
-            }
-          } catch (e) {}
-          isPlaying = true;
-          if (state === "starting" || state === "paused" || state === "idle") {
-            setState("playing", null);
-          }
-          try { claimOwnership(); } catch (e) {}
-        }, false);
+        if (!audio.paused) audio.pause();
       } catch (e) {}
-      try {
-        audio.addEventListener("ended", function () {
-          try {
-            if (playWatchdog !== null) {
-              try { win.clearTimeout(playWatchdog); } catch (e) {}
-              playWatchdog = null;
-            }
-          } catch (e) {}
-          isPlaying = false;
-          try { releaseOwnership(); } catch (e) {}
-          try { audio.currentTime = 0; } catch (e) {}
-          if (state === "playing" || state === "paused" || state === "starting") {
-            setState("idle", null);
-          }
-        }, false);
-      } catch (e) {}
-      try {
-        audio.addEventListener("error", function () {
-          try {
-            if (playWatchdog !== null) {
-              try { win.clearTimeout(playWatchdog); } catch (e) {}
-              playWatchdog = null;
-            }
-          } catch (e) {}
-          isPlaying = false;
-          var code = 0;
-          try { if (audio.error) code = audio.error.code; } catch (e) {}
-          try { releaseOwnership(); } catch (e) {}
-          if (state === "starting" || state === "playing" || state === "paused") {
-            setState("error", code ? ("media-error-" + code) : "media-error");
-          }
-        }, false);
-      } catch (e) {}
-      try {
-        audio.addEventListener("timeupdate", onTimeUpdate, false);
-      } catch (e) {}
-      /* Phase A-3: progress events for the watchdog (see AUDIO-06). */
-      try { audio.addEventListener("loadedmetadata", notePlayProgress, false); } catch (e) {}
-      try { audio.addEventListener("canplay", notePlayProgress, false); } catch (e) {}
-      try { audio.addEventListener("timeupdate", notePlayProgress, false); } catch (e) {}
-      try { audio.addEventListener("playing", notePlayProgress, false); } catch (e) {}
+      stopHeartbeat();
+      if (state === "playing" || state === "starting") setState("yielded", "other-tab");
     }
-    function attemptSetMuted(muted) {
+    function claimOwnership() {
       try {
-        if (!audioOK) return;
-        audio.muted = !!muted;
-      } catch (e) {}
+        writeOwner();
+        var owner = readOwner();
+        if (owner && owner.tabId !== tabId) return false;
+        var self = { tabId: tabId };
+        var won = false;
+        try {
+          win.setTimeout(function () {
+            try {
+              var current = readOwner();
+              if (current && current.tabId === tabId) { won = true; self.won = true; }
+            } catch (e) {}
+          }, 300);
+        } catch (e) {}
+        broadcast("claim", { tabId: tabId });
+        if (!ownerIsLive(readOwner())) { writeOwner(); }
+        var current2 = readOwner();
+        if (current2 && current2.tabId === tabId) won = true;
+        return won;
+      } catch (e) { return false; }
+    }
+    function releaseOwnership() {
+      try { clearOwnerIfMine(); } catch (e) {}
+      try { broadcast("release", { tabId: tabId }); } catch (e) {}
+      stopHeartbeat();
+    }
+    function onOwnerMessage(e) {
       try {
-        isMuted = !!muted;
-        saveMutedFlag(isMuted);
-      } catch (e) {}
-      try { setButtonState(state); } catch (e) {}
+        if (!e || !e.data) return;
+        if (e.data.from === tabId) return;
+        var type = e.data.type;
+        if (type === "claim") {
+          if (state === "playing" || state === "starting") pauseForOtherTab();
+        } else if (type === "pause") {
+          } else if (type === "heartbeat") {
+        }
+      } catch (err) {}
+    }
+    try { if (channel) channel.onmessage = onOwnerMessage; } catch (e) {}
+    try {
+      win.addEventListener("storage", function (e) {
+        try {
+          if (!e || e.key !== OWNER_KEY) return;
+          var owner = safeParse(e.newValue);
+          if (owner && owner.tabId !== tabId && (state === "playing" || state === "starting")) pauseForOtherTab();
+        } catch (err) {}
+      }, false);
+    } catch (e) {}
+    function ensureSource() {
+      if (!audioOK) return;
       try {
-        if (typeof BroadcastChannel !== "undefined" && BroadcastChannel) {
-          var bc = new BroadcastChannel(MUTE_CHANNEL_NAME);
-          try { bc.postMessage({ type: "mute", muted: !!muted, at: Date.now() }); } catch (e) {}
-          try { bc.close(); } catch (e) {}
+        var current = "";
+        try { current = audio.getAttribute("src") || ""; } catch (e) { current = ""; }
+        if (!current) {
+          try { audio.src = SRC; } catch (e) {}
+          try { audio.preload = "auto"; } catch (e) {}
         }
       } catch (e) {}
-    }
-    function isPlaybackBlockedBy(err) {
-      if (!err) return false;
-      var name = "";
-      try { name = err.name || ""; } catch (e) {}
-      var message = "";
-      try { message = err.message || ""; } catch (e) {}
-      if (name === "NotAllowedError" || name === "NotSupportedError") return true;
-      if (message && (message.indexOf("NotAllowedError") !== -1 || message.indexOf("play() failed") !== -1)) return true;
-      return false;
     }
     function pauseOtherMedia() {
       var list = null;
@@ -346,102 +349,6 @@
         } catch (e) {}
       }
     }
-    function clearAutoplayAttempt() {
-      try {
-        if (win.localStorage) win.localStorage.removeItem("mohandsco_quran_autoplay_attempt");
-      } catch (e) {}
-    }
-    function setAutoplayAttempt() {
-      try {
-        if (win.localStorage) win.localStorage.setItem("mohandsco_quran_autoplay_attempt", String(Date.now()));
-      } catch (e) {}
-    }
-    function ensureSource() {
-      if (!audioOK) return;
-      try {
-        var current = "";
-        try { current = audio.getAttribute("src") || ""; } catch (e) { current = ""; }
-        if (!current) {
-          try { audio.src = SRC; } catch (e) {}
-        }
-      } catch (e) {}
-    }
-    function isMutedForNow() {
-      return !!isMuted;
-    }
-    function claimOwnership() {
-      var id = "";
-      try { id = win.__MOHANDSCO_QURAN_TAB_ID__ || ""; } catch (e) { id = ""; }
-      if (!id) {
-        try {
-          id = "tab-" + Date.now() + "-" + Math.floor(Math.random() * 1000000);
-          win.__MOHANDSCO_QURAN_TAB_ID__ = id;
-        } catch (e) {}
-      }
-      try {
-        if (win.localStorage) win.localStorage.setItem(STORAGE_KEY, JSON.stringify({ tabId: id, at: Date.now() }));
-      } catch (e) {}
-      try {
-        if (typeof BroadcastChannel !== "undefined" && BroadcastChannel) {
-          var bc = new BroadcastChannel(CHANNEL_NAME);
-          try { bc.postMessage({ type: "claim", tabId: id, at: Date.now() }); } catch (e) {}
-          try { bc.close(); } catch (e) {}
-        }
-      } catch (e) {}
-    }
-    function releaseOwnership() {
-      var id = "";
-      try { id = win.__MOHANDSCO_QURAN_TAB_ID__ || ""; } catch (e) { id = ""; }
-      if (!id) return;
-      try {
-        if (win.localStorage) {
-          var raw = win.localStorage.getItem(STORAGE_KEY);
-          if (raw) {
-            var parsed = JSON.parse(raw);
-            if (parsed && parsed.tabId === id) win.localStorage.removeItem(STORAGE_KEY);
-          }
-        }
-      } catch (e) {}
-    }
-    function onStorageEvent(e) {
-      try {
-        if (!e || e.key !== STORAGE_KEY) return;
-        if (!e.newValue) return;
-        var parsed = JSON.parse(e.newValue);
-        if (!parsed || !parsed.tabId) return;
-        var myId = "";
-        try { myId = win.__MOHANDSCO_QURAN_TAB_ID__ || ""; } catch (e) {}
-        if (parsed.tabId === myId) return;
-        if (audioOK && isPlaying && !audio.paused) {
-          try { audio.pause(); } catch (err) {}
-          isPlaying = false;
-          if (state === "playing") setState("paused", null);
-        }
-      } catch (err) {}
-    }
-    function onOwnerMessage(e) {
-      try {
-        if (!e || !e.data) return;
-        if (e.data.type !== "claim") return;
-        var myId = "";
-        try { myId = win.__MOHANDSCO_QURAN_TAB_ID__ || ""; } catch (e) {}
-        if (e.data.tabId === myId) return;
-        if (audioOK && isPlaying && !audio.paused) {
-          try { audio.pause(); } catch (err) {}
-          isPlaying = false;
-          if (state === "playing") setState("paused", null);
-        }
-      } catch (err) {}
-    }
-    function stopOtherTabsPlayback() {
-      try {
-        if (typeof BroadcastChannel !== "undefined" && BroadcastChannel) {
-          var bc = new BroadcastChannel(CHANNEL_NAME);
-          try { bc.onmessage = onOwnerMessage; } catch (e) {}
-        }
-      } catch (e) {}
-      try { win.addEventListener("storage", onStorageEvent, false); } catch (e) {}
-    }
     function handlePlayFailure(err, fromUser) {
       try {
         if (playWatchdog !== null) {
@@ -449,79 +356,21 @@
           playWatchdog = null;
         }
       } catch (e) {}
-      isPlaying = false;
-      try { releaseOwnership(); } catch (e) {}
+      stopHeartbeat();
+      releaseOwnership();
       var name = "";
       try { name = err && err.name ? err.name : ""; } catch (e) {}
-      if (name === "NotAllowedError" && !fromUser) {
+      if (name === "NotAllowedError") {
         setState("blocked", "autoplay-blocked");
         try { armFirstInteraction(); } catch (e) {}
         return;
       }
-      if (name === "NotAllowedError" && fromUser) {
-        setState("blocked", "autoplay-blocked");
-        try { armFirstInteraction(); } catch (e) {}
-        return;
-      }
-      setState("error", "play-failed");
-    }
-    function startPlayback(fromUser) {
-      if (!audioOK) {
-        releaseOwnership();
-        setState("error", "play-failed");
-        return;
-      }
-      if (state === "playing" && !audio.paused) return;
-      try { ensureSource(); } catch (e) {}
-      try { pauseOtherMedia(); } catch (e) {}
-      setState("starting", null);
-      try { claimOwnership(); } catch (e) {}
-      var playPromise = null;
-      try { playPromise = audio.play(); } catch (e) { playPromise = null; }
-      if (playPromise && typeof playPromise.then === "function") {
-        var settled = false;
-        playPromise.then(function () {
-          settled = true;
-          try {
-            if (playWatchdog !== null) {
-              try { win.clearTimeout(playWatchdog); } catch (e) {}
-              playWatchdog = null;
-            }
-          } catch (e) {}
-          isPlaying = true;
-          if (state === "starting") setState("playing", null);
-          try { claimOwnership(); } catch (e) {}
-        }, function (err) {
-          settled = true;
-          try {
-            if (playWatchdog !== null) {
-              try { win.clearTimeout(playWatchdog); } catch (e) {}
-              playWatchdog = null;
-            }
-          } catch (e) {}
-          handlePlayFailure(err, fromUser);
-        });
-        if (playWatchdog !== null) {
-          try { win.clearTimeout(playWatchdog); } catch (e) {}
-        }
-        playWatchdog = win.setTimeout(function () {
-          playWatchdog = null;
-          try {
-            if (!settled && state === "starting" && audio.paused && !audio.ended) {
-              handlePlayFailure({ name: "NotAllowedError" }, fromUser);
-            }
-          } catch (e) {}
-        }, playTimeoutMs);
-      } else {
-        /* Phase A-3: no Promise on PS4 — use the progress-aware
-           10 s watchdog instead of a fixed 2 s kill. */
-        armPlayWatchdog(fromUser);
-      }
+      setState("error", name || "play-failed");
     }
     function armFirstInteraction() {
-      if (firstInteractionDone) return;
+      if (firstInteractionArmed) return;
+      firstInteractionArmed = true;
       var retry = function () {
-        firstInteractionDone = true;
         try { doc.removeEventListener("pointerdown", retry, false); } catch (e) {}
         try { doc.removeEventListener("mousedown", retry, false); } catch (e) {}
         try { doc.removeEventListener("click", retry, false); } catch (e) {}
@@ -533,38 +382,73 @@
       try { doc.addEventListener("click", retry, false); } catch (e) {}
       try { doc.addEventListener("keydown", retry, false); } catch (e) {}
     }
-    function onTimeUpdate() {
+    function startPlayback(fromUser) {
+      if (!audioOK) {
+        setState("error", "no-audio-element");
+        return;
+      }
+      if (state === "playing" || state === "starting") return;
+      try { claimOwnership(); } catch (e) {}
+      try { ensureSource(); } catch (e) {}
+      try { pauseOtherMedia(); } catch (e) {}
       try {
-        if (audio && audio.currentTime > 0 && state === "starting") {
-          isPlaying = true;
-          setState("playing", null);
-        }
+        if (endedOnce && audio.ended) { audio.currentTime = 0; endedOnce = false; }
       } catch (e) {}
+      var playPromise = null;
+      try { playPromise = audio.play(); } catch (e) { playPromise = null; }
+      setState("starting", null);
+      startHeartbeat();
+      if (playPromise && typeof playPromise.then === "function") {
+        playPromise.then(function () {
+          try {
+            if (playWatchdog !== null) {
+              try { win.clearTimeout(playWatchdog); } catch (e) {}
+              playWatchdog = null;
+            }
+          } catch (e) {}
+        }, function (err) { handlePlayFailure(err, fromUser); });
+      } else {
+        /* Phase A-3: no Promise on PS4 — use the progress-aware
+           10 s watchdog instead of a fixed 2 s kill. */
+        armPlayWatchdog(fromUser);
+      }
     }
-    function startAutoplayAttempt() {
-      if (IS_DESKTOP && !IS_PS4) return;
-      if (IS_IOS && !IS_PS4) return;
-      if (!IS_PS4) return;
-      try { setAutoplayAttempt(); } catch (e) {}
-      try { startPlayback(false); } catch (e) {}
-      try { armFirstInteraction(); } catch (e) {}
+    function pausePlayback() {
+      if (!audioOK) return;
+      try { audio.pause(); } catch (e) {}
+      stopHeartbeat();
+      releaseOwnership();
+      setState("paused", null);
+    }
+    function toggleMute() {
+      try {
+        if (!audioOK) return;
+        var nextMuted = !userMuted;
+        userMuted = nextMuted;
+        try { audio.muted = nextMuted; } catch (e) {}
+        try { if (lsOK()) win.localStorage.setItem(MUTE_KEY, nextMuted ? "1" : "0"); } catch (e) {}
+        syncIcon();
+      } catch (e) {}
     }
     function onButtonClick(e) {
       try { if (e && e.preventDefault) e.preventDefault(); } catch (err) {}
       try {
-        if (state === "playing") {
-          try { audio.pause(); } catch (err) {}
-          isPlaying = false;
-          try { releaseOwnership(); } catch (err) {}
-          setState("paused", null);
+        if (state === "playing" || state === "starting") {
+          pausePlayback();
           return;
         }
         if (state === "paused") {
-          try { startPlayback(true); } catch (err) {}
+          startPlayback(true);
+          return;
+        }
+        if (state === "ended") {
+          try { audio.currentTime = 0; } catch (err) {}
+          endedOnce = false;
+          startPlayback(true);
           return;
         }
         if (state === "error") {
-          try { if (audio.currentTime > 0) audio.currentTime = 0; } catch (err) {}
+          setState("idle", null);
           /* Phase A-3: really reload the element in old WebKit —
              reset the source and call audio.load() before and after
              re-assigning it; re-assigning src alone can leave a
@@ -573,87 +457,180 @@
           try { audio.load(); } catch (err) {}
           try { audio.src = SRC; } catch (err) {}
           try { audio.load(); } catch (err) {}
-          try { startPlayback(true); } catch (err) {}
+          startPlayback(true);
           return;
         }
-        if (state === "starting") return;
-        if (state === "blocked") {
-          try { startPlayback(true); } catch (err) {}
-          return;
-        }
-        try { startPlayback(true); } catch (err) {}
+        startPlayback(true);
       } catch (err) {}
     }
-    function toggleMute() {
-      try { attemptSetMuted(!isMuted); } catch (e) {}
-    }
-    function onButtonDblClick(e) {
-      try { if (e && e.preventDefault) e.preventDefault(); } catch (err) {}
-      try { toggleMute(); } catch (e) {}
-    }
-    function onButtonKeyDown(e) {
+    if (audioOK) {
       try {
-        if (!e) return;
-        var key = e.key || e.keyCode || "";
-        if (key === "m" || key === "M" || key === 77) {
-          try { toggleMute(); } catch (err) {}
+        audio.addEventListener("playing", function () {
+          try {
+            if (playWatchdog !== null) {
+              try { win.clearTimeout(playWatchdog); } catch (e) {}
+              playWatchdog = null;
+            }
+          } catch (e) {}
+          if (state === "starting" || state === "paused") setState("playing", null);
+          try { startHeartbeat(); } catch (e) {}
+        }, false);
+      } catch (e) {}
+      try {
+        audio.addEventListener("pause", function () {
+          try {
+            if (state === "playing" && !audio.ended) setState("paused", null);
+          } catch (e) {}
+        }, false);
+      } catch (e) {}
+      try {
+        audio.addEventListener("ended", function () {
+          try {
+            if (playWatchdog !== null) {
+              try { win.clearTimeout(playWatchdog); } catch (e) {}
+              playWatchdog = null;
+            }
+          } catch (e) {}
+          endedOnce = true;
+          stopHeartbeat();
+          releaseOwnership();
+          try { audio.currentTime = 0; } catch (e) {}
+          if (state === "playing" || state === "starting" || state === "paused") setState("ended", null);
+        }, false);
+      } catch (e) {}
+      try {
+        audio.addEventListener("error", function () {
+          try {
+            if (playWatchdog !== null) {
+              try { win.clearTimeout(playWatchdog); } catch (e) {}
+              playWatchdog = null;
+            }
+          } catch (e) {}
+          stopHeartbeat();
+          releaseOwnership();
+          if (state === "starting" || state === "playing" || state === "paused") setState("error", "media-error");
+        }, false);
+      } catch (e) {}
+      /* Phase A-3: progress events for the watchdog (see AUDIO-06). */
+      try { audio.addEventListener("loadedmetadata", notePlayProgress, false); } catch (e) {}
+      try { audio.addEventListener("canplay", notePlayProgress, false); } catch (e) {}
+      try { audio.addEventListener("timeupdate", notePlayProgress, false); } catch (e) {}
+      try { audio.addEventListener("playing", notePlayProgress, false); } catch (e) {}
+    }
+    if (!btn) {
+      try {
+        if (doc.body) {
+          var created = doc.createElement("button");
+          created.setAttribute("id", "quran-intro-toggle");
+          created.setAttribute("class", "quran-intro-toggle");
+          created.setAttribute("type", "button");
+          created.setAttribute("aria-label", "تشغيل تلاوة آية الافتتاح");
+          created.setAttribute("title", "تلاوة آية الافتتاح — نقرة للتشغيل/الإيقاف المؤقت/إعادة التشغيل، ونقرة مزدوجة لكتم الصوت");
+          doc.body.appendChild(created);
+          btn = created;
         }
-        if (key === "Enter" || key === 13) {
-          try { onButtonClick(e); } catch (err) {}
-        }
-      } catch (err) {}
+      } catch (e) { btn = null; }
+    }
+    if (btn) {
+      try { btn.addEventListener("click", onButtonClick, false); } catch (e) {}
+      try { btn.addEventListener("dblclick", function (e) { try { if (e && e.preventDefault) e.preventDefault(); } catch (err) {} try { toggleMute(); } catch (err) {} }, false); } catch (e) {}
+      try {
+        btn.addEventListener("keydown", function (e) {
+          try {
+            if (!e) return;
+            var key = e.key || e.keyCode || "";
+            if (key === "m" || key === "M" || key === 77) toggleMute();
+            if (key === "Enter" || key === 13) onButtonClick(e);
+          } catch (err) {}
+        }, false);
+      } catch (e) {}
+      try { btn.addEventListener("touchstart", function (e) { try { if (e && e.preventDefault) e.preventDefault(); } catch (err) {} }, false); } catch (e) {}
+      try { btn.addEventListener("touchend", function (e) { try { if (e && e.preventDefault) e.preventDefault(); } catch (err) {} }, false); } catch (e) {}
+    }
+    syncIcon();
+    if (!audioOK) setState("error", "no-audio-element");
+    function maybeAutoplay() {
+      if (autoplayAttempted) return;
+      autoplayAttempted = true;
+      try {
+        var previousMute = null;
+        try { previousMute = lsOK() ? win.localStorage.getItem(MUTE_KEY) : null; } catch (e) {}
+        if (previousMute === "1") { userMuted = true; try { if (audioOK) audio.muted = true; } catch (e) {} }
+      } catch (e) {}
+      syncIcon();
+      if (!isPS4) return;
+      if (navType !== "navigate" && navType !== "unknown") return;
+      try { startPlayback(false); } catch (e) {}
     }
     try {
-      if (buttonOK) {
-        try { button.addEventListener("click", onButtonClick, false); } catch (e) {}
-        try { button.addEventListener("keydown", onButtonKeyDown, false); } catch (e) {}
-        try { button.addEventListener("dblclick", onButtonDblClick, false); } catch (e) {}
-        try { button.addEventListener("touchstart", function (e) { try { if (e && e.preventDefault) e.preventDefault(); } catch (err) {} }, false); } catch (e) {}
-        try { button.addEventListener("touchend", function (e) { try { if (e && e.preventDefault) e.preventDefault(); } catch (err) {} }, false); } catch (e) {}
+      if (isPS4) {
+        try { if (audioOK) audio.preload = "auto"; } catch (e) {}
+        ensureSource();
       }
     } catch (e) {}
-    try { stopOtherTabsPlayback(); } catch (e) {}
-    try { attemptSetMuted(isMuted); } catch (e) {}
-    setButtonState(state);
     try {
       if (doc.readyState === "complete" || doc.readyState === "interactive") {
-        startAutoplayAttempt();
+        maybeAutoplay();
       } else {
-        try { doc.addEventListener("DOMContentLoaded", startAutoplayAttempt, false); } catch (e) {}
-        try { win.addEventListener("load", startAutoplayAttempt, false); } catch (e) {}
+        try { doc.addEventListener("DOMContentLoaded", maybeAutoplay, false); } catch (e) {}
+        try { win.addEventListener("load", maybeAutoplay, false); } catch (e) {}
       }
     } catch (e) {}
-    function getState() {
-      return {
-        version: "phase-a-3",
-        state: state,
-        error: stateError,
-        readyState: audioOK ? audio.readyState : 0,
-        muted: isMuted,
-        isPS4: IS_PS4,
-        isDesktop: IS_DESKTOP,
-        isIOS: IS_IOS,
-        src: SRC,
-        audioOK: audioOK,
-        buttonOK: buttonOK
-      };
-    }
-    try { win.__MOHANDSCO_QURAN__ = { getState: getState, startPlayback: startPlayback, toggleMute: toggleMute, setMuted: attemptSetMuted }; } catch (e) {}
+    try {
+      win.addEventListener("pageshow", function (e) {
+        try {
+          if (e && e.persisted) {
+            if (audioOK) {
+              try {
+                if (audio.src) { try { audio.removeAttribute("src"); } catch (err) {} try { audio.load(); } catch (err) {} }
+              } catch (err) {}
+            }
+            return;
+          }
+          maybeAutoplay();
+        } catch (err) {}
+      }, false);
+    } catch (e) {}
+    try {
+      win.addEventListener("pagehide", function () { try { releaseOwnership(); } catch (e) {} }, false);
+    } catch (e) {}
+    try {
+      win.addEventListener("beforeunload", function () { try { releaseOwnership(); } catch (e) {} }, false);
+    } catch (e) {}
+    win.MohandscoQuranIntro = {
+      version: "phase-a-3",
+      getState: function () {
+        var hasSource = false;
+        try { hasSource = !!(audioOK && audio.getAttribute("src")); } catch (e) { hasSource = false; }
+        return {
+          version: "phase-a-3",
+          state: state,
+          reason: stateReason,
+          muted: userMuted,
+          isPS4: isPS4,
+          navigationType: navType,
+          tabId: tabId,
+          hasSource: hasSource,
+          preload: audioOK ? audio.preload : null,
+          paused: audioOK ? audio.paused : null,
+          ended: audioOK ? audio.ended : null,
+          currentTime: audioOK ? audio.currentTime : null,
+          duration: audioOK ? audio.duration : null,
+          readyState: audioOK ? audio.readyState : 0,
+          channel: channel ? CHANNEL_NAME : null,
+          owner: readOwner()
+        };
+      },
+      isPS4: isPS4,
+      getNavigationType: getNavigationType,
+      play: function () { startPlayback(true); },
+      pause: function () { pausePlayback(); },
+      replay: function () { try { if (audioOK) audio.currentTime = 0; } catch (e) {} endedOnce = false; startPlayback(true); },
+      setMuted: function (muted) { if (!!muted !== userMuted) toggleMute(); }
+    };
   } catch (e) {
     try {
       if (win && win.__MOHANDSCO_QURAN_DEBUG__) win.__MOHANDSCO_QURAN_DEBUG__.error = e;
     } catch (err) {}
   }
-  try {
-    if (win && !win.__MOHANDSCO_QURAN_DEBUG__) {
-      win.__MOHANDSCO_QURAN_DEBUG__ = {
-        getState: function () {
-          try {
-            if (win.__MOHANDSCO_QURAN__ && win.__MOHANDSCO_QURAN__.getState) return win.__MOHANDSCO_QURAN__.getState();
-          } catch (e) {}
-          return { version: "phase-a-3", state: "not-initialized", error: "init-failed" };
-        }
-      };
-    }
-  } catch (e) {}
 })();

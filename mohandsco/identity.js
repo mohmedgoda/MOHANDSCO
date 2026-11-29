@@ -6,7 +6,7 @@ function show(returned){var head=document.getElementById('mohandsco-identity');i
  badge();document.body.setAttribute('data-mohandsco-identity','ready');clearTimeout(watchdog);
  if(returned){note('أُعيد فحص إصدار الجهاز. رسائل المصدر قد تكون من جلسة سابقة؛ تحقق من حالة الجهاز فعليًا.');return;}
  var fw=window.MohandscoDevice,info=fw?fw.classify(navigator.userAgent||''):null;
- if(info&&info.device==='PS4'&&typeof window.applicationCache==='undefined'){note('هذا المتصفح لا يعلن واجهة تخزين المصدر المطلوبة لبعض المسارات. قد يتوقف المصدر عند التحميل؛ النتيجة غير مؤكدة.');}
+ if(info&&info.device==='PS4'&&typeof window.applicationCache==='undefined'){note('هذا المتصفح لا يدعم واجهة التخزين المطلوبة لبعض المسارات، وقد يتوقف التحميل؛ النتيجة غير مؤكدة.');}
  watchdog=setTimeout(function(){note('استمرار الانتظار ليس دليل نجاح أو فشل. تابع رسالة المصدر أو ارجع للرئيسية؛ نتيجة العملية غير مؤكدة.');},20000);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){show(false);});else show(false);

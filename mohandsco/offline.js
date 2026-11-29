@@ -12,7 +12,7 @@
     el.id = 'mohandsco-offline-status';
     el.setAttribute('role', 'status');
     el.setAttribute('aria-live', 'polite');
-    el.title = 'حالة التخزين دون اتصال — Mohandsco UI v' + VERSION + ' — اضغط لإعادة الفحص';
+    el.title = 'اضغط لإعادة الفحص';
     el.style.position = 'fixed';
     el.style.bottom = '12px';
     el.style.right = '12px';
@@ -29,7 +29,7 @@
     el.style.direction = 'rtl';
     el.style.cursor = 'pointer';
     el.style.userSelect = 'none';
-    el.addEventListener('click', function () { setText('أوفلاين: جارٍ الفحص…'); checkCache(); });
+    el.addEventListener('click', function () { setText('جارٍ تجهيز الملفات.'); checkCache(); });
     document.body.appendChild(el);
     return el;
   }
@@ -38,12 +38,12 @@
     var done = s.total - s.missing.length;
     var prefix = navigator.onLine ? 'أوفلاين: ' : 'دون اتصال: ';
     if (s.ready) {
-      setText(prefix + 'جاهز — ' + done + '/' + s.total);
+      setText('جهازك جاهز للاستخدام.');
     } else if (s.missing.length) {
-      var el = setText(prefix + 'غير مكتمل — ' + done + '/' + s.total + ' (ناقص ' + s.missing.length + ')');
+      var el = setText('لم تكتمل العملية، يرجى إعادة المحاولة.');
       el.title = 'ملفات ناقصة: ' + s.missing.join(', ');
     } else {
-      setText(prefix + 'جارٍ التخزين…');
+      setText('جارٍ تجهيز الملفات.');
     }
   }
   function checkCache() {
@@ -62,10 +62,10 @@
   function start() {
     makePill();
     if (!('serviceWorker' in navigator)) {
-      setText('أوفلاين: غير مدعوم في هذا المتصفح');
+      setText('تعذر الاتصال.');
       return;
     }
-    setText('أوفلاين: جارٍ التخزين…');
+    setText('جارٍ تجهيز الملفات.');
     navigator.serviceWorker.register('mohandsco-sw.js', { scope: './' }).then(function (reg) {
       var updateCheck = function () { checkCache(); };
       if (reg.active) { updateCheck(); }
@@ -73,7 +73,7 @@
       if (reg.waiting) { reg.waiting.addEventListener('statechange', updateCheck); }
       return navigator.serviceWorker.ready.then(updateCheck);
     }).catch(function (err) {
-      var el = setText('أوفلاين: تعذّر التسجيل');
+      var el = setText('تعذر الاتصال.');
       el.title = 'تعذّر تسجيل الـ Service Worker: ' + (err && err.name ? err.name : err);
     });
     navigator.serviceWorker.addEventListener('controllerchange', function () { checkCache(); });
